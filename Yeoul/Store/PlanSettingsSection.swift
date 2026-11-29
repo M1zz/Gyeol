@@ -27,11 +27,12 @@ struct PlanSettingsSection: View {
             if !purchases.hasLifetimePro {
                 Button("요금제 보기") { paywall = PaywallRoute() }
             }
+            // 평생으로 바꾸기는 구독 중일 때만. 그 밖에는 '요금제 보기' 가 같은 화면을 연다.
             if purchases.hasSubscription {
                 Button("구독 관리") { showingManage = true }
-            }
-            if !purchases.hasLifetimePro {
-                Button(LeeoLadderText.switchToLifetimeEntry) { switchToLifetime() }
+                if !purchases.hasLifetimePro {
+                    Button(LeeoLadderText.switchToLifetimeEntry) { switchToLifetime() }
+                }
             }
             Button("구매 복원") { Task { await purchases.restore() } }
                 .disabled(purchases.isWorking)

@@ -140,11 +140,7 @@ struct TimelineDetailView: View {
                 Text("이 태그를 순간에 달면 여기에 자동으로 모여요.")
             }
         } else {
-            ContentUnavailableView {
-                Label("아직 순간이 없어요", systemImage: "sparkles")
-            } description: {
-                Text("‘순간 추가’를 눌러 첫 순간을 남겨보세요.\n위에서 아래로 시간 순으로 쌓이고, 사이 간격은 실제로 흐른 시간만큼 벌어져요.")
-            }
+            ContentUnavailableView("아직 순간이 없어요", systemImage: "sparkles")
         }
     }
 }

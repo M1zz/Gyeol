@@ -107,7 +107,6 @@ struct PaywallView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
-                    header
                     plansStatus
                     ForEach(tierOrder, id: \.self) { tierCard($0) }
                     PlanComparisonTable()
@@ -127,10 +126,6 @@ struct PaywallView: View {
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button { dismiss() } label: { Label("닫기", systemImage: "xmark") }
-                }
-                ToolbarItem(placement: .primaryAction) {
-                    Button("복원") { Task { await restore() } }
-                        .disabled(purchases.isWorking)
                 }
             }
             #if os(iOS)
@@ -160,19 +155,6 @@ struct PaywallView: View {
 
     /// 들어온 기능의 칸을 앞에.
     private var tierOrder: [PlanTier] { highlight?.tier == .pro ? [.pro, .plus] : [.plus, .pro] }
-
-    // MARK: 머리
-
-    private var header: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Text("여울 Plus · Pro")
-                .font(.title2.bold())
-                .accessibilityAddTraits(.isHeader)
-            Text("주제마다 연표를, 모든 기기에서 안전하게. 연 구독이나 평생 중에 고르세요.")
-                .foregroundStyle(.secondary)
-                .fixedSize(horizontal: false, vertical: true)
-        }
-    }
 
     // MARK: 칸
 
