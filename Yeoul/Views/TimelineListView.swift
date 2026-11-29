@@ -35,6 +35,10 @@ struct TimelineListView: View {
     @State private var opened: Timeline?
     /// 두 칸일 때 오른쪽 판 안에서 들어간 길(해시태그 타임라인).
     @State private var panePath = NavigationPath()
+    /// 다른 앱이 넘긴 순간과 그것을 담을 타임라인 (→ YeoulRouter.draft). 타임라인이 여럿이면 먼저 고르게 한다.
+    @State private var draft: MomentDraft?
+    @State private var draftTimeline: Timeline?
+    @State private var pickingDraftTimeline = false
 
     var body: some View {
         // 접혀 있거나 보통 아이폰이면 목록만 그린다. 지금 화면 그대로다.
@@ -62,6 +66,26 @@ struct TimelineListView: View {
             path = NavigationPath()
             path.append(timeline)
             router.timelineID = nil
+        }
+        // 세끼 · 보태줘가 넘긴 순간: 날짜를 채운 '순간 추가' 를 연다. 담을 타임라인이 없으면 빈 화면의 안내가 말한다.
+        .onChange(of: router.draft, initial: true) { _, incoming in
+            guard let incoming else { return }
+            router.draft = nil
+            guard let first = ownTimelines.first else { return }
+            draft = incoming
+            if ownTimelines.count == 1 { draftTimeline = first } else { pickingDraftTimeline = true }
+        }
+        .confirmationDialog("순간 추가", isPresented: $pickingDraftTimeline, titleVisibility: .visible) {
+            ForEach(ownTimelines) { timeline in
+                Button(timeline.name) { draftTimeline = timeline }
+            }
+        }
+        .sheet(item: $draftTimeline) { timeline in
+            EventEditorView(timeline: timeline, event: nil, draft: draft) { saved in
+                // 남겼으면 그 타임라인을 보여 준다.
+                guard saved != nil else { return }
+                if split { opened = timeline } else { path = NavigationPath(); path.append(timeline) }
+            }
         }
     }
 
@@ -230,7 +254,8 @@ struct TimelineListView: View {
     @State private var pendingNew = false
 
     /// 태그 타임라인은 세지 않는다 — 순간을 담지 않는 저장된 보기라서.
-    private var ownTimelineCount: Int { timelines.filter { !$0.isTagTimeline }.count }
+    private var ownTimelines: [Timeline] { timelines.filter { !$0.isTagTimeline } }
+    private var ownTimelineCount: Int { ownTimelines.count }
 
     /// 무료는 타임라인 둘까지. 셋째를 만들려는 바로 그때 Plus 를 보인다.
     private func newTimeline() {

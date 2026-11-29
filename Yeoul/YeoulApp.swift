@@ -55,6 +55,10 @@ struct YeoulApp: App {
                 .onChange(of: scenePhase) { _, phase in
                     if phase == .background { Task { await EventEntityQuery.reindex() } }
                 }
+                // 세끼 · 보태줘가 넘긴 순간: 날짜를 채운 '순간 추가' 를 연다 (→ YeoulRouter.swift 의 MomentDraft).
+                .onOpenURL { url in
+                    if let draft = MomentDraft(url: url) { YeoulRouter.shared.draft = draft }
+                }
         }
         .modelContainer(AppContainer.shared)
     }

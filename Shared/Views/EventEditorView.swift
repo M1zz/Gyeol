@@ -13,6 +13,8 @@ struct EventEditorView: View {
     let event: TimelineEvent?
     /// Called after save (with the saved event) or delete (with nil).
     var onFinish: ((TimelineEvent?) -> Void)? = nil
+    /// 다른 앱이 넘긴 순간으로 열었는가. 그러면 그날 찍은 사진을 묻지 않고 바로 찾아 보여 준다.
+    private let startsWithDayPhotos: Bool
 
     @State private var date: Date
     @State private var title: String
@@ -36,12 +38,14 @@ struct EventEditorView: View {
     private enum Field { case title, note, tag }
     private static let space = "eventEditor"
 
-    init(timeline: Timeline?, event: TimelineEvent?, onFinish: ((TimelineEvent?) -> Void)? = nil) {
+    init(timeline: Timeline?, event: TimelineEvent?, draft: MomentDraft? = nil,
+         onFinish: ((TimelineEvent?) -> Void)? = nil) {
         self.timeline = timeline
         self.event = event
         self.onFinish = onFinish
-        _date = State(initialValue: event?.date ?? .now)
-        _title = State(initialValue: event?.title ?? "")
+        startsWithDayPhotos = event == nil && draft != nil
+        _date = State(initialValue: event?.date ?? draft?.date ?? .now)
+        _title = State(initialValue: event?.title ?? draft?.title ?? "")
         _note = State(initialValue: event?.note ?? "")
         _photoData = State(initialValue: event?.photoData)
         _tags = State(initialValue: event?.tags ?? [])
@@ -240,6 +244,9 @@ struct EventEditorView: View {
                 access.paywall(.cardStyles)
             }
             .onChange(of: date) { _, _ in finder.reset() }
+            .task {
+                if startsWithDayPhotos { await finder.find(on: date) }
+            }
             .onChange(of: pickerItem) { _, item in
                 guard let item else { return }
                 Task { await load(item) }
