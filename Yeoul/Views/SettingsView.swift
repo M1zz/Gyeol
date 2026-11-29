@@ -18,8 +18,6 @@ struct SettingsView: View {
                     } label: {
                         Label("여울 사용법", systemImage: "book")
                     }
-                } footer: {
-                    Text("처음 열었을 때 보았던 안내를 다시 볼 수 있어요.")
                 }
 
                 Section {

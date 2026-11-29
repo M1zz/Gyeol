@@ -335,13 +335,8 @@ struct EventEditorView: View {
 
         case .loaded(let photos):
             if photos.isEmpty {
-                VStack(alignment: .leading, spacing: 4) {
-                    Text("\(date.nodeDateLabel)에 찍은 사진이 없어요.")
-                        .font(.footnote)
-                    Text("아래에서 직접 찾아보세요.")
-                        .font(.footnote)
-                        .foregroundStyle(.secondary)
-                }
+                Text("\(date.nodeDateLabel)에 찍은 사진이 없어요.")
+                    .font(.footnote)
             } else {
                 VStack(alignment: .leading, spacing: 8) {
                     Text("\(date.nodeDateLabel)에 찍은 사진 \(photos.count)장")

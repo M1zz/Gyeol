@@ -98,13 +98,8 @@ struct TimelineDetailView: View {
             }
         }
         .safeAreaInset(edge: .bottom) {
-            if let tag = timeline.tagFilter {
-                Text("#\(tag) 태그가 붙은 순간이 모입니다")
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-                    .padding(.bottom, 8)
-            } else {
-                #if os(iOS)
+            #if os(iOS)
+            if !timeline.isTagTimeline {
                 Button { showingNewEvent = true } label: {
                     Label("순간 추가", systemImage: "plus")
                         .font(.body.weight(.semibold))
@@ -113,8 +108,8 @@ struct TimelineDetailView: View {
                         .foregroundStyle(Palette.pageBackground)
                 }
                 .padding(.bottom, 8)
-                #endif
             }
+            #endif
         }
         .sheet(item: $editingEvent) { event in
             EventEditorView(timeline: event.timeline ?? timeline, event: event) { saved in

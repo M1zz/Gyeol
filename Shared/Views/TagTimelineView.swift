@@ -37,8 +37,6 @@ struct TagTimelineView: View {
             if events.isEmpty {
                 ContentUnavailableView {
                     Label("#\(tag) 순간이 없어요", systemImage: "number")
-                } description: {
-                    Text("이 태그를 단 순간이 아직 없습니다.")
                 }
             } else {
                 TimelineTrackView(events: events, color: tint, expanded: $expanded) { event in
