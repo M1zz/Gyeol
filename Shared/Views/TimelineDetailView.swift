@@ -68,9 +68,12 @@ struct TimelineDetailView: View {
             #endif
             ToolbarItem(placement: .primaryAction) {
                 Menu {
+                    // 아이폰 · 아이패드는 아래 단추, 맥은 툴바 + 가 입구다. 둘 다 없는 visionOS 에서만 메뉴에 둔다.
+                    #if os(visionOS)
                     if !timeline.isTagTimeline {
                         Button { showingNewEvent = true } label: { Label("순간 추가", systemImage: "plus") }
                     }
+                    #endif
                     Button { showingSettings = true } label: { Label("이름·색 바꾸기", systemImage: "paintpalette") }
                     if events.count > 1 {
                         Picker("정렬", selection: $newestFirst) {
