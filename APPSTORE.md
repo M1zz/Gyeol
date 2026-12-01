@@ -24,7 +24,7 @@ https://m1zz.github.io/Gyeol/
 
 ### 키워드
 
-자서전,인생기록,라이프로그,아이성장,연애기록,성장기록,육아일기,육아기록,추억,사진일기,인생,회고,가족앨범,사진일기장,연대표,인생연표,연혁,경력기록
+자서전,인생기록,라이프로그,아이성장,연애기록,성장기록,육아일기,육아기록,추억,사진일기,인생,회고,가족앨범,연대표,인생연표,연혁,경력기록,디데이,기념일,일대기,다이어리,커플
 
 ### 프로모션 텍스트
 
@@ -86,7 +86,7 @@ Your memories, with photos
 
 ### 키워드
 
-autobiography,biography,life timeline,memoir,life log,chronicle,day counter,days since,milestone
+autobiography,biography,history,memoir,life log,chronicle,day counter,days since,milestone,journal
 
 ### 프로모션 텍스트
 
@@ -458,7 +458,7 @@ Tus recuerdos con fotos
 
 ### 키워드
 
-diario,hitos,historia,aniversario,viaje,familia,bebé,eventos,álbum,pareja,boda,etiquetas,vida
+diario,hitos,historia,aniversario,viaje,familia,bebé,eventos,álbum,pareja,boda,etiquetas,vida,fechas
 
 ### 프로모션 텍스트
 
@@ -582,7 +582,7 @@ Vos souvenirs en photos
 
 ### 키워드
 
-journal,carnet,histoire,anniversaire,voyage,famille,bébé,événements,album,couple,mariage,tags
+journal,carnet,histoire,anniversaire,voyage,famille,bébé,événements,album,couple,mariage,tags,vie
 
 ### 프로모션 텍스트
 
@@ -644,7 +644,7 @@ I tuoi ricordi con le foto
 
 ### 키워드
 
-diario,cronologia,storia,anniversario,viaggio,famiglia,bebè,traguardi,album,coppia,matrimonio
+diario,cronologia,storia,anniversario,viaggio,famiglia,bebè,traguardi,album,coppia,matrimonio,vita
 
 ### 프로모션 텍스트
 
@@ -892,7 +892,7 @@ Vzpomínky s fotkami
 
 ### 키워드
 
-deník,milníky,historie,výročí,cestování,rodina,miminko,události,album,pár,svatba,hashtag,život
+deník,milníky,historie,výročí,cestování,rodina,miminko,události,album,pár,svatba,hashtag,život,výlet
 
 ### 프로모션 텍스트
 
@@ -1202,7 +1202,7 @@ Minner med bilder
 
 ### 키워드
 
-dagbok,milepæler,historie,jubileum,reise,familie,baby,hendelser,album,par,bryllup,hashtag,liv
+dagbok,milepæler,historie,jubileum,reise,familie,baby,hendelser,album,par,bryllup,hashtag,liv,dager
 
 ### 프로모션 텍스트
 
