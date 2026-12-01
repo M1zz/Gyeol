@@ -16,15 +16,15 @@ https://m1zz.github.io/Gyeol/
 
 ### 이름
 
-여울: 시간이 흐른 만큼 그리는 연표
+여울: 사진 타임라인 일기
 
 ### 부제
 
-사진과 함께 남기는 나만의 타임라인
+사흘과 닷새는 3대 5로, 흐른 만큼 벌어지는 연표
 
 ### 키워드
 
-자서전,인생기록,라이프로그,아이성장,연애기록,성장기록,육아일기,육아기록,추억,사진일기,인생,회고,가족앨범,연대표,인생연표,연혁,경력기록,디데이,기념일,일대기,다이어리,커플
+자서전,인생기록,라이프로그,아이성장,연애기록,성장기록,육아일기,육아기록,추억,인생,회고,가족앨범,연대표,인생연표,연혁,경력기록,디데이,기념일,일대기,다이어리,커플,앨범,육아,가족
 
 ### 프로모션 텍스트
 
@@ -78,15 +78,15 @@ https://m1zz.github.io/Gyeol/index-en.html
 
 ### 이름
 
-Yeoul: Timeline of Real Time
+Yeoul: Photo Timeline Journal
 
 ### 부제
 
-Your memories, with photos
+Events spaced by real time
 
 ### 키워드
 
-autobiography,biography,history,memoir,life log,chronicle,day counter,days since,milestone,journal
+autobiography,biography,history,memoir,life log,chronicle,day counter,days since,milestone,diary,kid
 
 ### 프로모션 텍스트
 
@@ -140,15 +140,15 @@ https://m1zz.github.io/Gyeol/index-en.html
 
 ### 이름
 
-Yeoul: Timeline of Real Time
+Yeoul: Photo Timeline Journal
 
 ### 부제
 
-Your memories, with photos
+Events spaced by real time
 
 ### 키워드
 
-journal,diary,baby,milestone,history,anniversary,holiday,family,events,scrapbook,countdown,hashtag
+diary,baby,milestone,history,anniversary,holiday,family,scrapbook,countdown,hashtag,memories,memoir
 
 ### 프로모션 텍스트
 
@@ -202,15 +202,15 @@ https://m1zz.github.io/Gyeol/index-zh-Hans.html
 
 ### 이름
 
-Yeoul：按流逝时间排布的时间线
+Yeoul：照片时间轴日记
 
 ### 부제
 
-用照片留下属于你的故事
+按真实流逝的时间排开每一刻
 
 ### 키워드
 
-年表,人生轨迹,岁月记录,照片时间线,回忆录,在一起天数,时间轴,大事件,人生大事,纪念日提醒,回忆,留念,岁月,成长记录,大事记,婚礼,家庭,人生记录,重要日子,标签,育儿日记,毕业,宝宝成长,生日
+年表,人生轨迹,岁月记录,回忆录,在一起天数,大事件,人生大事,纪念日提醒,回忆,留念,岁月,成长记录,大事记,婚礼,家庭,人生记录,重要日子,标签,育儿日记,毕业,宝宝成长,生日,相册,手帐,倒数日
 
 ### 프로모션 텍스트
 
@@ -264,15 +264,15 @@ https://m1zz.github.io/Gyeol/index-zh-Hant.html
 
 ### 이름
 
-Yeoul：依流逝時間排列的時間軸
+Yeoul：照片時間軸日記
 
 ### 부제
 
-用照片留下屬於你的故事
+依真實流逝的時間排開每一刻
 
 ### 키워드
 
-成長紀錄,人生紀錄,育兒日記,回憶,紀念日,日記,相簿,戀愛,情侶,家庭,旅行,畢業,轉職,大事記,倒數日,標籤,手帳,年表,人生軌跡,事件,寶寶成長,婚禮,生日,時光,歲月,留念,打卡,重要日子
+成長紀錄,人生紀錄,育兒日記,回憶,紀念日,相簿,戀愛,情侶,家庭,旅行,畢業,轉職,大事記,倒數日,標籤,手帳,年表,人生軌跡,事件,寶寶成長,婚禮,生日,時光,歲月,留念,打卡,重要日子,相冊
 
 ### 프로모션 텍스트
 
@@ -326,15 +326,15 @@ https://m1zz.github.io/Gyeol/index-ja.html
 
 ### 이름
 
-Yeoul：流れた時間で描く年表
+Yeoul：写真タイムライン日記
 
 ### 부제
 
-写真と一緒に残す、わたしの記録
+流れた時間のぶんだけ間隔が開く
 
 ### 키워드
 
-自分年表,人生年表,経過日数,ライフイベント,写真整理,思い出記録,タイムライン,何日目,記念日アプリ,ハッシュタグ,思い出,自分史,卒業,ライフログ,誕生日,振り返り,人生,成長記録,カウントダウン
+自分年表,人生年表,経過日数,ライフイベント,写真整理,思い出記録,何日目,記念日アプリ,ハッシュタグ,思い出,自分史,卒業,ライフログ,誕生日,振り返り,人生,成長記録,カウントダウン,育児,記念日
 
 ### 프로모션 텍스트
 
@@ -388,15 +388,15 @@ https://m1zz.github.io/Gyeol/index-ru.html
 
 ### 이름
 
-Yeoul: таймлайн по времени
+Yeoul: фотодневник и таймлайн
 
 ### 부제
 
-Ваши воспоминания с фото
+Интервалы по реальному времени
 
 ### 키워드
 
-дневник,хроника,история,годовщина,свадьба,путешествие,семья,малыш,праздник,отпуск,альбом,пара,учёба
+хроника,история,годовщина,свадьба,путешествие,семья,малыш,праздник,отпуск,альбом,пара,учёба,события
 
 ### 프로모션 텍스트
 
@@ -450,7 +450,7 @@ https://m1zz.github.io/Gyeol/index-es.html
 
 ### 이름
 
-Yeoul: línea de tiempo real
+Yeoul: diario, línea de tiempo
 
 ### 부제
 
@@ -458,7 +458,7 @@ Tus recuerdos con fotos
 
 ### 키워드
 
-diario,hitos,historia,aniversario,viaje,familia,bebé,eventos,álbum,pareja,boda,etiquetas,vida,fechas
+hitos,historia,aniversario,viaje,familia,bebé,eventos,álbum,pareja,boda,etiquetas,vida,fechas,hijos
 
 ### 프로모션 텍스트
 
@@ -512,15 +512,15 @@ https://m1zz.github.io/Gyeol/index-de.html
 
 ### 이름
 
-Yeoul: Zeitleiste in Echtzeit
+Yeoul: Fototagebuch Zeitstrahl
 
 ### 부제
 
-Erinnerungen mit Fotos
+Abstände wie die echte Zeit
 
 ### 키워드
 
-Tagebuch,Rückblick,Chronik,Jahrestag,Reise,Familie,Baby,Meilenstein,Hochzeit,Countdown,Album,Paar
+Rückblick,Chronik,Jahrestag,Reise,Familie,Baby,Meilenstein,Hochzeit,Countdown,Album,Paar,Zeitleiste
 
 ### 프로모션 텍스트
 
@@ -574,15 +574,15 @@ https://m1zz.github.io/Gyeol/index-fr.html
 
 ### 이름
 
-Yeoul : frise du temps réel
+Yeoul : journal photo et frise
 
 ### 부제
 
-Vos souvenirs en photos
+Espacés selon le temps réel
 
 ### 키워드
 
-journal,carnet,histoire,anniversaire,voyage,famille,bébé,événements,album,couple,mariage,tags,vie
+carnet,histoire,anniversaire,voyage,famille,bébé,événements,album,couple,mariage,tags,vie,souvenirs
 
 ### 프로모션 텍스트
 
@@ -636,15 +636,15 @@ https://m1zz.github.io/Gyeol/index-it.html
 
 ### 이름
 
-Yeoul: timeline a tempo reale
+Yeoul: diario foto e timeline
 
 ### 부제
 
-I tuoi ricordi con le foto
+Distanze come il tempo reale
 
 ### 키워드
 
-diario,cronologia,storia,anniversario,viaggio,famiglia,bebè,traguardi,album,coppia,matrimonio,vita
+cronologia,storia,anniversario,viaggio,famiglia,bebè,traguardi,album,coppia,matrimonio,vita,ricordi
 
 ### 프로모션 텍스트
 
@@ -698,7 +698,7 @@ https://m1zz.github.io/Gyeol/index-pt-BR.html
 
 ### 이름
 
-Yeoul: linha do tempo real
+Yeoul: diário e linha do tempo
 
 ### 부제
 
@@ -706,7 +706,7 @@ Memórias com fotos
 
 ### 키워드
 
-diário,marcos,história,aniversário,viagem,família,bebê,eventos,álbum,casal,casamento,hashtag,vida
+marcos,história,aniversário,viagem,família,bebê,eventos,álbum,casal,casamento,hashtag,vida,datas
 
 ### 프로모션 텍스트
 
@@ -760,15 +760,15 @@ https://m1zz.github.io/Gyeol/index-th.html
 
 ### 이름
 
-Yeoul: ไทม์ไลน์ตามเวลาจริง
+Yeoul: ไทม์ไลน์ ไดอารี่ รูปภาพ
 
 ### 부제
 
-เก็บความทรงจำพร้อมรูป
+ห่างกันตามเวลาที่ผ่านไปจริง
 
 ### 키워드
 
-ไดอารี่,บันทึก,ประวัติ,วันครบรอบ,เดินทาง,ครอบครัว,ลูก,แฟน,แต่งงาน,เหตุการณ์,อัลบั้ม,แท็ก,แฮชแท็ก
+บันทึก,ประวัติ,วันครบรอบ,เดินทาง,ครอบครัว,ลูก,แฟน,แต่งงาน,เหตุการณ์,อัลบั้ม,แท็ก,แฮชแท็ก,ความทรงจำ
 
 ### 프로모션 텍스트
 
@@ -822,7 +822,7 @@ https://m1zz.github.io/Gyeol/index-vi.html
 
 ### 이름
 
-Yeoul: Dòng thời gian thực
+Yeoul: Dòng thời gian nhật ký
 
 ### 부제
 
@@ -830,7 +830,7 @@ Kỷ niệm kèm hình ảnh
 
 ### 키워드
 
-nhật ký,cột mốc,lịch sử,du lịch,gia đình,em bé,sự kiện,album,cặp đôi,hashtag,cuộc sống,tốt nghiệp
+cột mốc,lịch sử,du lịch,gia đình,em bé,sự kiện,album,cặp đôi,hashtag,cuộc sống,tốt nghiệp,ngày cưới
 
 ### 프로모션 텍스트
 
@@ -884,7 +884,7 @@ https://m1zz.github.io/Gyeol/index-cs.html
 
 ### 이름
 
-Yeoul: osa skutečného času
+Yeoul: deník a časová osa
 
 ### 부제
 
@@ -892,7 +892,7 @@ Vzpomínky s fotkami
 
 ### 키워드
 
-deník,milníky,historie,výročí,cestování,rodina,miminko,události,album,pár,svatba,hashtag,život,výlet
+milníky,historie,výročí,cestování,rodina,miminko,události,album,pár,svatba,hashtag,život,výlet,dny
 
 ### 프로모션 텍스트
 
@@ -946,7 +946,7 @@ https://m1zz.github.io/Gyeol/index-da.html
 
 ### 이름
 
-Yeoul: Tidslinje i realtid
+Yeoul: Dagbog og tidslinje
 
 ### 부제
 
@@ -954,7 +954,7 @@ Minder med billeder
 
 ### 키워드
 
-dagbog,milepæle,historie,jubilæum,rejse,familie,baby,begivenheder,album,par,bryllup,hashtag,liv
+milepæle,historie,jubilæum,rejse,familie,baby,begivenheder,album,par,bryllup,hashtag,liv,fotos,dage
 
 ### 프로모션 텍스트
 
@@ -1070,7 +1070,7 @@ https://m1zz.github.io/Gyeol/index-fi.html
 
 ### 이름
 
-Yeoul: Todellinen aikajana
+Yeoul: Päiväkirja ja aikajana
 
 ### 부제
 
@@ -1078,7 +1078,7 @@ Muistot ja kuvat
 
 ### 키워드
 
-päiväkirja,virstanpylväät,historia,vuosipäivä,matka,perhe,vauva,tapahtumat,albumi,pariskunta,häät
+virstanpylväät,historia,vuosipäivä,matka,perhe,vauva,tapahtumat,albumi,pariskunta,häät,elämä,lapsi
 
 ### 프로모션 텍스트
 
@@ -1132,15 +1132,15 @@ https://m1zz.github.io/Gyeol/index-id.html
 
 ### 이름
 
-Yeoul: Linimasa Waktu Nyata
+Yeoul: Jurnal Foto & Linimasa
 
 ### 부제
 
-Kenangan bersama foto
+Jarak sesuai waktu sebenarnya
 
 ### 키워드
 
-jurnal,diari,bayi,tonggak,sejarah,hari jadi,wisata,keluarga,acara,album,pasangan,pernikahan,hashtag
+diari,bayi,tonggak,sejarah,hari jadi,wisata,keluarga,acara,album,pasangan,pernikahan,hashtag,momen
 
 ### 프로모션 텍스트
 
@@ -1194,7 +1194,7 @@ https://m1zz.github.io/Gyeol/index-nb.html
 
 ### 이름
 
-Yeoul: Tidslinje i sanntid
+Yeoul: Dagbok og tidslinje
 
 ### 부제
 
@@ -1202,7 +1202,7 @@ Minner med bilder
 
 ### 키워드
 
-dagbok,milepæler,historie,jubileum,reise,familie,baby,hendelser,album,par,bryllup,hashtag,liv,dager
+milepæler,historie,jubileum,reise,familie,baby,hendelser,album,par,bryllup,hashtag,liv,dager,fotos
 
 ### 프로모션 텍스트
 
@@ -1256,7 +1256,7 @@ https://m1zz.github.io/Gyeol/index-nl.html
 
 ### 이름
 
-Yeoul: Tijdlijn in echte tijd
+Yeoul: Dagboek en tijdlijn
 
 ### 부제
 
@@ -1264,7 +1264,7 @@ Herinneringen met foto’s
 
 ### 키워드
 
-dagboek,mijlpalen,geschiedenis,jubileum,reis,gezin,baby,gebeurtenissen,album,stel,bruiloft,hashtag
+mijlpalen,geschiedenis,jubileum,reis,gezin,baby,gebeurtenissen,album,stel,bruiloft,hashtag,leven
 
 ### 프로모션 텍스트
 
@@ -1318,7 +1318,7 @@ https://m1zz.github.io/Gyeol/index-pl.html
 
 ### 이름
 
-Yeoul: Oś czasu realnego czasu
+Yeoul: Dziennik i oś czasu
 
 ### 부제
 
@@ -1326,7 +1326,7 @@ Wspomnienia ze zdjęciami
 
 ### 키워드
 
-dziennik,kamienie milowe,historia,rocznica,podróż,rodzina,dziecko,wydarzenia,album,para,ślub,hashtag
+kamienie milowe,historia,rocznica,podróż,rodzina,dziecko,wydarzenia,album,para,ślub,hashtag,życie
 
 ### 프로모션 텍스트
 
@@ -1380,7 +1380,7 @@ https://m1zz.github.io/Gyeol/index-sv.html
 
 ### 이름
 
-Yeoul: Tidslinje i realtid
+Yeoul: Dagbok och tidslinje
 
 ### 부제
 
@@ -1388,7 +1388,7 @@ Minnen med bilder
 
 ### 키워드
 
-dagbok,milstolpar,historia,årsdag,resa,familj,bebis,händelser,album,par,bröllop,hashtag,liv,examen
+milstolpar,historia,årsdag,resa,familj,bebis,händelser,album,par,bröllop,hashtag,liv,examen,foton
 
 ### 프로모션 텍스트
 
@@ -1442,7 +1442,7 @@ https://m1zz.github.io/Gyeol/index-tr.html
 
 ### 이름
 
-Yeoul: Gerçek Zamanlı Çizelge
+Yeoul: Günlük ve Zaman Tüneli
 
 ### 부제
 
@@ -1450,7 +1450,7 @@ Fotoğraflı anılarınız
 
 ### 키워드
 
-günlük,hatıra,tarihçe,yıl dönümü,seyahat,aile,bebek,olaylar,albüm,çift,düğün,hashtag,hayat,mezuniyet
+hatıra,tarihçe,yıl dönümü,seyahat,aile,bebek,olaylar,albüm,çift,düğün,hashtag,hayat,mezuniyet,aşk
 
 ### 프로모션 텍스트
 
