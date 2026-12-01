@@ -1,3 +1,117 @@
+<!-- leeo-readme:v1 -->
+<div align="center">
+
+<img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/61/0a/98610adb-f98f-5443-bfa1-9943ada4aad9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" width="120" alt="여울 아이콘">
+
+# 여울 · Yeoul
+
+**사흘과 닷새는 3대 5로, 흐른 만큼 벌어지는 연표**
+
+*Events spaced by real time*
+
+<a href="https://apps.apple.com/kr/app/id6808471728"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" height="44" alt="App Store에서 받기"></a>
+&nbsp;&nbsp;<a href="https://m1zz.github.io/Gyeol/"><img src="https://img.shields.io/badge/소개_페이지-보기-1f6feb?style=for-the-badge" height="44" alt="소개 페이지"></a>
+
+iPhone · iPad
+
+<img src="docs/screenshots/marketing/ko/01-trip.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/02-iceland.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/03-expand.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/04-tag.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/05-editor.png" width="150" alt="스크린샷">
+
+</div>
+
+## 소개
+
+순간 사이의 간격이 실제로 흐른 시간만큼 벌어지는 세로 타임라인입니다.  
+사흘과 닷새는 3대 5로 벌어지고, 2년처럼 긴 공백은 점선으로 접혀 2년 4개월이라고 적힙니다. 지나온 시간의 리듬이 한눈에 보여요.
+
+#### 타임라인 여러 개
+
+- 아이의 성장, 연애, 이직, 여행처럼 주제마다 타임라인을 따로 만들고 이름과 색을 정할 수 있습니다.
+
+#### 순간마다 사진과 이야기
+
+- 날짜와 제목, 내용을 적고 사진을 붙입니다. 순간 날짜를 정하면 그날 찍은 사진을 사진 보관함에서 찾아 보여 주고, 원하는 사진이 없으면 직접 고를 수도 있어요.
+- 타임라인에서 순간을 누르면 사진과 내용이 그 자리에서 펼쳐집니다.
+
+#### 해시태그로 다시 엮기
+
+- 순간에 해시태그를 달면, 여러 타임라인에 흩어진 같은 태그의 순간을 모아 새 타임라인으로 볼 수 있습니다. 마음에 들면 그대로 저장해 두세요.
+
+#### 카드 디자인 네 가지
+
+- 글이 중심인 기본, 사진을 꽉 채우는 포스터, 필름, 여백 중에서 순간마다 어울리는 카드를 고릅니다.
+
+#### iPhone과 iPad에서
+
+- iCloud로 내 기기들끼리 같은 기록을 봅니다.
+
+#### 무료 · Plus · Pro
+
+- 무료로 타임라인 두 개를 그리고, 순간 · 사진 · 이야기는 제한 없이 남깁니다. 그날 사진 찾기, 해시태그로 모아 보기, 기본 · 포스터 카드, 텍스트로 내보내기도 무료예요.
+- Plus는 타임라인 무제한, 해시태그 타임라인 저장, 카드 디자인 네 가지 전부를 엽니다.
+- Pro는 Plus의 모든 것에 iCloud 동기화와 Siri · 단축어로 순간 추가를 더합니다.
+- Plus와 Pro는 주 · 월 · 연 구독이나 평생 구매 중에서 고를 수 있어요.
+
+#### 구독 안내
+
+- 여울 Plus와 Pro 구독은 자동 갱신 구독입니다. 갱신일 24시간 전까지 해지하지 않으면 Apple 계정으로 자동 결제되며, 설정의 구독 관리에서 언제든 해지할 수 있습니다.
+- 이용약관(EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+- 개인정보처리방침: https://m1zz.github.io/Gyeol/privacy.html
+
+## English
+
+<details>
+<summary><b>Yeoul: Photo Timeline Journal</b> — Events spaced by real time</summary>
+
+Yeoul is a vertical timeline where the space between events grows with the time that really passed.  
+Three days and five days sit 3:5 apart, and a long gap like two years folds into a dotted line labelled "2 years 4 months". The rhythm of your past shows at a glance.
+
+#### Multiple timelines
+
+- Make a separate timeline for each theme, such as a baby's growth, a romance, a new job or a trip, and give each its own name and color.
+
+- Photos and stories for every event
+- Write a date, a title and notes, then attach a photo. Pick the date and Yeoul finds the photos you took that day in your library, or you can choose one yourself.
+- Tap an event on the timeline and its photo and notes open right there.
+
+- Weave events together with hashtags
+- Add hashtags to your events and gather the events that share a tag, from all your timelines, into a new timeline. Save it if you like it.
+
+#### Four card designs
+
+- Choose the card that suits each event: Classic with text first, Poster with a full-bleed photo, Film, or Margin.
+
+#### On iPhone and iPad
+
+- iCloud keeps the same records on all of your devices.
+
+#### Free, Plus and Pro
+
+- Free lets you draw two timelines with unlimited events, photos and stories. Finding photos from that day, browsing by hashtag, the Classic and Poster cards and text export are free too.
+- Plus unlocks unlimited timelines, saved hashtag timelines and all four card designs.
+- Pro adds iCloud sync and adding events with Siri and Shortcuts on top of everything in Plus.
+- Plus and Pro are available as weekly, monthly or yearly subscriptions, or as a one-time lifetime purchase.
+
+#### Subscriptions
+
+- Yeoul Plus and Pro subscriptions renew automatically. Payment is charged to your Apple Account, and a subscription renews unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in Settings.
+- Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+- Privacy Policy: https://m1zz.github.io/Gyeol/privacy-en.html
+
+</details>
+
+## 만든 방식
+
+- iOS · Swift · SwiftUI
+- 지원: iPhone, iPad
+- 소개 페이지: https://m1zz.github.io/Gyeol/
+- App Store: https://apps.apple.com/kr/app/id6808471728
+
+## 개발 노트
+
+<details>
+<summary>이전 README · 개발 기록</summary>
+
+<!-- leeo-readme:old -->
 # 여울 — 타임라인 앱
 
 순간 사이의 거리가 **실제로 흐른 시간**만큼 벌어지는 세로 타임라인 앱.
@@ -137,3 +251,10 @@ iOS는 `UIBackgroundModes: remote-notification`이 있어야 변경이 즉시 �
 - 태그 이름 바꾸기·병합 (지금은 카드마다 고쳐야 함)
 - 타임라인 단위로 카드 디자인 일괄 변경
 - 카드 이미지로 내보내 공유하기
+<!-- /leeo-readme:old -->
+
+</details>
+
+---
+
+<p align="center">만든 사람 <a href="https://github.com/M1zz">Leeo</a> · 다른 앱도 보러 오세요</p>
