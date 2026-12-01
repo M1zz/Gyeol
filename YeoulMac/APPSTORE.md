@@ -27,7 +27,7 @@ https://m1zz.github.io/Gyeol/
 
 ### 키워드
 
-성장기록,인생기록,육아일기,회고,역사,이벤트,결혼,인생그래프,자서전,연대기,히스토리,기념일,추억,디데이,졸업,이직,해시태그,인생,기록,일기,앨범,연애,커플,가족,다이어리
+성장기록,인생기록,육아일기,회고,역사,이벤트,결혼,인생그래프,자서전,연대기,히스토리,기념일,추억,디데이,졸업,이직,해시태그,인생,기록,일기,앨범,연애,커플,가족,다이어리,연혁
 
 ### 프로모션 텍스트
 
@@ -461,7 +461,7 @@ Tus recuerdos con fotos
 
 ### 키워드
 
-diario,hitos,historia,aniversario,viaje,familia,bebé,eventos,álbum,pareja,boda,etiquetas,vida
+diario,hitos,historia,aniversario,viaje,familia,bebé,eventos,álbum,pareja,boda,etiquetas,vida,fechas
 
 ### 프로모션 텍스트
 
@@ -585,7 +585,7 @@ Vos souvenirs en photos
 
 ### 키워드
 
-journal,carnet,histoire,anniversaire,voyage,famille,bébé,événements,album,couple,mariage,tags
+journal,carnet,histoire,anniversaire,voyage,famille,bébé,événements,album,couple,mariage,tags,vie
 
 ### 프로모션 텍스트
 
@@ -647,7 +647,7 @@ I tuoi ricordi con le foto
 
 ### 키워드
 
-diario,cronologia,storia,anniversario,viaggio,famiglia,bebè,traguardi,album,coppia,matrimonio
+diario,cronologia,storia,anniversario,viaggio,famiglia,bebè,traguardi,album,coppia,matrimonio,vita
 
 ### 프로모션 텍스트
 
@@ -895,7 +895,7 @@ Vzpomínky s fotkami
 
 ### 키워드
 
-deník,milníky,historie,výročí,cestování,rodina,miminko,události,album,pár,svatba,hashtag,život
+deník,milníky,historie,výročí,cestování,rodina,miminko,události,album,pár,svatba,hashtag,život,výlet
 
 ### 프로모션 텍스트
 
@@ -1205,7 +1205,7 @@ Minner med bilder
 
 ### 키워드
 
-dagbok,milepæler,historie,jubileum,reise,familie,baby,hendelser,album,par,bryllup,hashtag,liv
+dagbok,milepæler,historie,jubileum,reise,familie,baby,hendelser,album,par,bryllup,hashtag,liv,dager
 
 ### 프로모션 텍스트
 
