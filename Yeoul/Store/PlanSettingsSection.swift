@@ -19,7 +19,28 @@ struct PlanSettingsSection: View {
 
     var body: some View {
         Section {
+            // 시트는 이 한 줄에만 단다. List 안의 Section 에 달면 줄마다 하나씩 붙어
+            // 같은 시트가 여럿 뜨려다 visionOS 에서는 아무것도 안 떴다 (1.0.7 심사 2.1a "See Plans 이 안 열림").
             LabeledContent("지금 쓰는 칸", value: purchases.ownedTier.title)
+                .sheet(item: $paywall) { route in
+                    PaywallView(highlight: route.feature, term: route.term)
+                }
+                .sheet(isPresented: $showingGraduation) {
+                    LeeoGraduationOfferView(graduate: purchases.product(ProEntitlement.graduateID)) {
+                        await purchases.refresh()
+                    }
+                    .presentationDetents([.medium, .large])
+                }
+                #if os(iOS)
+                .manageSubscriptionsSheet(isPresented: $showingManage)
+                #else
+                // 맥에는 구독 관리 시트가 없다. App Store 의 구독 화면을 연다.
+                .onChange(of: showingManage) { _, wanted in
+                    guard wanted else { return }
+                    showingManage = false
+                    openURL(URL(string: "https://apps.apple.com/account/subscriptions")!)
+                }
+                #endif
             if purchases.isGrandfathered {
                 Text("페이월이 생기기 전부터 써 주셔서 Pro를 평생 드려요.")
                     .foregroundStyle(.secondary)
@@ -44,25 +65,6 @@ struct PlanSettingsSection: View {
         } footer: {
             Text(syncFooter)
         }
-        .sheet(item: $paywall) { route in
-            PaywallView(highlight: route.feature, term: route.term)
-        }
-        .sheet(isPresented: $showingGraduation) {
-            LeeoGraduationOfferView(graduate: purchases.product(ProEntitlement.graduateID)) {
-                await purchases.refresh()
-            }
-            .presentationDetents([.medium, .large])
-        }
-        #if os(iOS)
-        .manageSubscriptionsSheet(isPresented: $showingManage)
-        #else
-        // 맥에는 구독 관리 시트가 없다. App Store 의 구독 화면을 연다.
-        .onChange(of: showingManage) { _, wanted in
-            guard wanted else { return }
-            showingManage = false
-            openURL(URL(string: "https://apps.apple.com/account/subscriptions")!)
-        }
-        #endif
     }
 
     /// 연 구독 중이면 졸업가를, 아니면 평생을 고른 페이월을 낸다.
