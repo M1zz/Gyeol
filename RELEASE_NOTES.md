@@ -3,6 +3,183 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.49.1
+
+### 앱스토어 (한국어)
+
+화면을 더 깔끔하게 정리했어요
+세끼나 보태줘에서 바로 순간을 남길 수 있어요
+의견 보내기 창이 새로워졌어요
+Vision Pro에서 요금제가 안 열리던 문제를 고쳤어요
+
+### App Store (English)
+
+Cleaner screens with less repetition
+Add a moment straight from Sekki or Botaejwo
+A fresh new look for sending feedback
+Plans now open properly on Apple Vision Pro
+
+### App Store (en-GB)
+
+Cleaner screens with less repetition
+Add a moment straight from Sekki or Botaejwo
+A fresh new look for sending feedback
+Plans now open properly on Apple Vision Pro
+
+### App Store (zh-Hans)
+
+界面更清爽，不再重复显示
+可直接从 Sekki 或 Botaejwo 添加瞬间
+意见反馈窗口焕然一新
+修复了在 Vision Pro 上无法打开方案的问题
+
+### App Store (zh-Hant)
+
+畫面更清爽，不再重複顯示
+可直接從 Sekki 或 Botaejwo 新增瞬間
+意見回饋視窗煥然一新
+修正在 Vision Pro 上無法開啟方案的問題
+
+### App Store (Japanese)
+
+画面をよりすっきり整理しました
+SekkiやBotaejwoからすぐに瞬間を残せます
+ご意見の送信画面が新しくなりました
+Vision Proでプランが開かない問題を修正
+
+### App Store (Russian)
+
+Экраны стали чище и понятнее
+Добавляйте моменты прямо из Sekki и Botaejwo
+Новое окно для отзывов
+Тарифы снова открываются на Vision Pro
+
+### App Store (Spanish)
+
+Pantallas más limpias y sin repeticiones
+Añade momentos desde Sekki o Botaejwo
+Nueva ventana para enviar comentarios
+Los planes ya se abren en Vision Pro
+
+### App Store (German)
+
+Aufgeräumtere Ansichten ohne Doppeltes
+Momente direkt aus Sekki oder Botaejwo
+Neues Fenster für Feedback
+Tarife öffnen sich wieder auf Vision Pro
+
+### App Store (French)
+
+Des écrans plus épurés
+Ajoutez un moment depuis Sekki ou Botaejwo
+Nouvelle fenêtre pour vos avis
+Les offres s’ouvrent bien sur Vision Pro
+
+### App Store (Italian)
+
+Schermate più pulite e ordinate
+Aggiungi momenti da Sekki o Botaejwo
+Nuova finestra per i suggerimenti
+I piani ora si aprono su Vision Pro
+
+### App Store (pt-BR)
+
+Telas mais limpas e sem repetição
+Adicione momentos direto do Sekki ou Botaejwo
+Nova janela para enviar sugestões
+Os planos agora abrem no Vision Pro
+
+### App Store (Thai)
+
+หน้าจอเรียบง่ายและสะอาดตาขึ้น
+เพิ่มช่วงเวลาได้ทันทีจาก Sekki หรือ Botaejwo
+หน้าส่งความคิดเห็นแบบใหม่
+แก้ปัญหาเปิดแพ็กเกจไม่ได้บน Vision Pro
+
+### App Store (Vietnamese)
+
+Màn hình gọn gàng hơn
+Thêm khoảnh khắc ngay từ Sekki hoặc Botaejwo
+Cửa sổ gửi góp ý mới
+Đã sửa lỗi không mở được gói trên Vision Pro
+
+### App Store (Czech)
+
+Přehlednější obrazovky bez opakování
+Přidejte okamžik přímo ze Sekki či Botaejwo
+Nové okno pro zpětnou vazbu
+Tarify se na Vision Pro už otevírají
+
+### App Store (Danish)
+
+Mere overskuelige skærme
+Tilføj øjeblikke direkte fra Sekki eller Botaejwo
+Nyt vindue til feedback
+Abonnementer åbner nu på Vision Pro
+
+### App Store (Greek)
+
+Πιο καθαρές οθόνες
+Προσθέστε στιγμές από Sekki ή Botaejwo
+Νέο παράθυρο για σχόλια
+Τα πακέτα ανοίγουν πλέον στο Vision Pro
+
+### App Store (Finnish)
+
+Selkeämmät näkymät
+Lisää hetki suoraan Sekkistä tai Botaejwosta
+Uusi palauteikkuna
+Tilaukset aukeavat nyt Vision Prolla
+
+### App Store (Indonesian)
+
+Tampilan lebih rapi dan bersih
+Tambah momen langsung dari Sekki atau Botaejwo
+Jendela kirim masukan yang baru
+Paket kini bisa dibuka di Vision Pro
+
+### App Store (Norwegian)
+
+Ryddigere skjermer
+Legg til øyeblikk rett fra Sekki eller Botaejwo
+Nytt vindu for tilbakemeldinger
+Abonnementer åpnes nå på Vision Pro
+
+### App Store (Dutch)
+
+Overzichtelijkere schermen
+Voeg momenten toe vanuit Sekki of Botaejwo
+Nieuw venster voor feedback
+Abonnementen openen nu op Vision Pro
+
+### App Store (Polish)
+
+Bardziej przejrzyste ekrany
+Dodawaj chwile prosto z Sekki lub Botaejwo
+Nowe okno do przesyłania opinii
+Plany otwierają się już na Vision Pro
+
+### App Store (Swedish)
+
+Renare skärmar utan upprepningar
+Lägg till ögonblick direkt från Sekki eller Botaejwo
+Nytt fönster för feedback
+Abonnemang öppnas nu på Vision Pro
+
+### App Store (Turkish)
+
+Daha sade ve düzenli ekranlar
+Sekki veya Botaejwo'dan hemen an ekleyin
+Geri bildirim penceresi yenilendi
+Vision Pro'da planlar artık açılıyor
+
+### App Store (Arabic)
+
+شاشات أكثر ترتيبًا ووضوحًا
+أضف لحظة مباشرة من Sekki أو Botaejwo
+نافذة جديدة لإرسال الملاحظات
+أصبحت الخطط تفتح على Vision Pro
+
 ## 1.0.7
 
 ### 앱스토어 (한국어)

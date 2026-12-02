@@ -3,6 +3,152 @@
 Mac App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.49.1
+
+### 앱스토어 (한국어)
+
+화면을 더 깔끔하게 정리했어요
+의견 보내기 창이 새로워졌어요
+자잘한 문제를 고쳤어요
+
+### App Store (English)
+
+Cleaner screens with less repetition
+A fresh new look for sending feedback
+Small fixes and improvements
+
+### App Store (en-GB)
+
+Cleaner screens with less repetition
+A fresh new look for sending feedback
+Small fixes and improvements
+
+### App Store (zh-Hans)
+
+界面更清爽，不再重复显示
+意见反馈窗口焕然一新
+修复了一些小问题
+
+### App Store (zh-Hant)
+
+畫面更清爽，不再重複顯示
+意見回饋視窗煥然一新
+修正了一些小問題
+
+### App Store (Japanese)
+
+画面をよりすっきり整理しました
+ご意見の送信画面が新しくなりました
+細かな問題を修正しました
+
+### App Store (Russian)
+
+Экраны стали чище и понятнее
+Новое окно для отзывов
+Мелкие исправления
+
+### App Store (Spanish)
+
+Pantallas más limpias y sin repeticiones
+Nueva ventana para enviar comentarios
+Pequeñas correcciones
+
+### App Store (German)
+
+Aufgeräumtere Ansichten ohne Doppeltes
+Neues Fenster für Feedback
+Kleine Fehler behoben
+
+### App Store (French)
+
+Des écrans plus épurés
+Nouvelle fenêtre pour vos avis
+Petites corrections
+
+### App Store (Italian)
+
+Schermate più pulite e ordinate
+Nuova finestra per i suggerimenti
+Piccole correzioni
+
+### App Store (pt-BR)
+
+Telas mais limpas e sem repetição
+Nova janela para enviar sugestões
+Pequenas correções
+
+### App Store (Thai)
+
+หน้าจอเรียบง่ายและสะอาดตาขึ้น
+หน้าส่งความคิดเห็นแบบใหม่
+แก้ไขปัญหาเล็กน้อย
+
+### App Store (Vietnamese)
+
+Màn hình gọn gàng hơn
+Cửa sổ gửi góp ý mới
+Sửa một số lỗi nhỏ
+
+### App Store (Czech)
+
+Přehlednější obrazovky bez opakování
+Nové okno pro zpětnou vazbu
+Drobné opravy
+
+### App Store (Danish)
+
+Mere overskuelige skærme
+Nyt vindue til feedback
+Små rettelser
+
+### App Store (Greek)
+
+Πιο καθαρές οθόνες
+Νέο παράθυρο για σχόλια
+Μικρές διορθώσεις
+
+### App Store (Finnish)
+
+Selkeämmät näkymät
+Uusi palauteikkuna
+Pieniä korjauksia
+
+### App Store (Indonesian)
+
+Tampilan lebih rapi dan bersih
+Jendela kirim masukan yang baru
+Perbaikan kecil
+
+### App Store (Norwegian)
+
+Ryddigere skjermer
+Nytt vindu for tilbakemeldinger
+Små rettelser
+
+### App Store (Dutch)
+
+Overzichtelijkere schermen
+Nieuw venster voor feedback
+Kleine verbeteringen
+
+### App Store (Polish)
+
+Bardziej przejrzyste ekrany
+Nowe okno do przesyłania opinii
+Drobne poprawki
+
+### App Store (Swedish)
+
+Renare skärmar utan upprepningar
+Nytt fönster för feedback
+Små förbättringar
+
+### App Store (Turkish)
+
+Daha sade ve düzenli ekranlar
+Geri bildirim penceresi yenilendi
+Küçük düzeltmeler
+
 ## 1.0.2
 
 ### 앱스토어 (한국어, ko)
