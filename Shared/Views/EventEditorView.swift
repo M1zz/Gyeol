@@ -20,6 +20,8 @@ struct EventEditorView: View {
     @State private var title: String
     @State private var note: String
     @State private var photoData: Data?
+    /// 메인 밖에서 푼 사진 (→ CardPhotoCache). 글을 칠 때마다 사진을 다시 풀지 않게.
+    @State private var editorPhoto: PlatformImage?
     @State private var pickerItem: PhotosPickerItem?
     @State private var isLoadingPhoto = false
     @State private var confirmDelete = false
@@ -175,7 +177,7 @@ struct EventEditorView: View {
                 }
 
                 Section("사진") {
-                    if let photoData, let image = PlatformImage(data: photoData) {
+                    if let photoData, let image = CardPhotoCache.cached(photoData) ?? editorPhoto {
                         Color.clear
                             .frame(height: 180)
                             .overlay {
@@ -244,6 +246,10 @@ struct EventEditorView: View {
                 access.paywall(.cardStyles)
             }
             .onChange(of: date) { _, _ in finder.reset() }
+            .task(id: photoData) {
+                guard let photoData else { editorPhoto = nil; return }
+                editorPhoto = await CardPhotoCache.load(photoData)
+            }
             .task {
                 if startsWithDayPhotos { await finder.find(on: date) }
             }

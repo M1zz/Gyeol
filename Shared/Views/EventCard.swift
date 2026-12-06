@@ -12,7 +12,8 @@ struct CardContent {
 
     var displayTitle: String { title.isEmpty ? String(localized: "제목 없음") : title }
     var hasTitle: Bool { !title.isEmpty }
-    var image: PlatformImage? { photoData.flatMap(PlatformImage.init(data:)) }
+    /// 풀어 둔 사진. `EventCard` 가 메인 밖에서 풀어 채운다 (→ CardPhotoCache).
+    var image: PlatformImage?
 }
 
 struct EventCard: View {
@@ -24,7 +25,27 @@ struct EventCard: View {
     var tagsAreLinks: Bool = true
     var onEdit: (() -> Void)?
 
+    /// 방금 메인 밖에서 푼 사진. 캐시에 없을 때만 쓰고, 이것이 바뀌면 카드가 다시 그려진다.
+    @State private var decodedPhoto: PlatformImage?
+
     var body: some View {
+        cardForStyle(content: contentWithPhoto)
+            .task(id: content.photoData) {
+                guard let data = content.photoData else { decodedPhoto = nil; return }
+                decodedPhoto = await CardPhotoCache.load(data)
+            }
+    }
+
+    private var contentWithPhoto: CardContent {
+        var content = content
+        if let data = content.photoData {
+            content.image = CardPhotoCache.cached(data) ?? decodedPhoto
+        }
+        return content
+    }
+
+    @ViewBuilder
+    private func cardForStyle(content: CardContent) -> some View {
         switch style {
         case .classic:
             ClassicCard(content: content, color: color, isExpanded: isExpanded,

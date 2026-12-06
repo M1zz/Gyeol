@@ -75,7 +75,8 @@ final class DayPhotoFinder: ObservableObject {
             }
         }
         guard let raw else { return nil }
-        return ImageCompressor.jpeg(from: raw)
+        // 원본(수천만 화소 HEIC)을 풀고 줄이는 일은 메인 밖에서 — 이 클래스는 메인 액터다.
+        return await Task.detached(priority: .userInitiated) { ImageCompressor.jpeg(from: raw) }.value
     }
 
     private static func thumbnail(for asset: PHAsset) async -> PlatformImage? {
