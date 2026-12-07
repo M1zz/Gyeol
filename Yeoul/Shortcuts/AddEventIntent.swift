@@ -26,11 +26,20 @@ struct TimelineEntity: AppEntity {
     }
 }
 
-struct TimelineEntityQuery: EntityQuery {
+struct TimelineEntityQuery: EntityStringQuery {
     @MainActor
     func entities(for identifiers: [String]) async throws -> [TimelineEntity] {
         let wanted = Set(identifiers)
         return try Self.ownTimelines().map(TimelineEntity.init).filter { wanted.contains($0.id) }
+    }
+
+    /// "여울에 육아 일기 기록하기" — 이름 일부로도 찾는다
+    @MainActor
+    func entities(matching string: String) async throws -> [TimelineEntity] {
+        let needle = string.trimmingCharacters(in: .whitespacesAndNewlines)
+        return try Self.ownTimelines()
+            .filter { $0.name.localizedCaseInsensitiveContains(needle) || needle.localizedCaseInsensitiveContains($0.name) }
+            .map(TimelineEntity.init)
     }
 
     @MainActor
@@ -67,7 +76,7 @@ struct AddEventIntent: AppIntent, ForegroundContinuableIntent {
     }
 
     @MainActor
-    func perform() async throws -> some IntentResult & ProvidesDialog {
+    func perform() async throws -> some IntentResult & ReturnsValue<EventEntity> & ProvidesDialog {
         // Siri · 단축어로 남기기는 Pro 다. 막힌 분은 앱을 열어 그 자리에서 Pro 를 보여 준다.
         guard ProEntitlement.tier >= PlanFeature.siri.tier else {
             throw needsToContinueInForegroundError("Siri와 단축어로 기록하기는 여울 Pro에서 열려요. 앱에서 확인해 주세요.") {
@@ -89,7 +98,8 @@ struct AddEventIntent: AppIntent, ForegroundContinuableIntent {
         try AppContainer.shared.mainContext.save()
         AppActivity.eventSaved(true)
 
-        return .result(dialog: "‘\(target.name)’에 ‘\(title)’을(를) 남겼어요.")
+        // 남긴 순간을 돌려준다 — 다음 동작(메시지 · 메모 · 캘린더)이 글 · 날짜로 받는다
+        return .result(value: EventEntity(event), dialog: "‘\(target.name)’에 ‘\(title)’을(를) 남겼어요.")
     }
 }
 

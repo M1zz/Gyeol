@@ -1,5 +1,6 @@
 import AppIntents
 import CoreSpotlight
+import CoreTransferable
 import SwiftData
 import Foundation
 
@@ -33,6 +34,18 @@ struct EventEntity: AppEntity {
         tags = event.tags
         date = event.date
         timelineName = event.timeline?.name ?? ""
+    }
+}
+
+/// 단축어에서 글을 받는 동작으로 넘기면 "제목 · 날짜 · 타임라인" 과 메모가 간다
+extension EventEntity: Transferable {
+    static var transferRepresentation: some TransferRepresentation {
+        ProxyRepresentation { entity in
+            let head = [entity.title, entity.date.formatted(AppLocale.dateStyle(.abbreviated)), entity.timelineName]
+                .filter { !$0.isEmpty }
+                .joined(separator: " · ")
+            return entity.note.isEmpty ? head : head + "\n" + entity.note
+        }
     }
 }
 

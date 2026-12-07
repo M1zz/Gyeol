@@ -5,6 +5,8 @@ import LeeoKit
 
 @main
 struct YeoulMacApp: App {
+    @Environment(\.scenePhase) private var scenePhase
+
     init() {
         // LeeoKit 계약을 켜는 한 줄 (→ Yeoul/YeoulSpec.swift). iOS 앱과 같은 계약 · 같은 상품을 쓴다.
         // 통계 · 진단 · 플래그는 FeedbackHub(CloudKit)를 쓴다 — 그 컨테이너 권한은 Config/macOS.entitlements 에 있다.
@@ -47,6 +49,11 @@ struct YeoulMacApp: App {
                 .planRoot()
                 // 유료가 되면 축하, 모든 사용자에게 한 번은 감사 인사 (LeeoKit)
                 .leeoCelebrations(appName: YeoulSpec.displayName)
+                // Siri · Spotlight 가 맥에서도 기록을 찾게 한다 — 열 때 한 번, 뒤로 보낼 때마다 (iOS 와 같은 Yeoul/Shortcuts)
+                .task { await EventEntityQuery.reindex() }
+                .onChange(of: scenePhase) { _, phase in
+                    if phase == .background { Task { await EventEntityQuery.reindex() } }
+                }
         }
         .modelContainer(Self.container)
         .defaultSize(width: 1180, height: 820)
