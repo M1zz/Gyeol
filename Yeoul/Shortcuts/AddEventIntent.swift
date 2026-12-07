@@ -1,4 +1,5 @@
 import AppIntents
+import CoreTransferable
 import SwiftData
 import Foundation
 
@@ -23,6 +24,13 @@ struct TimelineEntity: AppEntity {
 
     static func encode(_ identifier: PersistentIdentifier) -> String {
         (try? JSONEncoder().encode(identifier)).flatMap { String(data: $0, encoding: .utf8) } ?? ""
+    }
+}
+
+/// 단축어에서 글로 넘기면 타임라인 이름이 간다.
+extension TimelineEntity: Transferable {
+    static var transferRepresentation: some TransferRepresentation {
+        ProxyRepresentation(exporting: \.name)
     }
 }
 
@@ -133,6 +141,16 @@ struct YeoulShortcuts: AppShortcutsProvider {
             ],
             shortTitle: "이맘때 기록",
             systemImageName: "clock.arrow.circlepath"
+        )
+        AppShortcut(
+            intent: LatestEventIntent(),
+            phrases: [
+                "\(.applicationName)에서 \(\.$timeline) 마지막 순간",
+                "\(.applicationName)에서 \(\.$timeline) 마지막으로 남긴 거",
+                "\(.applicationName) 마지막 순간",
+            ],
+            shortTitle: "마지막 순간",
+            systemImageName: "clock.badge.checkmark"
         )
     }
 }

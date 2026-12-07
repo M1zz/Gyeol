@@ -7,6 +7,10 @@ import Foundation
 // 지난 기록을 Siri · Spotlight 가 찾게 한다.
 //  - Spotlight: 순간마다 제목 · 메모 · 태그 · 날짜를 싣는다(iOS 18+). 누르면 그 타임라인이 열린다.
 //  - "여울 이맘때": 지난해들의 오늘 앞뒤 사흘에 남긴 일을 알려 준다.
+//  - "여울에서 ○○ 마지막 순간": 그 타임라인에 가장 최근 남긴 순간과 지난 시간을 알려 준다.
+//  지난 기록은 사적인 글이라 읽는 동작은 기기 잠금을 풀어야 돈다.
+//  Apple Intelligence 의 journal 스키마는 '어느 타임라인에' 가 없는 한 줄 일기 모델이고 Siri 로 남기기는 Pro 라
+//  여울의 순간(타임라인에 속함)과 맞지 않아 쓰지 않는다.
 // 저장소는 AddEventIntent 와 같은 AppContainer.shared.
 
 struct EventEntity: AppEntity {
@@ -14,11 +18,15 @@ struct EventEntity: AppEntity {
     static let defaultQuery = EventEntityQuery()
 
     let id: String
-    let title: String
-    let note: String
     let tags: [String]
-    let date: Date
-    let timelineName: String
+    @Property(title: "제목")
+    var title: String
+    @Property(title: "내용")
+    var note: String
+    @Property(title: "날짜")
+    var date: Date
+    @Property(title: "타임라인")
+    var timelineName: String
 
     var displayRepresentation: DisplayRepresentation {
         DisplayRepresentation(
@@ -29,9 +37,9 @@ struct EventEntity: AppEntity {
 
     init(_ event: TimelineEvent) {
         id = TimelineEntity.encode(event.persistentModelID)
+        tags = event.tags
         title = event.title
         note = event.note
-        tags = event.tags
         date = event.date
         timelineName = event.timeline?.name ?? ""
     }
@@ -102,6 +110,7 @@ struct EventEntityQuery: EntityStringQuery {
 struct OnThisDayIntent: AppIntent {
     static let title: LocalizedStringResource = "이맘때 기록"
     static let description = IntentDescription("지난해 이맘때 남긴 기록을 찾아 알려 줘요.")
+    static let authenticationPolicy: IntentAuthenticationPolicy = .requiresAuthentication
 
     @MainActor
     func perform() async throws -> some IntentResult & ReturnsValue<[EventEntity]> & ProvidesDialog {
@@ -123,6 +132,38 @@ struct OnThisDayIntent: AppIntent {
             value: found.map(EventEntity.init),
             dialog: "\(yearsAgo)년 전 이맘때, ‘\(latest.title)’을(를) 남겼어요."
         )
+    }
+}
+
+/// 그 타임라인에 가장 최근 남긴 순간. "마지막으로 ~한 게 언제였지?" 에 답한다.
+struct LatestEventIntent: AppIntent {
+    static let title: LocalizedStringResource = "마지막 순간"
+    static let description = IntentDescription("고른 타임라인에 가장 최근 남긴 순간과 그로부터 지난 시간을 알려 줘요.")
+    static let authenticationPolicy: IntentAuthenticationPolicy = .requiresAuthentication
+
+    @Parameter(title: "타임라인", description: "마지막 순간을 볼 타임라인",
+               requestValueDialog: "어느 타임라인인가요?")
+    var timeline: TimelineEntity
+
+    static var parameterSummary: some ParameterSummary {
+        Summary("\(\.$timeline)의 마지막 순간")
+    }
+
+    @MainActor
+    func perform() async throws -> some IntentResult & ReturnsValue<EventEntity?> & ProvidesDialog {
+        guard let target = try TimelineEntityQuery.ownTimelines().first(where: {
+            TimelineEntity.encode($0.persistentModelID) == timeline.id
+        }) else {
+            throw AddEventError.timelineMissing
+        }
+        guard let latest = target.latestEvent() else {
+            return .result(value: nil, dialog: "‘\(target.name)’에는 아직 남긴 순간이 없어요.")
+        }
+        let calendar = AppLocale.calendar
+        let dialog: IntentDialog = calendar.isDateInToday(latest.date)
+            ? "‘\(target.name)’의 마지막 순간은 오늘 남긴 ‘\(latest.title)’이에요."
+            : "‘\(target.name)’의 마지막 순간은 ‘\(latest.title)’, \(DurationLabel.between(latest.date, .now)) 전이에요."
+        return .result(value: EventEntity(latest), dialog: dialog)
     }
 }
 

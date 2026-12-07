@@ -139,6 +139,20 @@ final class TimelineModelTests: XCTestCase {
         XCTAssertEqual(timeline.sortedEvents.map(\.title), ["태어남", "첫 미소", "걸음"])
     }
 
+    func testLatestEventSkipsFutureMoments() throws {
+        let context = container.mainContext
+        let timeline = Timeline(name: "이직", colorHex: TimelinePalette.hexes[0])
+        context.insert(timeline)
+        let now = Date(timeIntervalSince1970: 2_000_000)
+        timeline.add(TimelineEvent(date: now.addingTimeInterval(-300), title: "면접"))
+        timeline.add(TimelineEvent(date: now.addingTimeInterval(-100), title: "합격"))
+        timeline.add(TimelineEvent(date: now.addingTimeInterval(500), title: "첫 출근"))
+        try context.save()
+
+        XCTAssertEqual(timeline.latestEvent(asOf: now)?.title, "합격")
+        XCTAssertNil(Timeline(name: "빈", colorHex: TimelinePalette.hexes[0]).latestEvent(asOf: now))
+    }
+
     func testHasTagIgnoresCase() {
         let event = TimelineEvent(date: .now, title: "키노트", tags: ["WWDC"])
         XCTAssertTrue(event.hasTag("wwdc"))

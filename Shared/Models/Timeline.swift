@@ -29,6 +29,11 @@ final class Timeline {
 
     var sortedEvents: [TimelineEvent] { (events ?? []).chronological }
 
+    /// 지금까지 남긴 순간 중 가장 최근 것. 앞날로 적어 둔 순간은 뺀다 (→ Siri "마지막 순간").
+    func latestEvent(asOf now: Date = .now) -> TimelineEvent? {
+        sortedEvents.last { $0.date <= now }
+    }
+
     func add(_ event: TimelineEvent) {
         if events == nil { events = [] }
         events?.append(event)
