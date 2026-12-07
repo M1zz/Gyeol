@@ -145,7 +145,8 @@ struct TimelineListView: View {
                     }
                 }
             }
-            .navigationTitle("여울")
+            .navigationTitle("")
+            .navigationBarTitleDisplayMode(.inline)
             .navigationDestination(for: Timeline.self) { timeline in
                 TimelineDetailView(timeline: timeline)
                     .onAppear { opened = timeline }
