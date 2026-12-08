@@ -3,6 +3,183 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.50.1
+
+### 앱스토어 (한국어)
+
+Siri에게 타임라인의 마지막 순간을 물어보세요
+단축어에서 남긴 순간을 이어 쓸 수 있어요
+사진이 많은 화면이 더 부드럽게 움직여요
+첫 화면이 더 깔끔해졌어요
+
+### App Store (English)
+
+Ask Siri for a timeline's latest moment
+Use saved moments in your shortcuts
+Photo-heavy screens scroll more smoothly
+A cleaner first screen
+
+### App Store (en-GB)
+
+Ask Siri for a timeline's latest moment
+Use saved moments in your shortcuts
+Photo-heavy screens scroll more smoothly
+A tidier first screen
+
+### App Store (Chinese Simplified, zh-Hans)
+
+问问 Siri 时间轴上最近的一刻
+可在快捷指令中接着使用记下的时刻
+照片多的页面滑动更流畅
+首页更简洁
+
+### App Store (Chinese Traditional, zh-Hant)
+
+問問 Siri 時間軸上最近的一刻
+可在捷徑中接續使用記下的時刻
+照片多的畫面捲動更順暢
+首頁更簡潔
+
+### App Store (Japanese, ja)
+
+Siriにタイムラインの最新の瞬間を聞けます
+残した瞬間をショートカットで使えます
+写真の多い画面がなめらかになりました
+最初の画面がすっきりしました
+
+### App Store (Russian, ru)
+
+Спросите Siri о последнем моменте ленты
+Используйте записи в «Командах»
+Экраны с фото листаются плавнее
+Главный экран стал чище
+
+### App Store (Spanish, es-ES)
+
+Pregunta a Siri por tu último momento
+Usa tus momentos en Atajos
+Las pantallas con fotos van más fluidas
+Pantalla de inicio más limpia
+
+### App Store (German, de-DE)
+
+Frag Siri nach deinem letzten Moment
+Nutze Momente in deinen Kurzbefehlen
+Ansichten mit Fotos laufen flüssiger
+Aufgeräumter Startbildschirm
+
+### App Store (French, fr-FR)
+
+Demandez à Siri votre dernier moment
+Utilisez vos moments dans Raccourcis
+Les écrans avec photos sont plus fluides
+Un écran d’accueil plus épuré
+
+### App Store (Italian, it)
+
+Chiedi a Siri il tuo ultimo momento
+Usa i tuoi momenti in Comandi Rapidi
+Schermate con foto più fluide
+Schermata iniziale più pulita
+
+### App Store (Portuguese, pt-BR)
+
+Pergunte à Siri seu último momento
+Use seus momentos no app Atalhos
+Telas com fotos estão mais fluidas
+Tela inicial mais limpa
+
+### App Store (Thai, th)
+
+ถาม Siri ถึงช่วงเวลาล่าสุดในไทม์ไลน์
+ใช้ช่วงเวลาที่บันทึกในคำสั่งลัดได้
+หน้าที่มีรูปเยอะเลื่อนลื่นขึ้น
+หน้าแรกดูสะอาดตาขึ้น
+
+### App Store (Vietnamese, vi)
+
+Hỏi Siri về khoảnh khắc gần nhất
+Dùng khoảnh khắc đã lưu trong Phím tắt
+Màn hình nhiều ảnh cuộn mượt hơn
+Màn hình đầu gọn gàng hơn
+
+### App Store (Czech, cs)
+
+Zeptejte se Siri na poslední okamžik
+Používejte okamžiky ve Zkratkách
+Obrazovky s fotkami běží plynuleji
+Přehlednější úvodní obrazovka
+
+### App Store (Danish, da)
+
+Spørg Siri om dit seneste øjeblik
+Brug dine øjeblikke i Genveje
+Skærme med fotos kører mere flydende
+En renere startskærm
+
+### App Store (Greek, el)
+
+Ρωτήστε το Siri για την τελευταία στιγμή
+Χρησιμοποιήστε στιγμές στις Συντομεύσεις
+Πιο ομαλές οθόνες με φωτογραφίες
+Πιο καθαρή αρχική οθόνη
+
+### App Store (Finnish, fi)
+
+Kysy Siriltä viimeisin hetkesi
+Käytä hetkiä Pikakomennoissa
+Kuvanäkymät toimivat sulavammin
+Selkeämpi aloitusnäkymä
+
+### App Store (Indonesian, id)
+
+Tanya Siri soal momen terakhirmu
+Pakai momen tersimpan di Pintasan
+Layar penuh foto kini lebih lancar
+Layar awal lebih rapi
+
+### App Store (Norwegian, nb)
+
+Spør Siri om ditt siste øyeblikk
+Bruk øyeblikkene dine i Snarveier
+Skjermer med bilder flyter bedre
+En ryddigere startskjerm
+
+### App Store (Dutch, nl-NL)
+
+Vraag Siri naar je laatste moment
+Gebruik je momenten in Opdrachten
+Schermen met foto's werken soepeler
+Een rustiger beginscherm
+
+### App Store (Polish, pl)
+
+Zapytaj Siri o ostatnią chwilę
+Używaj swoich chwil w Skrótach
+Ekrany ze zdjęciami działają płynniej
+Czytelniejszy ekran główny
+
+### App Store (Swedish, sv)
+
+Fråga Siri om ditt senaste ögonblick
+Använd dina ögonblick i Genvägar
+Skärmar med bilder flyter bättre
+En renare startskärm
+
+### App Store (Turkish, tr)
+
+Siri'ye son anınızı sorun
+Anlarınızı Kestirmeler'de kullanın
+Fotoğraflı ekranlar daha akıcı
+Daha sade bir açılış ekranı
+
+### App Store (Arabic, ar-SA)
+
+اسأل Siri عن آخر لحظة في خطك الزمني
+استخدم لحظاتك المحفوظة في الاختصارات
+الشاشات المليئة بالصور أصبحت أكثر سلاسة
+شاشة رئيسية أكثر ترتيبًا
+
 ## 2026.49.1
 
 ### 앱스토어 (한국어)
