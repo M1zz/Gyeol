@@ -9,8 +9,14 @@ struct SettingsView: View {
     var body: some View {
         NavigationStack {
             List {
-                // 지금 쓰는 칸 · 요금제 · 평생으로 바꾸기 · 구매 복원 · iCloud 동기화 (→ Store/PlanSettingsSection.swift)
-                PlanSettingsSection()
+                // 요금제와 응원: 지금 쓰는 칸 · 요금제 · 평생으로 바꾸기, 응원 · 선물, 구매 복원.
+                // 그 아래 iCloud 동기화 (→ Store/PlanSettingsSection.swift)
+                PlanSettingsSection {
+                    LeeoTipJarLink<YeoulSpec>(tipJar: YeoulSpec.tipJar)
+                    if let first = PurchaseManager.shared.store.gifts.first, let last = PurchaseManager.shared.store.gifts.last {
+                        GiftLink(first: first, last: last, gifts: PurchaseManager.shared.store.gifts)
+                    }
+                }
 
                 Section {
                     Button {
@@ -26,10 +32,6 @@ struct SettingsView: View {
                     // 앱 안 피드백 · 보낸 의견의 답장 · 리뷰 남기기 · 개인정보 처리방침 · 지원 페이지 · 버전
                     LeeoSupportSection<YeoulSpec>()
                     LeeoShareAppLink<YeoulSpec>()
-                    LeeoTipJarLink<YeoulSpec>(tipJar: YeoulSpec.tipJar)
-                    if let first = PurchaseManager.shared.store.gifts.first, let last = PurchaseManager.shared.store.gifts.last {
-                        GiftLink(first: first, last: last, gifts: PurchaseManager.shared.store.gifts)
-                    }
                 } header: {
                     Text("지원")
                 }

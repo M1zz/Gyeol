@@ -2,8 +2,10 @@ import SwiftUI
 import StoreKit
 import LeeoKit
 
-/// 설정 ▸ 요금제. 지금 쓰는 칸 · 요금제 보기 · 구독 관리 · 평생으로 바꾸기 · 구매 복원 · iCloud 동기화.
-struct PlanSettingsSection: View {
+/// 설정 맨 위 ▸ 요금제와 응원. 지금 쓰는 칸 · 요금제 보기 · 구독 관리 · 평생으로 바꾸기,
+/// 그 아래 응원 · 선물(`supportRows`, 설정이 넣는다) · 구매 복원. iCloud 동기화는 바로 아래 칸에 따로 선다.
+struct PlanSettingsSection<SupportRows: View>: View {
+    private let supportRows: SupportRows
     @State private var purchases = PurchaseManager.shared
     @State private var paywall: PaywallRoute?
     @State private var showingGraduation = false
@@ -15,6 +17,10 @@ struct PlanSettingsSection: View {
         var feature: PlanFeature?
         var term: LeeoPlanTerm?
         var id: String { "\(feature?.rawValue ?? "settings").\(term?.rawValue ?? "")" }
+    }
+
+    init(@ViewBuilder supportRows: () -> SupportRows) {
+        self.supportRows = supportRows()
     }
 
     var body: some View {
@@ -55,13 +61,17 @@ struct PlanSettingsSection: View {
                     Button(LeeoLadderText.switchToLifetimeEntry) { switchToLifetime() }
                 }
             }
+            supportRows
             Button("구매 복원") { Task { await purchases.restore() } }
                 .disabled(purchases.isWorking)
+        } header: {
+            Text(LeeoTipText.planSection)
+        }
+
+        Section {
             Toggle(isOn: Binding(get: { syncWanted && purchases.allows(.iCloudSync) }, set: setSync)) {
                 Label("iCloud 동기화", systemImage: "icloud")
             }
-        } header: {
-            Text("요금제")
         } footer: {
             Text(syncFooter)
         }
@@ -94,4 +104,9 @@ struct PlanSettingsSection: View {
             ? String(localized: "기록은 이 기기에만 저장돼요.")
             : String(localized: "기록은 이 기기에만 저장돼요. iCloud 동기화는 Pro에서 켤 수 있어요.")
     }
+}
+
+extension PlanSettingsSection where SupportRows == EmptyView {
+    /// 응원 · 선물 줄이 없는 설정(맥)
+    init() { self.init { EmptyView() } }
 }
