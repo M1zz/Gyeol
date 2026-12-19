@@ -18,6 +18,11 @@ struct SettingsView: View {
                     }
                 }
 
+                // 지난해 오늘 남긴 순간을 정한 시각에 — 무료 (→ ComebackReminder.swift)
+                Section {
+                    ComebackReminderRows(title: "지난해 오늘 알림")
+                }
+
                 Section {
                     Button {
                         showingOnboarding = true

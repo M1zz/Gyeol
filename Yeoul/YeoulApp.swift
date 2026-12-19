@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import TipKit
 import LeeoKit
+import UserNotifications
 
 @main
 struct YeoulApp: App {
@@ -32,6 +33,9 @@ struct YeoulApp: App {
 
         // 타임라인 화면의 사용 팁 (Shared/Support/FeatureTips.swift)
         try? Tips.configure()
+
+        // 지난해 오늘의 순간 알림을 누르면 그 타임라인을 연다 (→ ComebackReminder.swift).
+        UNUserNotificationCenter.current().delegate = ComebackReminderDelegate.shared
     }
 
     var body: some Scene {
@@ -54,6 +58,8 @@ struct YeoulApp: App {
                 .task { await EventEntityQuery.reindex() }
                 .onChange(of: scenePhase) { _, phase in
                     if phase == .background { Task { await EventEntityQuery.reindex() } }
+                    // 지난해 오늘의 순간 알림을 지금 기록으로 다시 채운다.
+                    if phase == .background { ComebackReminder.refresh() }
                 }
                 // 세끼 · 보태줘가 넘긴 순간: 날짜를 채운 '순간 추가' 를 연다 (→ YeoulRouter.swift 의 MomentDraft).
                 .onOpenURL { url in
