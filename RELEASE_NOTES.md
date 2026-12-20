@@ -3,6 +3,158 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.52.1
+
+### 앱스토어 (한국어)
+
+마지막 순간에서 며칠이 흘렀는지 위젯으로 봐요
+몇 해 전 오늘 남긴 글이 있으면 알려 드려요
+더 안정적이고 매끄럽게 다듬었어요
+
+### App Store (en)
+
+See how many days have passed since your last moment
+We remind you of what you wrote on this day years ago
+Smoother and more reliable overall
+
+### App Store (en-GB)
+
+See how many days have passed since your last moment
+We remind you of what you wrote on this day years ago
+Smoother and more reliable overall
+
+### App Store (zh-Hans)
+
+在小组件里看距离上一个瞬间过了几天
+提醒你几年前的今天写下的文字
+整体更稳定、更流畅
+
+### App Store (zh-Hant)
+
+在小工具裡看距離上一個瞬間過了幾天
+提醒你幾年前的今天寫下的文字
+整體更穩定、更流暢
+
+### App Store (ja)
+
+最後の瞬間から何日たったかウィジェットで見られます
+何年か前の今日に書いた記録をお知らせします
+全体の安定性と動きを改善しました
+
+### App Store (ru)
+
+Виджет покажет, сколько дней прошло с последней записи
+Напомним, что вы писали в этот день годы назад
+Приложение стало стабильнее и плавнее
+
+### App Store (es)
+
+Mira cuántos días pasaron desde tu último momento
+Te recordamos lo que escribiste un día como hoy
+Más estable y fluida en general
+
+### App Store (de)
+
+Sieh im Widget, wie lange dein letzter Moment her ist
+Erinnerung an das, was du heute vor Jahren schriebst
+Insgesamt stabiler und flüssiger
+
+### App Store (fr)
+
+Voyez les jours écoulés depuis votre dernier moment
+Un rappel de ce que vous écriviez ce jour-là
+Plus stable et plus fluide
+
+### App Store (it)
+
+Guarda quanti giorni sono passati dall'ultimo momento
+Ti ricordiamo cosa scrivevi in questo giorno
+Più stabile e fluida in generale
+
+### App Store (pt-BR)
+
+Veja quantos dias passaram desde o último momento
+Lembramos o que você escreveu neste dia
+Mais estável e fluido no geral
+
+### App Store (th)
+
+ดูว่าผ่านมากี่วันจากช่วงเวลาล่าสุด
+เตือนสิ่งที่เคยเขียนไว้ในวันนี้เมื่อหลายปีก่อน
+ทำงานเสถียรและลื่นไหลขึ้น
+
+### App Store (vi)
+
+Xem đã bao nhiêu ngày kể từ khoảnh khắc cuối
+Nhắc lại điều bạn viết vào ngày này năm xưa
+Ổn định và mượt mà hơn
+
+### App Store (cs)
+
+Uvidíte, kolik dní uplynulo od poslední chvíle
+Připomeneme, co jste psali tento den před lety
+Celkově stabilnější a plynulejší
+
+### App Store (da)
+
+Se hvor mange dage der er gået siden sidste øjeblik
+Vi minder om det du skrev på denne dag
+Generelt mere stabil og smidig
+
+### App Store (el)
+
+Δείτε πόσες μέρες πέρασαν από την τελευταία στιγμή
+Σας θυμίζουμε τι γράψατε σαν σήμερα
+Πιο σταθερή και ομαλή λειτουργία
+
+### App Store (fi)
+
+Näe montako päivää viime hetkestä on kulunut
+Muistutamme, mitä kirjoitit tänään vuosia sitten
+Vakaampi ja sujuvampi kokonaisuus
+
+### App Store (id)
+
+Lihat berapa hari berlalu sejak momen terakhir
+Kami ingatkan tulisan Anda di hari ini dulu
+Lebih stabil dan lancar
+
+### App Store (nb)
+
+Se hvor mange dager siden siste øyeblikk
+Vi minner deg på hva du skrev denne dagen før
+Mer stabil og jevnere i bruk
+
+### App Store (nl)
+
+Zie hoeveel dagen je laatste moment geleden is
+Een herinnering aan wat je jaren terug vandaag schreef
+Stabieler en soepeler in gebruik
+
+### App Store (pl)
+
+Zobacz, ile dni minęło od ostatniej chwili
+Przypomnimy, co pisałeś tego dnia przed laty
+Stabilniejsze i płynniejsze działanie
+
+### App Store (sv)
+
+Se hur många dagar som gått sedan senaste stunden
+Vi påminner om vad du skrev den här dagen förr
+Stabilare och smidigare överlag
+
+### App Store (tr)
+
+Son anınızdan beri kaç gün geçtiğini görün
+Yıllar önce bugün yazdıklarınızı hatırlatırız
+Daha kararlı ve akıcı çalışma
+
+### App Store (ar)
+
+شاهد كم يومًا مضى منذ آخر لحظة سجلتها
+نذكّرك بما كتبته في مثل هذا اليوم
+أداء أكثر استقرارًا وسلاسة
+
 ## 2026.50.2
 
 ### 앱스토어 (한국어)
