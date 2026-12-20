@@ -60,12 +60,27 @@ struct YeoulApp: App {
                     if phase == .background { Task { await EventEntityQuery.reindex() } }
                     // 지난해 오늘의 순간 알림을 지금 기록으로 다시 채운다.
                     if phase == .background { ComebackReminder.refresh() }
+                    refreshWidget()
+                }
+                // 순간을 남기거나 고치면 홈 화면 위젯도 바로 바뀐다 (→ Shared/Support/WidgetMoment.swift).
+                .onReceive(NotificationCenter.default.publisher(for: ModelContext.didSave).receive(on: RunLoop.main)) { _ in
+                    refreshWidget()
                 }
                 // 세끼 · 보태줘가 넘긴 순간: 날짜를 채운 '순간 추가' 를 연다 (→ YeoulRouter.swift 의 MomentDraft).
                 .onOpenURL { url in
                     if let draft = MomentDraft(url: url) { YeoulRouter.shared.draft = draft }
+                    // 홈 화면 위젯을 누르면 마지막 순간이 든 타임라인을 연다.
+                    if url == WidgetMoment.url { YeoulRouter.shared.timelineID = latestEvent?.timeline?.persistentModelID }
                 }
         }
         .modelContainer(AppContainer.shared)
+    }
+
+    private var latestEvent: TimelineEvent? {
+        WidgetMoment.latest(in: (try? EventEntityQuery.allEvents()) ?? [])
+    }
+
+    private func refreshWidget() {
+        WidgetMoment.save(latestEvent.map(WidgetMoment.init))
     }
 }

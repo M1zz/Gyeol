@@ -7,33 +7,95 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		3A4C516B6E1550C4F0DA2CDC /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 3CD6E959B5388B93D218183E /* PrivacyInfo.xcprivacy */; };
+		417F3936E19EA43793C246B1 /* YeoulWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E5D74CE81998711FBD905013 /* YeoulWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		A1000000000000000000AA30 /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = A1000000000000000000AA32 /* LeeoKit */; };
+		BE43FC455139FB5445094361 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 67BA43B964D35180C888F7A3 /* Localizable.xcstrings */; };
+		E29D2AA23CB636699C937416 /* YeoulWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB1CB4D644FDC63037E48B5B /* YeoulWidget.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		AF1175A516E93CB272ACDAB2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1000000000000000000AA10 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B5EC4144D89730FF8FE2A5EC;
+			remoteInfo = YeoulWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B9826735FDF336CD1E6BE258 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				417F3936E19EA43793C246B1 /* YeoulWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		2BD374E1225DD7D3DC2F6CD5 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3CD6E959B5388B93D218183E /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		67BA43B964D35180C888F7A3 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		9A8D25BA77A0C7EF2E839320 /* YeoulWidget.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = YeoulWidget.entitlements; sourceTree = "<group>"; };
 		A1000000000000000000AA01 /* Yeoul.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Yeoul.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A1000000000000000000AA40 /* YeoulTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = YeoulTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D8183E1E7CB24FE14634298B /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		E5D74CE81998711FBD905013 /* YeoulWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = YeoulWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		EB1CB4D644FDC63037E48B5B /* YeoulWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = YeoulWidget.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A0D25AA7693D84B6D2725C1D /* Exceptions for "Shared" folder in "YeoulWidget" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Support/WidgetMoment.swift,
+				Support/AppLocale.swift,
+				Support/DateFormatting.swift,
+				"Support/Color+Hex.swift",
+			);
+			target = B5EC4144D89730FF8FE2A5EC /* YeoulWidget */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		A1000000000000000000AA02 /* Yeoul */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = Yeoul;
 			sourceTree = "<group>";
 		};
 		A1000000000000000000AA20 /* Shared */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A0D25AA7693D84B6D2725C1D /* Exceptions for "Shared" folder in "YeoulWidget" target */,
+			);
 			path = Shared;
 			sourceTree = "<group>";
 		};
 		A1000000000000000000AA41 /* YeoulTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = YeoulTests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		445FF6B80BE56A2B7A30F781 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A1000000000000000000AA03 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -52,6 +114,35 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		0567F67BB73CCBBDE63A3014 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				D8183E1E7CB24FE14634298B /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		6C841B0F26A1027F8DC9554C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				0567F67BB73CCBBDE63A3014 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		81CB98B7757EACD0F25DD355 /* YeoulWidget */ = {
+			isa = PBXGroup;
+			children = (
+				2BD374E1225DD7D3DC2F6CD5 /* Info.plist */,
+				67BA43B964D35180C888F7A3 /* Localizable.xcstrings */,
+				3CD6E959B5388B93D218183E /* PrivacyInfo.xcprivacy */,
+				9A8D25BA77A0C7EF2E839320 /* YeoulWidget.entitlements */,
+				EB1CB4D644FDC63037E48B5B /* YeoulWidget.swift */,
+			);
+			name = YeoulWidget;
+			path = YeoulWidget;
+			sourceTree = "<group>";
+		};
 		A1000000000000000000AA04 = {
 			isa = PBXGroup;
 			children = (
@@ -59,6 +150,8 @@
 				A1000000000000000000AA02 /* Yeoul */,
 				A1000000000000000000AA41 /* YeoulTests */,
 				A1000000000000000000AA05 /* Products */,
+				6C841B0F26A1027F8DC9554C /* Frameworks */,
+				81CB98B7757EACD0F25DD355 /* YeoulWidget */,
 			);
 			sourceTree = "<group>";
 		};
@@ -67,6 +160,7 @@
 			children = (
 				A1000000000000000000AA01 /* Yeoul.app */,
 				A1000000000000000000AA40 /* YeoulTests.xctest */,
+				E5D74CE81998711FBD905013 /* YeoulWidget.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -81,10 +175,12 @@
 				A1000000000000000000AA08 /* Sources */,
 				A1000000000000000000AA03 /* Frameworks */,
 				A1000000000000000000AA09 /* Resources */,
+				B9826735FDF336CD1E6BE258 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				4C9653013B50D592601DBAA4 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				A1000000000000000000AA20 /* Shared */,
@@ -119,6 +215,23 @@
 			productReference = A1000000000000000000AA40 /* YeoulTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
+		B5EC4144D89730FF8FE2A5EC /* YeoulWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF4B42E598490AFF67092EF2 /* Build configuration list for PBXNativeTarget "YeoulWidget" */;
+			buildPhases = (
+				5D75099F2D9E621EB6976BCB /* Sources */,
+				445FF6B80BE56A2B7A30F781 /* Frameworks */,
+				F1F96B773102A36E4AA96E43 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = YeoulWidget;
+			productName = YeoulWidget;
+			productReference = E5D74CE81998711FBD905013 /* YeoulWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -134,6 +247,9 @@
 					};
 					A1000000000000000000AA43 = {
 						CreatedOnToolsVersion = 16.0;
+					};
+					B5EC4144D89730FF8FE2A5EC = {
+						CreatedOnToolsVersion = 26.0;
 					};
 				};
 			};
@@ -179,6 +295,7 @@
 			targets = (
 				A1000000000000000000AA06 /* Yeoul */,
 				A1000000000000000000AA43 /* YeoulTests */,
+				B5EC4144D89730FF8FE2A5EC /* YeoulWidget */,
 			);
 		};
 /* End PBXProject section */
@@ -198,9 +315,26 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F1F96B773102A36E4AA96E43 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BE43FC455139FB5445094361 /* Localizable.xcstrings in Resources */,
+				3A4C516B6E1550C4F0DA2CDC /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		5D75099F2D9E621EB6976BCB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E29D2AA23CB636699C937416 /* YeoulWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A1000000000000000000AA08 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -217,7 +351,47 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		4C9653013B50D592601DBAA4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = YeoulWidget;
+			target = B5EC4144D89730FF8FE2A5EC /* YeoulWidget */;
+			targetProxy = AF1175A516E93CB272ACDAB2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		7C92ADB78600023B0019D207 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = YeoulWidget/YeoulWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 21;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = YeoulWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "여울";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2026.50.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.yeoul.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator xros xrsimulator";
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
 		A1000000000000000000AA12 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -291,7 +465,7 @@
 				DEVELOPMENT_TEAM = QGAQ3AY3R3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = Config/iOS-Info.plist;
+				INFOPLIST_FILE = "Config/iOS-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "여울";
 				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "그 날 찍은 사진을 찾아 순간에 붙이기 위해 사진 접근이 필요해요.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -306,10 +480,10 @@
 				MARKETING_VERSION = 2026.50.2;
 				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.yeoul;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator xros xrsimulator";
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
 				XROS_DEPLOYMENT_TARGET = 2.0;
 			};
@@ -327,7 +501,7 @@
 				DEVELOPMENT_TEAM = QGAQ3AY3R3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = Config/iOS-Info.plist;
+				INFOPLIST_FILE = "Config/iOS-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "여울";
 				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "그 날 찍은 사진을 찾아 순간에 붙이기 위해 사진 접근이 필요해요.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -342,10 +516,10 @@
 				MARKETING_VERSION = 2026.50.2;
 				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.yeoul;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator xros xrsimulator";
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
 				XROS_DEPLOYMENT_TARGET = 2.0;
 			};
@@ -379,6 +553,37 @@
 			};
 			name = Release;
 		};
+		BC3B405060F8432E317FEAA3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = YeoulWidget/YeoulWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 21;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = YeoulWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "여울";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2026.50.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.yeoul.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator xros xrsimulator";
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -409,6 +614,15 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		AF4B42E598490AFF67092EF2 /* Build configuration list for PBXNativeTarget "YeoulWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7C92ADB78600023B0019D207 /* Release */,
+				BC3B405060F8432E317FEAA3 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
@@ -417,7 +631,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.91.0;
+				minimumVersion = 3.92.3;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

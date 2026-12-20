@@ -171,3 +171,20 @@ final class TimelineModelTests: XCTestCase {
         XCTAssertTrue(view.sortedEvents.isEmpty)
     }
 }
+
+/// 홈 화면 위젯이 고르는 마지막 순간 (→ Shared/Support/WidgetMoment.swift)
+final class WidgetMomentTests: XCTestCase {
+    func testPicksNewestPastEvent() {
+        let now = Date(timeIntervalSince1970: 1_800_000_000)
+        func event(_ days: Double, _ title: String) -> TimelineEvent { TimelineEvent(date: now.addingTimeInterval(days * 86_400), title: title) }
+        let events = [event(-40, "오래된 일"), event(-3, "요즘 일"), event(5, "앞날"), event(-1, "")]
+        XCTAssertEqual(WidgetMoment.latest(in: events, asOf: now)?.title, "요즘 일")
+        XCTAssertNil(WidgetMoment.latest(in: [event(5, "앞날")], asOf: now))
+    }
+
+    func testDaysLabelCountsCalendarDays() {
+        let morning = Calendar.current.date(bySettingHour: 1, minute: 0, second: 0, of: .now)!
+        XCTAssertTrue(DurationLabel.days(from: morning.addingTimeInterval(-3 * 3600), to: morning).contains("1"))
+        XCTAssertFalse(DurationLabel.days(from: morning, to: morning).contains("0"))
+    }
+}

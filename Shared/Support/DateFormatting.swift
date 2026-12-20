@@ -38,4 +38,27 @@ enum DurationLabel {
         if days > 0 { return String(localized: "\(days)일", locale: AppLocale.locale) }
         return String(localized: "같은 날")
     }
+
+    /// 낱말은 앱이 쓰는 언어로 (기기 지역과 앱 언어가 다를 수 있다).
+    private static var wordLocale: Locale {
+        AppLocale.isArabic ? AppLocale.locale : Locale(identifier: Bundle.main.preferredLocalizations.first ?? "en")
+    }
+
+    /// "128일" · "오늘" — 날로만 센 사이 (홈 화면 위젯). 낱말은 시스템이 그 언어로 쓴다.
+    static func days(from earlier: Date, to later: Date) -> String {
+        let calendar = AppLocale.calendar
+        let days = calendar.dateComponents([.day], from: calendar.startOfDay(for: earlier),
+                                           to: calendar.startOfDay(for: later)).day ?? 0
+        guard days > 0 else {
+            let formatter = RelativeDateTimeFormatter()
+            (formatter.locale, formatter.dateTimeStyle, formatter.formattingContext) = (wordLocale, .named, .beginningOfSentence)
+            return formatter.localizedString(from: DateComponents(day: 0))
+        }
+        let formatter = DateComponentsFormatter()
+        formatter.calendar = calendar
+        formatter.calendar?.locale = wordLocale
+        formatter.allowedUnits = .day
+        formatter.unitsStyle = .full
+        return formatter.string(from: DateComponents(day: days)) ?? "\(days)"
+    }
 }
