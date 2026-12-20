@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>개인정보 처리방침 · 여울 (Mac)</title>
+  <link rel="icon" href="../icon.png" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../index.html">← 여울 홈</a>
+    <div><span class="platform">Mac</span></div>
+    <h1>개인정보 처리방침</h1>
+    <p class="updated">시행일: 2026년 9월 11일 · <a href="../ios/privacy.html">iPhone·iPad 앱 처리방침</a></p>
+
+    <p>
+      <strong>여울</strong> Mac 앱(이하 "앱")은 회원가입과 계정이 없고, 개발자가 운영하는 서버도 없습니다.
+      이용자가 남긴 기록은 <strong>이용자의 Mac과 이용자 본인의 iCloud</strong>에만 저장되며,
+      개발자는 그 내용을 볼 수 없습니다.
+    </p>
+
+    <div class="note">
+      <strong>핵심 요약</strong>
+      <ul>
+        <li>개발자가 수집하는 개인정보는 없습니다.</li>
+        <li>기록은 Mac과 이용자 본인의 iCloud 개인 데이터베이스에만 저장됩니다.</li>
+        <li>광고, 분석 도구, 추적 기능을 사용하지 않습니다.</li>
+        <li>사진 권한은 이용자가 요청할 때만 묻고, 이용자가 고른 사진만 줄여서 저장합니다.
+            원본의 촬영 위치 같은 정보는 저장되지 않습니다.</li>
+      </ul>
+    </div>
+
+    <h2>1. 앱이 다루는 정보</h2>
+    <div class="table-scroll">
+      <table>
+        <tr><th>항목</th><th>내용</th><th>저장 위치</th></tr>
+        <tr><td>타임라인</td><td>이름, 색, 태그·모음 타임라인 설정</td><td rowspan="3">Mac 내부(앱 전용 공간), 이용자 본인의 iCloud 개인 데이터베이스</td></tr>
+        <tr><td>사건</td><td>날짜, 제목, 내용, 해시태그, 카드 디자인</td></tr>
+        <tr><td>사진</td><td>사건에 붙이려고 이용자가 고른 사진 (긴 변 1200px JPEG로 줄여 저장)</td></tr>
+      </table>
+    </div>
+    <p>이 정보는 앱이 이용자에게 기록을 보여 주는 데에만 쓰이며, 개발자나 제3자에게 전송되지 않습니다.</p>
+    <p>
+      앱은 macOS <strong>앱 샌드박스</strong> 안에서 실행됩니다. 이용자가 허용한 사진 보관함과 이용자가 직접 고른 사진,
+      iCloud 외에는 Mac의 다른 파일이나 정보에 접근하지 않습니다. 앱의 네트워크 연결은 iCloud와 iCloud 사진을 위한 것입니다.
+    </p>
+
+    <h2>2. iCloud 동기화</h2>
+    <ul>
+      <li>앱은 Apple iCloud(CloudKit)의 <strong>개인 데이터베이스</strong>에 기록을 저장해, 같은 Apple 계정을 쓰는
+          Mac·iPhone·iPad가 같은 기록을 보게 합니다.</li>
+      <li>이 공간은 이용자의 iCloud 계정에 속하고 이용자의 iCloud 저장 공간을 사용합니다. 개발자는 접근할 수 없습니다.</li>
+      <li>iCloud에 로그인하지 않았거나 여울의 iCloud 사용을 끄면 기록은 이 Mac에만 남습니다.</li>
+    </ul>
+
+    <h2>3. 사진 보관함 접근</h2>
+    <ul>
+      <li>사진 권한은 사건 편집 창에서 <strong>관련된 사진 찾기</strong>를 처음 누를 때 요청합니다.</li>
+      <li>허용하면 앱은 사건 날짜(Mac 시간대 기준 그날 0시~24시)에 만들어진 사진을 최대 40장 찾아 작은 미리보기로
+          보여 줍니다. 한 번 허용한 뒤에는 편집 창을 열거나 날짜를 바꿀 때 그 날 사진을 자동으로 찾습니다.
+          미리보기는 화면에 표시할 뿐 저장하지 않습니다.</li>
+      <li>이용자가 그중 한 장을 고르면 그 사진만 사건에 저장합니다. 원본이 iCloud 사진에만 있으면 Apple 서버에서
+          내려받을 수 있습니다.</li>
+      <li>앱은 사진을 줄여 새로 저장하므로 <strong>원본의 촬영 위치(GPS), 촬영 시각, 카메라 정보 같은 메타데이터는
+          함께 저장되지 않습니다.</strong></li>
+      <li>앱은 보관함의 사진을 수정하거나 삭제하지 않고, 보관함에 사진을 추가하지 않습니다.</li>
+      <li><strong>직접 찾기</strong>는 macOS의 사진 선택기를 사용합니다. 사진 권한이 없어도 이용자가 고른 사진만 앱에 전달됩니다.</li>
+      <li>권한은 언제든 <strong>시스템 설정 → 개인정보 보호 및 보안 → 사진</strong>에서 바꾸거나 끌 수 있습니다.
+          꺼도 사진 찾기 외의 기능은 그대로 쓸 수 있습니다.</li>
+    </ul>
+
+    <h2>4. 제3자 서비스와 광고</h2>
+    <ul>
+      <li>앱이 이용하는 외부 서비스는 Apple의 iCloud와 사진 기능뿐이며, 이는
+          <a href="https://www.apple.com/legal/privacy/">Apple 개인정보 처리방침</a>의 적용을 받습니다.</li>
+      <li>앱에는 광고 SDK, 분석 SDK, 추적 도구가 없습니다.</li>
+      <li>이용자의 정보를 판매하거나 제3자에게 제공하지 않습니다.</li>
+    </ul>
+
+    <h2>5. 보관과 삭제</h2>
+    <ul>
+      <li>앱에서 사건이나 타임라인을 지우면 Mac과 iCloud에서 함께 지워지고, 같은 계정의 다른 기기에서도 사라집니다.
+          일반 타임라인을 지우면 그 안의 사건과 사진도 함께 지워집니다.</li>
+      <li>Mac에서는 <strong>앱을 휴지통으로 옮겨도 앱 전용 공간의 기록이 남을 수 있습니다.</strong>
+          완전히 지우려면 앱에서 기록을 먼저 지우거나, Finder에서 <code>~/Library/Containers/com.leeo.yeoul</code>
+          폴더를 삭제하세요.</li>
+      <li>iCloud 사본은 앱을 삭제해도 남습니다. <strong>시스템 설정 → [내 이름] → iCloud → 관리</strong>에서 여울의
+          데이터를 삭제할 수 있습니다. 메뉴 이름과 위치는 macOS 버전에 따라 조금 다를 수 있습니다.</li>
+      <li>개발자는 이용자의 기록을 보관하지 않으므로 열람하거나 복구해 드릴 수 없습니다.</li>
+    </ul>
+
+    <h2>6. 아동의 개인정보</h2>
+    <p>앱은 개발자가 이용자의 정보를 수집하지 않으므로, 연령과 관계없이 개인정보를 수집하지 않습니다.</p>
+
+    <h2>7. 처리방침의 변경</h2>
+    <p>앱 기능이나 관련 법령이 바뀌면 이 처리방침을 고칠 수 있으며, 고친 내용은 이 페이지에 시행일과 함께 게시합니다.</p>
+
+    <h2>8. 문의</h2>
+    <p>
+      개인정보 처리에 관한 문의는 아래로 연락해 주세요.<br />
+      이메일: <a href="mailto:mizzking75@gmail.com">mizzking75@gmail.com</a><br />
+      지원 페이지: <a href="support.html">지원 / 문의</a>
+    </p>
+
+    <footer>
+      © 2026 여울 · 시행일 2026년 9월 11일 ·
+      <a href="support.html">지원</a> ·
+      <a href="../ios/privacy.html">iPhone·iPad 앱 처리방침</a>
+    </footer>
+  </div>
+</body>
+</html>
