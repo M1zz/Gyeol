@@ -22,6 +22,7 @@ struct WidgetMoment: Codable, Equatable {
     static func save(_ moment: WidgetMoment?) {
         guard moment != load() else { return }
         UserDefaults(suiteName: group)?.set(moment.flatMap { try? JSONEncoder().encode($0) }, forKey: key)
-        WidgetCenter.shared.reloadAllTimelines()
+        // 비전 프로는 26 부터 위젯이 있다
+        if #available(visionOS 26.0, *) { WidgetCenter.shared.reloadAllTimelines() }
     }
 }
