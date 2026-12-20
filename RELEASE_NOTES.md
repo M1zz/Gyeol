@@ -41,31 +41,31 @@ Smoother and more reliable overall
 何年か前の今日に書いた記録をお知らせします
 全体の安定性と動きを改善しました
 
-### App Store (ru)
+### App Store (Russian)
 
 Виджет покажет, сколько дней прошло с последней записи
 Напомним, что вы писали в этот день годы назад
 Приложение стало стабильнее и плавнее
 
-### App Store (es)
+### App Store (Spanish)
 
 Mira cuántos días pasaron desde tu último momento
 Te recordamos lo que escribiste un día como hoy
 Más estable y fluida en general
 
-### App Store (de)
+### App Store (German)
 
 Sieh im Widget, wie lange dein letzter Moment her ist
 Erinnerung an das, was du heute vor Jahren schriebst
 Insgesamt stabiler und flüssiger
 
-### App Store (fr)
+### App Store (French)
 
 Voyez les jours écoulés depuis votre dernier moment
 Un rappel de ce que vous écriviez ce jour-là
 Plus stable et plus fluide
 
-### App Store (it)
+### App Store (Italian)
 
 Guarda quanti giorni sono passati dall'ultimo momento
 Ti ricordiamo cosa scrivevi in questo giorno
@@ -77,79 +77,79 @@ Veja quantos dias passaram desde o último momento
 Lembramos o que você escreveu neste dia
 Mais estável e fluido no geral
 
-### App Store (th)
+### App Store (Thai)
 
 ดูว่าผ่านมากี่วันจากช่วงเวลาล่าสุด
 เตือนสิ่งที่เคยเขียนไว้ในวันนี้เมื่อหลายปีก่อน
 ทำงานเสถียรและลื่นไหลขึ้น
 
-### App Store (vi)
+### App Store (Vietnamese)
 
 Xem đã bao nhiêu ngày kể từ khoảnh khắc cuối
 Nhắc lại điều bạn viết vào ngày này năm xưa
 Ổn định và mượt mà hơn
 
-### App Store (cs)
+### App Store (Czech)
 
 Uvidíte, kolik dní uplynulo od poslední chvíle
 Připomeneme, co jste psali tento den před lety
 Celkově stabilnější a plynulejší
 
-### App Store (da)
+### App Store (Danish)
 
 Se hvor mange dage der er gået siden sidste øjeblik
 Vi minder om det du skrev på denne dag
 Generelt mere stabil og smidig
 
-### App Store (el)
+### App Store (Greek)
 
 Δείτε πόσες μέρες πέρασαν από την τελευταία στιγμή
 Σας θυμίζουμε τι γράψατε σαν σήμερα
 Πιο σταθερή και ομαλή λειτουργία
 
-### App Store (fi)
+### App Store (Finnish)
 
 Näe montako päivää viime hetkestä on kulunut
 Muistutamme, mitä kirjoitit tänään vuosia sitten
 Vakaampi ja sujuvampi kokonaisuus
 
-### App Store (id)
+### App Store (Indonesian)
 
 Lihat berapa hari berlalu sejak momen terakhir
 Kami ingatkan tulisan Anda di hari ini dulu
 Lebih stabil dan lancar
 
-### App Store (nb)
+### App Store (Norwegian Bokmål)
 
 Se hvor mange dager siden siste øyeblikk
 Vi minner deg på hva du skrev denne dagen før
 Mer stabil og jevnere i bruk
 
-### App Store (nl)
+### App Store (Dutch)
 
 Zie hoeveel dagen je laatste moment geleden is
 Een herinnering aan wat je jaren terug vandaag schreef
 Stabieler en soepeler in gebruik
 
-### App Store (pl)
+### App Store (Polish)
 
 Zobacz, ile dni minęło od ostatniej chwili
 Przypomnimy, co pisałeś tego dnia przed laty
 Stabilniejsze i płynniejsze działanie
 
-### App Store (sv)
+### App Store (Swedish)
 
 Se hur många dagar som gått sedan senaste stunden
 Vi påminner om vad du skrev den här dagen förr
 Stabilare och smidigare överlag
 
-### App Store (tr)
+### App Store (Turkish)
 
 Son anınızdan beri kaç gün geçtiğini görün
 Yıllar önce bugün yazdıklarınızı hatırlatırız
 Daha kararlı ve akıcı çalışma
 
-### App Store (ar)
+### App Store (Arabic)
 
 شاهد كم يومًا مضى منذ آخر لحظة سجلتها
 نذكّرك بما كتبته في مثل هذا اليوم
