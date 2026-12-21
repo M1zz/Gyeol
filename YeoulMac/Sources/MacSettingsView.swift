@@ -7,6 +7,10 @@ struct MacSettingsView: View {
         NavigationStack {
             Form {
                 PlanSettingsSection()
+                // 지난해 오늘 남긴 순간을 정한 시각에 — 무료 (→ Yeoul/ComebackReminder.swift)
+                Section {
+                    ComebackReminderRows(title: "지난해 오늘 알림")
+                }
                 Section("지원") {
                     LeeoSupportSection<YeoulSpec>()
                     // 앞으로 만들 기능 — 원본은 Yeoul/YeoulRoadmap.swift

@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import TipKit
 import LeeoKit
+import UserNotifications
 
 @main
 struct YeoulMacApp: App {
@@ -22,6 +23,9 @@ struct YeoulMacApp: App {
 
         // Tips on the timeline (open a card, tap a tag) — Shared/Support/FeatureTips.swift.
         try? Tips.configure()
+
+        // 지난해 오늘의 순간 알림을 누르면 그 타임라인을 연다 (→ Yeoul/ComebackReminder.swift).
+        UNUserNotificationCenter.current().delegate = ComebackReminderDelegate.shared
     }
 
     /// 이 앱이 여는 저장소. iCloud 동기화는 Pro 이고, iOS 앱과 같은 규칙으로 고른다 (→ Yeoul/AppContainer.swift).
@@ -51,8 +55,11 @@ struct YeoulMacApp: App {
                 .leeoCelebrations(appName: YeoulSpec.displayName)
                 // Siri · Spotlight 가 맥에서도 기록을 찾게 한다 — 열 때 한 번, 뒤로 보낼 때마다 (iOS 와 같은 Yeoul/Shortcuts)
                 .task { await EventEntityQuery.reindex() }
+                // 지난해 오늘의 순간 알림을 지금 기록으로 다시 채운다. 맥은 창을 닫지 않고 오래 두므로 열 때도 채운다.
+                .task { ComebackReminder.refresh() }
                 .onChange(of: scenePhase) { _, phase in
                     if phase == .background { Task { await EventEntityQuery.reindex() } }
+                    if phase == .background { ComebackReminder.refresh() }
                 }
         }
         .modelContainer(Self.container)

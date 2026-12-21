@@ -68,6 +68,16 @@ struct ComebackReminderRows: View {
     @AppStorage(ComebackReminder.onKey) private var on = false
     @AppStorage(ComebackReminder.timeKey) private var minutes = ComebackReminder.defaultMinutes
     @State private var denied = false
+    @Environment(\.openURL) private var openURL
+
+    /// 알림 권한을 켜는 곳: 아이폰은 이 앱의 설정, 맥은 시스템 설정의 알림.
+    private var settingsURL: URL? {
+        #if os(macOS)
+        URL(string: "x-apple.systempreferences:com.apple.Notifications-Settings.extension")
+        #else
+        URL(string: UIApplication.openSettingsURLString)
+        #endif
+    }
 
     var body: some View {
         Toggle(title, isOn: $on)
@@ -90,7 +100,7 @@ struct ComebackReminderRows: View {
         }
         if denied {
             Button("알림이 꺼져 있어요. 설정에서 켜 주세요.") {
-                if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
+                if let settingsURL { openURL(settingsURL) }
             }
             .font(.footnote)
         }

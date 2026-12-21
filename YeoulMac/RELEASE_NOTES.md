@@ -3,6 +3,128 @@
 Mac App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.52.1
+
+### 앱스토어 (한국어)
+
+몇 해 전 오늘 남긴 글이 있으면 알려 드려요
+더 안정적이고 매끄럽게 다듬었어요
+
+### App Store (en)
+
+We remind you of what you wrote on this day years ago
+Smoother and more reliable overall
+
+### App Store (en-GB)
+
+We remind you of what you wrote on this day years ago
+Smoother and more reliable overall
+
+### App Store (zh-Hans)
+
+提醒你几年前的今天写下的文字
+整体更稳定、更流畅
+
+### App Store (zh-Hant)
+
+提醒你幾年前的今天寫下的文字
+整體更穩定、更流暢
+
+### App Store (ja)
+
+何年か前の今日に書いた記録をお知らせします
+全体の安定性と動きを改善しました
+
+### App Store (Russian)
+
+Напомним, что вы писали в этот день годы назад
+Приложение стало стабильнее и плавнее
+
+### App Store (Spanish)
+
+Te recordamos lo que escribiste un día como hoy
+Más estable y fluida en general
+
+### App Store (German)
+
+Erinnerung an das, was du heute vor Jahren schriebst
+Insgesamt stabiler und flüssiger
+
+### App Store (French)
+
+Un rappel de ce que vous écriviez ce jour-là
+Plus stable et plus fluide
+
+### App Store (Italian)
+
+Ti ricordiamo cosa scrivevi in questo giorno
+Più stabile e fluida in generale
+
+### App Store (pt-BR)
+
+Lembramos o que você escreveu neste dia
+Mais estável e fluido no geral
+
+### App Store (Thai)
+
+เตือนสิ่งที่เคยเขียนไว้ในวันนี้เมื่อหลายปีก่อน
+ทำงานเสถียรและลื่นไหลขึ้น
+
+### App Store (Vietnamese)
+
+Nhắc lại điều bạn viết vào ngày này năm xưa
+Ổn định và mượt mà hơn
+
+### App Store (Czech)
+
+Připomeneme, co jste psali tento den před lety
+Celkově stabilnější a plynulejší
+
+### App Store (Danish)
+
+Vi minder om det du skrev på denne dag
+Generelt mere stabil og smidig
+
+### App Store (Greek)
+
+Σας θυμίζουμε τι γράψατε σαν σήμερα
+Πιο σταθερή και ομαλή λειτουργία
+
+### App Store (Finnish)
+
+Muistutamme, mitä kirjoitit tänään vuosia sitten
+Vakaampi ja sujuvampi kokonaisuus
+
+### App Store (Indonesian)
+
+Kami ingatkan tulisan Anda di hari ini dulu
+Lebih stabil dan lancar
+
+### App Store (Norwegian Bokmål)
+
+Vi minner deg på hva du skrev denne dagen før
+Mer stabil og jevnere i bruk
+
+### App Store (Dutch)
+
+Een herinnering aan wat je jaren terug vandaag schreef
+Stabieler en soepeler in gebruik
+
+### App Store (Polish)
+
+Przypomnimy, co pisałeś tego dnia przed laty
+Stabilniejsze i płynniejsze działanie
+
+### App Store (Swedish)
+
+Vi påminner om vad du skrev den här dagen förr
+Stabilare och smidigare överlag
+
+### App Store (Turkish)
+
+Yıllar önce bugün yazdıklarınızı hatırlatırız
+Daha kararlı ve akıcı çalışma
+
 ## 2026.50.1
 
 ### 앱스토어 (한국어)
