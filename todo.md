@@ -58,7 +58,8 @@
 ## 다음 단계 후보
 - [ ] 압축된 구간(점선)을 핀치로 펴보기
 - [ ] iCloud 동기화: `ModelConfiguration(cloudKitDatabase: .automatic)` + CloudKit capability
-- [ ] 순간당 사진 여러 장, 날짜 정밀도(연도만/월만)
+- [ ] 순간당 사진 여러 장
+- [x] 날짜 정밀도(연도만/월만) — `feature/date-precision` 브랜치. **내보내기 전에 사람이 할 일**: iCloud 에 새 칸 `CD_TimelineEvent.CD_precisionID` 가 생기므로 CloudKit Console 에서 스키마를 Production 으로 배포한 뒤 main 에 합친다 (먼저 내면 Pro 동기화가 멈춘다)
 - [ ] 이미지·PDF로 내보내기
 - [ ] 제한 접근(limited) 시 `presentLimitedLibraryPicker`로 사진 더 고르기
 - [ ] 날짜로 찾기를 사진 외 다른 기록(메모 등)으로 확장

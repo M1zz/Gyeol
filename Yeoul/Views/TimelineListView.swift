@@ -310,7 +310,7 @@ private struct TimelineRow: View {
 
     private var subtitle: String {
         guard let last = events.last else { return String(localized: "순간 없음") }
-        return String(localized: "순간 \(events.count)개 · 마지막 \(last.date.formatted(AppLocale.dateStyle(.numeric)))", locale: AppLocale.locale)
+        return String(localized: "순간 \(events.count)개 · 마지막 \(last.date.label(last.precision, .numeric))", locale: AppLocale.locale)
     }
 }
 

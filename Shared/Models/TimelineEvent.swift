@@ -16,6 +16,10 @@ final class TimelineEvent {
     /// version degrades to the default instead of failing to load.
     var styleID: String = CardStyle.classic.rawValue
 
+    /// Raw value of `DatePrecision`: how much of `date` is actually known.
+    /// ⚠️ iCloud 에 새 칸(CD_precisionID)이 생긴다 — 내보내기 전에 CloudKit 스키마를 Production 으로 올린다.
+    var precisionID: String = DatePrecision.day.rawValue
+
     /// Stored outside the SQLite file so large photos don't bloat the store.
     @Attribute(.externalStorage)
     var photoData: Data?
@@ -28,9 +32,11 @@ final class TimelineEvent {
         note: String = "",
         tags: [String] = [],
         style: CardStyle = .classic,
-        photoData: Data? = nil
+        photoData: Data? = nil,
+        precision: DatePrecision = .day
     ) {
-        self.date = date
+        self.date = precision.anchor(date)
+        self.precisionID = precision.rawValue
         self.title = title
         self.note = note
         self.tags = tags
@@ -45,6 +51,14 @@ final class TimelineEvent {
 
 // Declared outside the class so the @Model macro leaves it alone.
 extension TimelineEvent {
+    var precision: DatePrecision { DatePrecision(rawValue: precisionID) ?? .day }
+
+    /// 날짜와 어디까지 아는지는 늘 함께 바꾼다.
+    func setDate(_ date: Date, precision: DatePrecision) {
+        self.date = precision.anchor(date)
+        precisionID = precision.rawValue
+    }
+
     var style: CardStyle {
         get { CardStyle(rawValue: styleID) ?? .classic }
         set { styleID = newValue.rawValue }

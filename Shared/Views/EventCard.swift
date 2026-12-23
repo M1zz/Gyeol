@@ -9,6 +9,7 @@ struct CardContent {
     var tags: [String] = []
     var photoData: Data?
     var showsYear: Bool = false
+    var precision: DatePrecision = .day
 
     var displayTitle: String { title.isEmpty ? String(localized: "제목 없음") : title }
     var hasTitle: Bool { !title.isEmpty }
@@ -134,13 +135,13 @@ private struct ClassicCard: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             VStack(alignment: .leading, spacing: 5) {
-                if content.showsYear {
+                if content.showsYear, content.precision != .year {
                     Text(content.date.yearLabel)
                         .scaledFont(12, weight: .semibold, design: .serif, relativeTo: .caption)
                         .foregroundStyle(color)
                 }
                 HStack(alignment: .firstTextBaseline, spacing: 8) {
-                    Text(content.date.nodeDateLabel)
+                    Text(content.date.nodeLabel(content.precision))
                         .scaledFont(14, design: .serif, relativeTo: .subheadline)
                         .monospacedDigit()
                         .foregroundStyle(.secondary)
@@ -257,9 +258,9 @@ private struct PosterCard: View {
     }
 
     private var dateLine: String {
-        content.showsYear || isExpanded
-            ? "\(content.date.yearLabel) · \(content.date.nodeDateLabel)"
-            : content.date.nodeDateLabel
+        (content.showsYear || isExpanded) && content.precision != .year
+            ? "\(content.date.yearLabel) · \(content.date.nodeLabel(content.precision))"
+            : content.date.nodeLabel(content.precision)
     }
 }
 
@@ -295,7 +296,7 @@ private struct FilmCard: View {
             }
 
             VStack(alignment: .leading, spacing: 7) {
-                Text(content.date.stampLabel)
+                Text(content.date.stampLabel(content.precision))
                     .scaledFont(11, design: .monospaced, relativeTo: .caption2)
                     .foregroundStyle(color)
                 Text(content.displayTitle)
@@ -340,16 +341,20 @@ private struct EditorialCard: View {
         HStack(alignment: .top, spacing: 14) {
             VStack(alignment: .leading, spacing: 10) {
                 HStack(alignment: .firstTextBaseline, spacing: 8) {
-                    Text(content.date.dayNumber)
+                    Text(content.precision == .day ? content.date.dayNumber : content.date.nodeLabel(content.precision))
                         .scaledFont(isExpanded ? 52 : 38, design: .serif, relativeTo: .largeTitle)
                         .monospacedDigit()
                         .foregroundStyle(color)
                     VStack(alignment: .leading, spacing: 1) {
-                        Text(content.date.monthLabel)
-                            .scaledFont(13, design: .serif, relativeTo: .footnote)
-                        Text(content.date.yearLabel)
-                            .scaledFont(11, design: .serif, relativeTo: .caption2)
-                            .foregroundStyle(.secondary)
+                        if content.precision == .day {
+                            Text(content.date.monthLabel)
+                                .scaledFont(13, design: .serif, relativeTo: .footnote)
+                        }
+                        if content.precision != .year {
+                            Text(content.date.yearLabel)
+                                .scaledFont(11, design: .serif, relativeTo: .caption2)
+                                .foregroundStyle(.secondary)
+                        }
                     }
                 }
 

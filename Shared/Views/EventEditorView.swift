@@ -17,6 +17,8 @@ struct EventEditorView: View {
     private let startsWithDayPhotos: Bool
 
     @State private var date: Date
+    @State private var precision: DatePrecision
+    @State private var showsPrecisionPaywall = false
     @State private var title: String
     @State private var note: String
     @State private var photoData: Data?
@@ -47,6 +49,7 @@ struct EventEditorView: View {
         self.onFinish = onFinish
         startsWithDayPhotos = event == nil && draft != nil
         _date = State(initialValue: event?.date ?? draft?.date ?? .now)
+        _precision = State(initialValue: event?.precision ?? .day)
         _title = State(initialValue: event?.title ?? draft?.title ?? "")
         _note = State(initialValue: event?.note ?? "")
         _photoData = State(initialValue: event?.photoData)
@@ -60,7 +63,12 @@ struct EventEditorView: View {
         NavigationStack {
             Form {
                 Section {
-                    DatePicker("날짜", selection: $date, displayedComponents: .date)
+                    precisionPicker
+                    if precision == .day {
+                        DatePicker("날짜", selection: $date, displayedComponents: .date)
+                    } else {
+                        YearMonthPicker(date: $date, showsMonth: precision == .month)
+                    }
                     TextField("무슨 일이 있었나요?", text: $title)
                         .focused($focused, equals: .title)
                         .keyboardInput(in: Self.space)
@@ -192,7 +200,7 @@ struct EventEditorView: View {
                             .listRowInsets(EdgeInsets())
                     }
 
-                    dayPhotos
+                    if precision == .day { dayPhotos }
 
                     PhotosPicker(selection: $pickerItem, matching: .images) {
                         Label(directPickLabel, systemImage: "photo.on.rectangle")
@@ -245,6 +253,7 @@ struct EventEditorView: View {
             }) { _ in
                 access.paywall(.cardStyles)
             }
+            .sheet(isPresented: $showsPrecisionPaywall) { access.paywall(.datePrecision) }
             .onChange(of: date) { _, _ in finder.reset() }
             .task(id: photoData) {
                 guard let photoData else { editorPhoto = nil; return }
@@ -281,7 +290,8 @@ struct EventEditorView: View {
             note: note.trimmingCharacters(in: .whitespacesAndNewlines),
             tags: draft,
             photoData: photoData,
-            showsYear: true
+            showsYear: true,
+            precision: precision
         )
     }
 
@@ -310,6 +320,22 @@ struct EventEditorView: View {
     private func add(_ tag: String) {
         guard !tags.contains(where: { Tag.matches($0, tag) }) else { return }
         tags.append(tag)
+    }
+
+    /// 날짜를 어디까지 아는지. 잠긴 칸을 누르면 고르지 않고 페이월을 띄운다. 이미 그렇게 적은 순간은 그대로 고친다.
+    private var precisionPicker: some View {
+        Picker("날짜를 어디까지 아나요?", selection: Binding(get: { precision }, set: { wanted in
+            if wanted == .day || wanted == event?.precision || access.allows(.datePrecision) {
+                precision = wanted
+            } else {
+                showsPrecisionPaywall = true
+            }
+        })) {
+            Text("날짜").tag(DatePrecision.day)
+            Text("연월까지").tag(DatePrecision.month)
+            Text("연도만").tag(DatePrecision.year)
+        }
+        .pickerStyle(.segmented)
     }
 
     private var directPickLabel: String {
@@ -412,7 +438,7 @@ struct EventEditorView: View {
 
         let saved: TimelineEvent
         if let event {
-            event.date = date
+            event.setDate(date, precision: precision)
             event.title = trimmedTitle
             event.note = trimmedNote
             event.tags = finalTags
@@ -427,7 +453,8 @@ struct EventEditorView: View {
                 note: trimmedNote,
                 tags: finalTags,
                 style: style,
-                photoData: photoData
+                photoData: photoData,
+                precision: precision
             )
             timeline.add(saved)
         }
