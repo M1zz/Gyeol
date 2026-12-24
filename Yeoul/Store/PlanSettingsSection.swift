@@ -28,8 +28,10 @@ struct PlanSettingsSection<SupportRows: View>: View {
             // 시트는 이 한 줄에만 단다. List 안의 Section 에 달면 줄마다 하나씩 붙어
             // 같은 시트가 여럿 뜨려다 visionOS 에서는 아무것도 안 떴다 (1.0.7 심사 2.1a "See Plans 이 안 열림").
             // 산 사람은 눌러서 내 회원 카드로 들어간다
-            LeeoPlanLink<YeoulSpec> {
+            LeeoPlanLink<YeoulSpec>(purchases.ownedTier.plan) {
                 LabeledContent("지금 쓰는 칸", value: purchases.ownedTier.title)
+            } plans: {
+                PaywallView()
             }
                 .sheet(item: $paywall) { route in
                     PaywallView(highlight: route.feature, term: route.term)
