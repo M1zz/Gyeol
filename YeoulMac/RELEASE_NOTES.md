@@ -3,6 +3,128 @@
 Mac App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.52.2
+
+### 앱스토어 (한국어)
+
+Pro에서 연도나 연월만 아는 순간도 적어요
+구매한 분은 설정에서 회원 카드를 볼 수 있어요
+
+### App Store (en)
+
+With Pro, save moments when you only know the year
+Plus and Pro members get a card in Settings
+
+### App Store (en-GB)
+
+With Pro, save moments when you only know the year
+Plus and Pro members get a card in Settings
+
+### App Store (zh-Hans)
+
+Pro 可记录只记得年份或年月的时刻
+Plus 和 Pro 用户可在设置中查看会员卡
+
+### App Store (zh-Hant)
+
+Pro 可記錄只記得年份或年月的時刻
+Plus 和 Pro 用戶可在設定中查看會員卡
+
+### App Store (ja)
+
+Proなら年や年月だけ分かる瞬間も残せます
+PlusとProの方は設定で会員カードを見られます
+
+### App Store (Russian)
+
+В Pro можно записать момент, зная только год
+У владельцев Plus и Pro есть карта в настройках
+
+### App Store (Spanish)
+
+Con Pro, guarda momentos aunque solo sepas el año
+Con Plus o Pro tienes tu tarjeta en Ajustes
+
+### App Store (German)
+
+Mit Pro Momente notieren, auch nur mit Jahreszahl
+Mit Plus oder Pro gibt es eine Mitgliedskarte
+
+### App Store (French)
+
+Avec Pro, notez un moment même avec l’année seule
+Avec Plus ou Pro, votre carte est dans Réglages
+
+### App Store (Italian)
+
+Con Pro salvi un momento anche sapendo solo l’anno
+Con Plus o Pro hai la tua tessera in Impostazioni
+
+### App Store (pt-BR)
+
+No Pro, registre momentos sabendo só o ano
+Quem tem Plus ou Pro vê seu cartão nos Ajustes
+
+### App Store (Thai)
+
+Pro บันทึกช่วงเวลาที่จำได้แค่ปีหรือเดือนได้
+ผู้ใช้ Plus และ Pro ดูบัตรสมาชิกได้ในการตั้งค่า
+
+### App Store (Vietnamese)
+
+Pro ghi được cả khoảnh khắc chỉ nhớ năm
+Người dùng Plus và Pro có thẻ hội viên ở Cài đặt
+
+### App Store (Czech)
+
+V Pro uložíte okamžik, i když znáte jen rok
+S Plus nebo Pro máte v Nastavení členskou kartu
+
+### App Store (Danish)
+
+Med Pro kan du gemme øjeblikke med kun årstal
+Med Plus eller Pro får du et medlemskort
+
+### App Store (Greek)
+
+Με το Pro κρατάς στιγμές ξέροντας μόνο το έτος
+Με Plus ή Pro έχεις κάρτα μέλους στις Ρυθμίσεις
+
+### App Store (Finnish)
+
+Prossa voit tallentaa hetken pelkällä vuodella
+Plus- ja Pro-käyttäjillä on jäsenkortti
+
+### App Store (Indonesian)
+
+Dengan Pro, catat momen meski hanya tahu tahunnya
+Pengguna Plus dan Pro punya kartu di Pengaturan
+
+### App Store (Norwegian Bokmål)
+
+Med Pro kan du lagre øyeblikk med bare årstall
+Med Plus eller Pro får du et medlemskort
+
+### App Store (Dutch)
+
+Met Pro bewaar je momenten met alleen een jaartal
+Met Plus of Pro heb je een ledenkaart
+
+### App Store (Polish)
+
+W Pro zapiszesz chwilę, znając tylko rok
+Masz Plus lub Pro? Karta czeka w Ustawieniach
+
+### App Store (Swedish)
+
+Med Pro sparar du stunder med bara årtal
+Med Plus eller Pro får du ett medlemskort
+
+### App Store (Turkish)
+
+Pro ile yalnızca yılını bildiğiniz anı da yazın
+Plus ve Pro kullanıcılarının kartı Ayarlar'da
+
 ## 2026.52.1
 
 ### 앱스토어 (한국어)
