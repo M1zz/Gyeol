@@ -41,6 +41,35 @@ final class DurationLabelTests: XCTestCase {
         XCTAssertEqual(DurationLabel.between(date(2024, 1, 10), date(2024, 3, 10)), "2개월")
     }
 
+    /// 연도만 아는 날이 끼면 해로만, 달까지면 달까지만 센다. 셀 것이 없으면 아무 말도 하지 않는다.
+    func testCountsOnlyWhatIsKnown() {
+        XCTAssertEqual(DurationLabel.between(date(2015, 1, 1), date(2018, 11, 20), precision: .year), "3년")
+        XCTAssertNil(DurationLabel.between(date(2018, 1, 1), date(2018, 11, 20), precision: .year))
+        XCTAssertEqual(DurationLabel.between(date(2018, 1, 30), date(2018, 3, 2), precision: .month), "2개월")
+        XCTAssertNil(DurationLabel.between(date(2018, 3, 1), date(2018, 3, 28), precision: .month))
+        XCTAssertEqual(DurationLabel.between(date(2018, 3, 1), date(2018, 3, 28), precision: .day), "27일")
+    }
+
+    /// 모르는 자리는 첫날로 적고, 보이는 글에는 아는 데까지만 나온다.
+    func testYearOnlyDate() {
+        let event = TimelineEvent(date: date(1994, 8, 17), title: "이사", precision: .year)
+        XCTAssertEqual(Calendar.current.dateComponents([.year, .month, .day], from: event.date), DateComponents(year: 1994, month: 1, day: 1))
+        XCTAssertEqual(event.precision, .year)
+        XCTAssertEqual(event.date.nodeLabel(.year), "1994")
+        XCTAssertEqual(event.date.label(.year, .long), "1994")
+        XCTAssertEqual(event.date.stampLabel(.year), "1994")
+        XCTAssertEqual(event.date.stampLabel(.month), "1994.01")
+        XCTAssertTrue(TimelineExport.text(name: "집", events: [event]).contains("\n1994 — 이사"))
+        XCTAssertNil(WidgetMoment.latest(in: [event]))
+    }
+
+    func testKnownDayIsKeptAsIs() {
+        let day = date(1994, 8, 17)
+        XCTAssertEqual(TimelineEvent(date: day, title: "이사").date, day)
+        XCTAssertEqual(DatePrecision.coarser(.day, .year), .year)
+        XCTAssertEqual(DatePrecision.coarser(.month, .day), .month)
+    }
+
     func testYearsAndMonths() {
         XCTAssertEqual(DurationLabel.between(date(2021, 1, 1), date(2023, 5, 1)), "2년 4개월")
         XCTAssertEqual(DurationLabel.between(date(2021, 1, 1), date(2023, 1, 20)), "2년")

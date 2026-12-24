@@ -22,7 +22,7 @@ enum ComebackReminder {
         guard defaults.bool(forKey: onKey) else { return }
         let minutes = defaults.object(forKey: timeKey) as? Int ?? defaultMinutes
         let calendar = AppLocale.calendar
-        let events = ((try? EventEntityQuery.allEvents()) ?? []).filter { !$0.title.isEmpty }
+        let events = ((try? EventEntityQuery.allEvents()) ?? []).filter { !$0.title.isEmpty && $0.precision == .day }   // 날짜를 모르는 순간은 "오늘" 이 아니다
         guard !events.isEmpty, var fire = OnThisDay.nextFire(after: .now, minutes: minutes, calendar: calendar) else { return }
 
         var n = 0

@@ -36,6 +36,8 @@ enum ScreenshotDemo {
             let tags: [String]?
             let style: String?
             let photo: String?
+            /// day · month · year. 없으면 날짜까지 안다.
+            let precision: String?
         }
         let timelines: [Line]
     }
@@ -71,7 +73,8 @@ enum ScreenshotDemo {
                     note: e.note ?? "",
                     tags: e.tags ?? [],
                     style: CardStyle(rawValue: e.style ?? "") ?? .classic,
-                    photoData: photo
+                    photoData: photo,
+                    precision: DatePrecision(rawValue: e.precision ?? "") ?? .day
                 )
                 context.insert(event)
                 timeline.add(event)

@@ -29,7 +29,8 @@ struct TimelineTrackView: View {
                         if index > 0 {
                             // 어느 차례로 그리든 간격은 이른 날에서 늦은 날까지다.
                             TimeGapView(from: min(events[index - 1].date, event.date),
-                                        to: max(events[index - 1].date, event.date), scale: scale)
+                                        to: max(events[index - 1].date, event.date),
+                                        precision: .coarser(events[index - 1].precision, event.precision), scale: scale)
                         }
                         TimelineNodeView(
                             event: event,
@@ -131,6 +132,7 @@ struct TrackScale {
 private struct TimeGapView: View {
     let from: Date
     let to: Date
+    let precision: DatePrecision
     let scale: TrackScale
 
     var body: some View {
@@ -152,8 +154,8 @@ private struct TimeGapView: View {
                     .offset(x: TrackMetrics.spineX - 1)
             }
             .overlay(alignment: .leading) {
-                if metrics.height >= 18 {
-                    Text(DurationLabel.between(from, to))
+                if metrics.height >= 18, let passed = DurationLabel.between(from, to, precision: precision) {
+                    Text(passed)
                         .font(.caption2)
                         .foregroundStyle(.secondary)
                         .padding(.leading, TrackMetrics.spineX + 14)
@@ -214,7 +216,8 @@ private struct TimelineNodeView: View {
                 note: event.note,
                 tags: event.tags,
                 photoData: event.photoData,
-                showsYear: showsYear
+                showsYear: showsYear,
+                precision: event.precision
             ),
             style: event.style,
             color: color,

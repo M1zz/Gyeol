@@ -19,6 +19,8 @@ struct EventEntity: AppEntity {
 
     let id: String
     let tags: [String]
+    /// 아는 데까지만 적은 날짜 ("2019" · "2019년 3월").
+    let dateText: String
     @Property(title: "제목")
     var title: String
     @Property(title: "내용")
@@ -31,13 +33,14 @@ struct EventEntity: AppEntity {
     var displayRepresentation: DisplayRepresentation {
         DisplayRepresentation(
             title: "\(title)",
-            subtitle: "\(date.formatted(AppLocale.dateStyle(.abbreviated))) · \(timelineName)"
+            subtitle: "\(dateText) · \(timelineName)"
         )
     }
 
     init(_ event: TimelineEvent) {
         id = TimelineEntity.encode(event.persistentModelID)
         tags = event.tags
+        dateText = event.date.label(event.precision, .abbreviated)
         title = event.title
         note = event.note
         date = event.date
@@ -49,7 +52,7 @@ struct EventEntity: AppEntity {
 extension EventEntity: Transferable {
     static var transferRepresentation: some TransferRepresentation {
         ProxyRepresentation { entity in
-            let head = [entity.title, entity.date.formatted(AppLocale.dateStyle(.abbreviated)), entity.timelineName]
+            let head = [entity.title, entity.dateText, entity.timelineName]
                 .filter { !$0.isEmpty }
                 .joined(separator: " · ")
             return entity.note.isEmpty ? head : head + "\n" + entity.note
@@ -119,7 +122,7 @@ struct OnThisDayIntent: AppIntent {
         let thisYear = calendar.component(.year, from: today)
         let found = try EventEntityQuery.allEvents().filter { event in
             let year = calendar.component(.year, from: event.date)
-            guard year < thisYear,
+            guard event.precision == .day, year < thisYear,
                   let sameDay = calendar.date(byAdding: .year, value: thisYear - year, to: calendar.startOfDay(for: event.date)),
                   let days = calendar.dateComponents([.day], from: today, to: sameDay).day else { return false }
             return abs(days) <= 3
@@ -158,6 +161,11 @@ struct LatestEventIntent: AppIntent {
         }
         guard let latest = target.latestEvent() else {
             return .result(value: nil, dialog: "‘\(target.name)’에는 아직 남긴 순간이 없어요.")
+        }
+        // 연도나 달까지만 아는 순간은 며칠 전인지 셀 수 없다 — 아는 날짜만 말한다.
+        guard latest.precision == .day else {
+            return .result(value: EventEntity(latest),
+                           dialog: "‘\(target.name)’의 마지막 순간: ‘\(latest.title)’, \(latest.date.label(latest.precision, .long))")
         }
         let calendar = AppLocale.calendar
         let dialog: IntentDialog = calendar.isDateInToday(latest.date)
