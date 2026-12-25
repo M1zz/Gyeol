@@ -6,7 +6,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "آخر لحظة"
+            "value": "أحدث لحظة"
           }
         },
         "cs": {
@@ -315,13 +315,13 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "شاهد كم يومًا مرّ منذ آخر حدث سجّلته."
+            "value": "شاهد كم يومًا مرّ منذ أحدث لحظة سجّلتها."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podívej se, kolik dní uplynulo od poslední události."
+            "value": "Podívejte se, kolik dní uplynulo od poslední události."
           }
         },
         "da": {
@@ -339,7 +339,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Δες πόσες μέρες πέρασαν από την τελευταία σου στιγμή."
+            "value": "Δες πόσες μέρες πέρασαν από το τελευταίο σου γεγονός."
           }
         },
         "en": {
@@ -357,37 +357,37 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mira cuántos días han pasado desde tu último momento."
+            "value": "Mira cuántos días han pasado desde tu último evento."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Näe, montako päivää viimeisimmästä hetkestä on kulunut."
+            "value": "Katso, montako päivää viimeisimmästä tapahtumasta on kulunut."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Voyez combien de jours se sont écoulés depuis votre dernier moment."
+            "value": "Voyez combien de jours se sont écoulés depuis votre dernier événement."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lihat sudah berapa hari sejak momen terakhirmu."
+            "value": "Lihat sudah berapa hari sejak peristiwa terakhirmu."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guarda quanti giorni sono passati dal tuo ultimo momento."
+            "value": "Guarda quanti giorni sono passati dal tuo ultimo evento."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "最後に残した出来事から何日たったかがわかります。"
+            "value": "最後に残したイベントから何日たったかがわかります。"
           }
         },
         "nb": {
@@ -399,7 +399,7 @@
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zie hoeveel dagen er verstreken zijn sinds je laatste moment."
+            "value": "Zie hoeveel dagen er verstreken zijn sinds je laatste gebeurtenis."
           }
         },
         "pl": {
@@ -411,7 +411,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Veja quantos dias se passaram desde o seu último momento."
+            "value": "Veja quantos dias se passaram desde o seu último evento."
           }
         },
         "ru": {
@@ -429,31 +429,31 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ดูว่าผ่านมากี่วันแล้วจากช่วงเวลาล่าสุด"
+            "value": "ดูว่าผ่านมากี่วันแล้วจากเหตุการณ์ล่าสุด"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Son anından bu yana kaç gün geçtiğini gör."
+            "value": "Son olayından bu yana kaç gün geçtiğini gör."
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Xem đã bao nhiêu ngày trôi qua kể từ khoảnh khắc gần nhất."
+            "value": "Xem đã bao nhiêu ngày trôi qua kể từ sự kiện gần nhất."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "看看距离最近记录的时刻过了多少天。"
+            "value": "看看距离最近的事件过了多少天。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "看看距離最近記錄的時刻過了多少天。"
+            "value": "看看距離最近的事件過了多少天。"
           }
         }
       }
