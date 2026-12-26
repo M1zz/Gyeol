@@ -126,6 +126,7 @@ struct YeoulShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: AddEventIntent(),
             phrases: [
+                "\(.applicationName)에 지금 이 순간 기록해 줘",
                 "\(.applicationName)에 기록하기",
                 "\(.applicationName)에 순간 남기기",
                 "\(.applicationName)에 \(\.$timeline) 기록하기",
@@ -136,6 +137,7 @@ struct YeoulShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: OnThisDayIntent(),
             phrases: [
+                "\(.applicationName)에서 이맘때 기록 보여 줘",
                 "\(.applicationName) 이맘때",
                 "\(.applicationName)에서 작년 이맘때 보여줘",
             ],
@@ -145,6 +147,7 @@ struct YeoulShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: LatestEventIntent(),
             phrases: [
+                "\(.applicationName)에 마지막으로 남긴 순간 알려 줘",
                 "\(.applicationName)에서 \(\.$timeline) 마지막 순간",
                 "\(.applicationName)에서 \(\.$timeline) 마지막으로 남긴 거",
                 "\(.applicationName) 마지막 순간",

@@ -9955,151 +9955,151 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "أضف وسومًا إلى لحظاتك، واضغط أحدها لتجمع كل اللحظات التي تحمله من جميع خطوطك الزمنية في خط زمني جديد. وتتزامن سجلاتك عبر iCloud بين iPhone وiPad وMac."
+            "value" : "أضف وسومًا إلى لحظاتك، واضغط أحدها لتجمع كل اللحظات التي تحمله من جميع خطوطك الزمنية في خط زمني جديد. ومع Pro تتزامن سجلاتك عبر iCloud بين iPhone وiPad وMac."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Přidejte událostem štítky a klepnutím na štítek shromáždíte všechny události se stejným štítkem ze všech časových os do nové časové osy. Vaše záznamy se přes iCloud synchronizují mezi iPhonem, iPadem a Macem."
+            "value" : "Přidejte událostem štítky a klepnutím na štítek shromáždíte všechny události se stejným štítkem ze všech časových os do nové časové osy. S verzí Pro se vaše záznamy přes iCloud synchronizují mezi iPhonem, iPadem a Macem."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Giv begivenheder tags, og tryk på et tag for at samle alle begivenheder med det tag fra alle dine tidslinjer i en ny tidslinje. Dine data synkroniseres mellem iPhone, iPad og Mac via iCloud."
+            "value" : "Giv begivenheder tags, og tryk på et tag for at samle alle begivenheder med det tag fra alle dine tidslinjer i en ny tidslinje. Med Pro synkroniseres dine data mellem iPhone, iPad og Mac via iCloud."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Versieh Ereignisse mit Hashtags und tippe darauf, um alle Ereignisse mit demselben Hashtag aus allen Zeitleisten in einer neuen Zeitleiste zu sammeln. Deine Einträge werden per iCloud zwischen iPhone, iPad und Mac synchronisiert."
+            "value" : "Versieh Ereignisse mit Hashtags und tippe darauf, um alle Ereignisse mit demselben Hashtag aus allen Zeitleisten in einer neuen Zeitleiste zu sammeln. Mit Pro werden deine Einträge per iCloud zwischen iPhone, iPad und Mac synchronisiert."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πρόσθεσε ετικέτες στα γεγονότα και πάτα μία για να συγκεντρώσεις όλα τα γεγονότα με την ίδια ετικέτα από όλα τα χρονολόγια σε ένα νέο χρονολόγιο. Τα δεδομένα σου συγχρονίζονται ανάμεσα σε iPhone, iPad και Mac μέσω iCloud."
+            "value" : "Πρόσθεσε ετικέτες στα γεγονότα και πάτα μία για να συγκεντρώσεις όλα τα γεγονότα με την ίδια ετικέτα από όλα τα χρονολόγια σε ένα νέο χρονολόγιο. Με το Pro, τα δεδομένα σου συγχρονίζονται ανάμεσα σε iPhone, iPad και Mac μέσω iCloud."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Add tags to events and tap one to gather every event with that tag, from all your timelines, into a new timeline. Your records sync across iPhone, iPad and Mac with iCloud."
+            "value" : "Add tags to events and tap one to gather every event with that tag, from all your timelines, into a new timeline. With Pro, your records sync across iPhone, iPad and Mac with iCloud."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Add tags to events and tap one to gather every event with that tag, from all your timelines, into a new timeline. Your records sync across iPhone, iPad and Mac with iCloud."
+            "value" : "Add tags to events and tap one to gather every event with that tag, from all your timelines, into a new timeline. With Pro, your records sync across iPhone, iPad and Mac with iCloud."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Añade etiquetas a tus eventos y toca una para reunir en una nueva línea de tiempo todos los eventos con esa etiqueta, de todas tus líneas de tiempo. Tus registros se sincronizan entre iPhone, iPad y Mac con iCloud."
+            "value" : "Añade etiquetas a tus eventos y toca una para reunir en una nueva línea de tiempo todos los eventos con esa etiqueta, de todas tus líneas de tiempo. Con Pro, tus registros se sincronizan entre iPhone, iPad y Mac con iCloud."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lisää tapahtumille tunnisteita ja napauta tunnistetta, niin kaikkien aikajanojen samalla tunnisteella merkityt tapahtumat kootaan uudelle aikajanalle. Tietosi synkronoituvat iPhonen, iPadin ja Macin välillä iCloudin kautta."
+            "value" : "Lisää tapahtumille tunnisteita ja napauta tunnistetta, niin kaikkien aikajanojen samalla tunnisteella merkityt tapahtumat kootaan uudelle aikajanalle. Pro-versiossa tietosi synkronoituvat iPhonen, iPadin ja Macin välillä iCloudin kautta."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajoutez des tags à vos événements et touchez-en un pour réunir, dans une nouvelle frise, tous les événements portant ce tag, toutes frises confondues. Vos données se synchronisent entre iPhone, iPad et Mac via iCloud."
+            "value" : "Ajoutez des tags à vos événements et touchez-en un pour réunir, dans une nouvelle frise, tous les événements portant ce tag, toutes frises confondues. Avec Pro, vos données se synchronisent entre iPhone, iPad et Mac via iCloud."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Beri tag pada peristiwa lalu ketuk tag untuk mengumpulkan semua peristiwa bertag sama dari semua linimasa menjadi linimasa baru. Catatanmu tersinkron antara iPhone, iPad, dan Mac lewat iCloud."
+            "value" : "Beri tag pada peristiwa lalu ketuk tag untuk mengumpulkan semua peristiwa bertag sama dari semua linimasa menjadi linimasa baru. Dengan Pro, catatanmu tersinkron antara iPhone, iPad, dan Mac lewat iCloud."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aggiungi tag agli eventi e tocca un tag per riunire in una nuova timeline tutti gli eventi con lo stesso tag, da tutte le tue timeline. I tuoi dati si sincronizzano tra iPhone, iPad e Mac con iCloud."
+            "value" : "Aggiungi tag agli eventi e tocca un tag per riunire in una nuova timeline tutti gli eventi con lo stesso tag, da tutte le tue timeline. Con Pro, i tuoi dati si sincronizzano tra iPhone, iPad e Mac con iCloud."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "イベントにタグを付けてタップすると、すべてのタイムラインから同じタグのイベントが集まり、新しいタイムラインになります。記録はiCloudでiPhone・iPad・Macに同期されます。"
+            "value" : "イベントにタグを付けてタップすると、すべてのタイムラインから同じタグのイベントが集まり、新しいタイムラインになります。Proなら、記録がiCloudでiPhone・iPad・Macに同期されます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "순간에 태그를 달고 누르면, 모든 타임라인에서 같은 태그가 붙은 순간을 모아 새 타임라인으로 보여 줘요. 기록은 iCloud로 아이폰·아이패드·맥에 이어져요."
+            "value" : "순간에 태그를 달고 누르면, 모든 타임라인에서 같은 태그가 붙은 순간을 모아 새 타임라인으로 보여 줘요. Pro에서는 기록이 iCloud로 아이폰·아이패드·맥에 이어져요."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gi hendelser merker og trykk på et merke for å samle alle hendelser med samme merke fra alle tidslinjene dine i en ny tidslinje. Dataene dine synkroniseres mellom iPhone, iPad og Mac via iCloud."
+            "value" : "Gi hendelser merker og trykk på et merke for å samle alle hendelser med samme merke fra alle tidslinjene dine i en ny tidslinje. Med Pro synkroniseres dataene dine mellom iPhone, iPad og Mac via iCloud."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geef gebeurtenissen tags en tik op een tag om alle gebeurtenissen met die tag uit al je tijdlijnen te verzamelen in een nieuwe tijdlijn. Je gegevens worden via iCloud gesynchroniseerd tussen iPhone, iPad en Mac."
+            "value" : "Geef gebeurtenissen tags en tik op een tag om alle gebeurtenissen met die tag uit al je tijdlijnen te verzamelen in een nieuwe tijdlijn. Met Pro worden je gegevens via iCloud gesynchroniseerd tussen iPhone, iPad en Mac."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dodaj do wydarzeń tagi i dotknij jednego z nich, aby zebrać wszystkie wydarzenia z tym tagiem ze wszystkich osi czasu w nową oś czasu. Twoje dane synchronizują się między iPhone’em, iPadem i Makiem przez iCloud."
+            "value" : "Dodaj do wydarzeń tagi i dotknij jednego z nich, aby zebrać wszystkie wydarzenia z tym tagiem ze wszystkich osi czasu w nową oś czasu. W wersji Pro Twoje dane synchronizują się między iPhone’em, iPadem i Makiem przez iCloud."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Adicione tags aos eventos e toque em uma para reunir, em uma nova linha do tempo, todos os eventos com essa tag de todas as suas linhas do tempo. Seus registros são sincronizados entre iPhone, iPad e Mac pelo iCloud."
+            "value" : "Adicione tags aos eventos e toque em uma para reunir, em uma nova linha do tempo, todos os eventos com essa tag de todas as suas linhas do tempo. Com o Pro, seus registros são sincronizados entre iPhone, iPad e Mac pelo iCloud."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Добавьте событиям теги и нажмите на тег — все события с этим тегом из всех таймлайнов соберутся в новый таймлайн. Записи синхронизируются между iPhone, iPad и Mac через iCloud."
+            "value" : "Добавьте событиям теги и нажмите на тег — все события с этим тегом из всех таймлайнов соберутся в новый таймлайн. В версии Pro записи синхронизируются между iPhone, iPad и Mac через iCloud."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ge händelser taggar och tryck på en tagg för att samla alla händelser med samma tagg från alla tidslinjer i en ny tidslinje. Dina data synkas mellan iPhone, iPad och Mac via iCloud."
+            "value" : "Ge händelser taggar och tryck på en tagg för att samla alla händelser med samma tagg från alla tidslinjer i en ny tidslinje. Med Pro synkas dina data mellan iPhone, iPad och Mac via iCloud."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ใส่แท็กให้เหตุการณ์ แล้วแตะแท็กเพื่อรวมเหตุการณ์ที่มีแท็กเดียวกันจากทุกไทม์ไลน์เป็นไทม์ไลน์ใหม่ ข้อมูลของคุณซิงค์ระหว่าง iPhone, iPad และ Mac ผ่าน iCloud"
+            "value" : "ใส่แท็กให้เหตุการณ์ แล้วแตะแท็กเพื่อรวมเหตุการณ์ที่มีแท็กเดียวกันจากทุกไทม์ไลน์เป็นไทม์ไลน์ใหม่ เมื่อใช้ Pro ข้อมูลของคุณจะซิงค์ระหว่าง iPhone, iPad และ Mac ผ่าน iCloud"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Olaylara etiket ekle ve bir etikete dokunarak tüm zaman çizelgelerindeki aynı etiketli olayları yeni bir zaman çizelgesinde topla. Kayıtların iPhone, iPad ve Mac arasında iCloud ile eşzamanlanır."
+            "value" : "Olaylara etiket ekle ve bir etikete dokunarak tüm zaman çizelgelerindeki aynı etiketli olayları yeni bir zaman çizelgesinde topla. Pro ile kayıtların iPhone, iPad ve Mac arasında iCloud üzerinden eşzamanlanır."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gắn thẻ cho sự kiện rồi chạm vào thẻ để gom mọi sự kiện có cùng thẻ từ tất cả dòng thời gian thành một dòng thời gian mới. Dữ liệu của bạn được đồng bộ giữa iPhone, iPad và Mac qua iCloud."
+            "value" : "Gắn thẻ cho sự kiện rồi chạm vào thẻ để gom mọi sự kiện có cùng thẻ từ tất cả dòng thời gian thành một dòng thời gian mới. Với Pro, dữ liệu của bạn được đồng bộ giữa iPhone, iPad và Mac qua iCloud."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "给事件添加标签并点按它，就能把所有时间线里带有同一标签的事件汇集成一条新的时间线。记录会通过 iCloud 在 iPhone、iPad 和 Mac 之间同步。"
+            "value" : "给事件添加标签并点按它，就能把所有时间线里带有同一标签的事件汇集成一条新的时间线。使用 Pro，记录会通过 iCloud 在 iPhone、iPad 和 Mac 之间同步。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "為事件加上標籤並點一下，就能把所有時間軸裡帶有同一標籤的事件匯集成一條新的時間軸。紀錄會透過 iCloud 在 iPhone、iPad 和 Mac 之間同步。"
+            "value" : "為事件加上標籤並點一下，就能把所有時間軸裡帶有同一標籤的事件匯集成一條新的時間軸。使用 Pro，紀錄會透過 iCloud 在 iPhone、iPad 和 Mac 之間同步。"
           }
         }
       }
