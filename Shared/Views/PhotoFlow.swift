@@ -72,11 +72,9 @@ extension PHAsset {
 }
 
 /// 순간 둘 사이에 찍은 사진을 그 구간의 오른쪽 가장자리에 흐릿하게 겹쳐 세운다.
-/// 높이는 찍은 때를 따른다. 사진이 많으면 고르게 솎아 보이고, 나머지는 튀어나온 카드에서 넘겨 본다.
+/// 살짝만 겹치게 몇 장만 찍은 차례대로 세우고, 더 있으면 아래 "+N" 으로 다음 묶음을 본다.
 struct PhotoFlowStrip: View {
     let assets: ArraySlice<PHAsset>
-    let from: Date
-    let to: Date
     let height: CGFloat
     /// 최근 것부터 그리는 중이면 구간의 위쪽이 늦은 때다.
     let newestFirst: Bool
@@ -93,22 +91,43 @@ struct PhotoFlowStrip: View {
     private static let reach: CGFloat = 20
     #endif
 
+    /// 사진 한 장이 차지하는 높이. 칸보다 조금 작아 아래 사진이 살짝만 겹친다.
+    private static let spacing: CGFloat = side * 0.8
+    /// 한 구간에 한 번에 세우는 장 수.
+    private static let most = 5
+    private static let moreHeight: CGFloat = 44
+
+    /// 사진이 이만큼 있는 구간이 가져야 할 높이. 구간이 이보다 짧으면 타임라인이 그만큼 벌려 준다.
+    static func roomNeeded(for count: Int) -> CGFloat {
+        guard count > 0 else { return 0 }
+        return CGFloat(min(count, most)) * spacing + (count > most ? moreHeight : 0)
+    }
+
+    /// 지금 보이는 묶음. "+N" 을 누를 때마다 다음 묶음으로 넘어가고, 다 돌면 처음으로 온다.
+    @State private var page = 0
+
     private struct Ghost: Identifiable {
         let asset: PHAsset
         let y: CGFloat
         var id: String { asset.localIdentifier }
     }
 
+    private var shownCount: Int { min(assets.count, Self.most) }
+
+    /// 구간 전체에서 고르게 뽑아, 찍은 차례대로 같은 간격으로 세운다. 묶음마다 한 장씩 밀려 뽑힌다.
     private var ghosts: [Ghost] {
-        guard !assets.isEmpty else { return [] }
-        let room = min(12, max(1, Int(height / 34) + 1))
-        let step = max(1, Double(assets.count) / Double(room))
-        let span = to.timeIntervalSince(from)
-        return stride(from: 0.0, to: Double(assets.count), by: step).map { offset in
-            let asset = assets[assets.startIndex + Int(offset)]
-            var part = span > 0 ? asset.takenAt.timeIntervalSince(from) / span : 0.5
-            part = min(max(part, 0), 1)
-            return Ghost(asset: asset, y: CGFloat(newestFirst ? 1 - part : part) * height)
+        let shown = shownCount
+        guard shown > 0 else { return [] }
+        let step = Double(assets.count) / Double(shown)
+        let shift = page % Int(step.rounded(.up))
+        let room = height - (assets.count > shown ? Self.moreHeight : 0)
+        var seen = Set<String>()
+        return (0..<shown).compactMap { slot in
+            let index = min(assets.count - 1, Int(Double(slot) * step) + shift)
+            let asset = assets[assets.startIndex + index]
+            guard seen.insert(asset.localIdentifier).inserted else { return nil }
+            let place = newestFirst ? shown - 1 - slot : slot
+            return Ghost(asset: asset, y: (CGFloat(place) + 0.5) * room / CGFloat(shown))
         }
     }
 
@@ -123,6 +142,22 @@ struct PhotoFlowStrip: View {
                     Date.FormatStyle(locale: AppLocale.locale, calendar: AppLocale.calendar).year().month().day().hour().minute()
                 )))
                 .accessibilityAddTraits(.isImage)
+            }
+            if assets.count > shownCount {
+                Button {
+                    withAnimation(.snappy(duration: 0.3)) { page += 1 }
+                } label: {
+                    Text(verbatim: "+\(assets.count - shownCount)")
+                        .font(.body.weight(.semibold))
+                        .monospacedDigit()
+                        .padding(.horizontal, 12)
+                        .padding(.vertical, 6)
+                        .background(.regularMaterial, in: Capsule())
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel(Text("더 보기"))
+                .accessibilityValue(Text(verbatim: "\(assets.count - shownCount)"))
+                .offset(x: Self.reach - 8, y: height - Self.moreHeight + 6)
             }
         }
     }

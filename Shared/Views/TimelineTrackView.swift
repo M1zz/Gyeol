@@ -245,10 +245,12 @@ private struct TimeGapView: View {
     var body: some View {
         let days = to.timeIntervalSince(from) / 86_400
         let metrics = scale.gap(days: days)
+        // 사진이 흐르는 구간은 사진이 서로 덜 겹치게 설 만큼 벌린다.
+        let height = max(metrics.height, PhotoFlowStrip.roomNeeded(for: flow.count))
 
         Color.clear
             .frame(maxWidth: .infinity)
-            .frame(height: metrics.height)
+            .frame(height: height)
             .overlay(alignment: .topLeading) {
                 VerticalLine()
                     .stroke(
@@ -257,11 +259,11 @@ private struct TimeGapView: View {
                             ? StrokeStyle(lineWidth: 2, dash: [3, 6])
                             : StrokeStyle(lineWidth: 2)
                     )
-                    .frame(width: 2, height: metrics.height)
+                    .frame(width: 2, height: height)
                     .offset(x: TrackMetrics.spineX - 1)
             }
             .overlay(alignment: .leading) {
-                if metrics.height >= 18, let passed = DurationLabel.between(from, to, precision: precision) {
+                if height >= 18, let passed = DurationLabel.between(from, to, precision: precision) {
                     Text(passed)
                         .font(.caption2)
                         .foregroundStyle(.secondary)
@@ -269,8 +271,7 @@ private struct TimeGapView: View {
                 }
             }
             .overlay(alignment: .topTrailing) {
-                PhotoFlowStrip(assets: flow, from: from, to: to, height: metrics.height,
-                               newestFirst: newestFirst, onPick: onPick)
+                PhotoFlowStrip(assets: flow, height: height, newestFirst: newestFirst, onPick: onPick)
             }
     }
 }
