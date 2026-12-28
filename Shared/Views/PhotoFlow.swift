@@ -81,7 +81,16 @@ struct PhotoFlowStrip: View {
     let newestFirst: Bool
     var onPick: (PHAsset) -> Void
 
-    private static let side: CGFloat = 64
+    /// 맥은 창이 넓어 사진이 카드에 겹치지 않고 오른쪽에 제 길을 받는다. 아이폰은 카드 끝에 겹쳐 화면 밖으로 걸친다.
+    #if os(macOS)
+    static let side: CGFloat = 80
+    static let lane: CGFloat = 130
+    private static let reach: CGFloat = 96
+    #else
+    static let side: CGFloat = 64
+    static let lane: CGFloat = 0
+    private static let reach: CGFloat = 20
+    #endif
 
     private struct Ghost: Identifiable {
         let asset: PHAsset
@@ -106,24 +115,37 @@ struct PhotoFlowStrip: View {
         ZStack(alignment: .topTrailing) {
             ForEach(ghosts) { ghost in
                 let scatter = ghost.asset.scatter
-                Button { onPick(ghost.asset) } label: {
-                    LibraryThumb(asset: ghost.asset, side: Self.side)
-                        .clipShape(RoundedRectangle(cornerRadius: 9, style: .continuous))
-                        .overlay(RoundedRectangle(cornerRadius: 9, style: .continuous).strokeBorder(.white, lineWidth: 2))
-                        .shadow(color: .black.opacity(0.18), radius: 5, y: 2)
-                        .opacity(0.55)
-                        .blur(radius: 0.8)
-                }
-                .buttonStyle(.plain)
+                GhostButton(asset: ghost.asset, side: Self.side) { onPick(ghost.asset) }
                 .rotationEffect(.degrees(Double(scatter % 17) - 8))
-                // 화면 가장자리 밖으로 조금 걸치게 선다.
-                .offset(x: 20 + CGFloat(scatter % 15), y: ghost.y - Self.side / 2)
+                .offset(x: Self.reach + CGFloat(scatter % 15), y: ghost.y - Self.side / 2)
                 .accessibilityLabel(Text(ghost.asset.takenAt.formatted(
                     Date.FormatStyle(locale: AppLocale.locale, calendar: AppLocale.calendar).year().month().day().hour().minute()
                 )))
                 .accessibilityAddTraits(.isImage)
             }
         }
+    }
+}
+
+/// 겹쳐 선 사진 한 장. 평소엔 흐릿하고, 포인터를 올리면 그 사진만 또렷해진다.
+private struct GhostButton: View {
+    let asset: PHAsset
+    let side: CGFloat
+    var action: () -> Void
+    @State private var isHovered = false
+
+    var body: some View {
+        Button(action: action) {
+            LibraryThumb(asset: asset, side: side)
+                .clipShape(RoundedRectangle(cornerRadius: 9, style: .continuous))
+                .overlay(RoundedRectangle(cornerRadius: 9, style: .continuous).strokeBorder(.white, lineWidth: 2))
+                .shadow(color: .black.opacity(0.18), radius: 5, y: 2)
+                .opacity(isHovered ? 1 : 0.55)
+                .blur(radius: isHovered ? 0 : 0.8)
+        }
+        .buttonStyle(.plain)
+        .onHover { isHovered = $0 }
+        .zIndex(isHovered ? 1 : 0)
     }
 }
 
@@ -154,6 +176,7 @@ struct PhotoFlowCard: View {
                     Text("넘기기").frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.bordered)
+                .keyboardShortcut(.rightArrow, modifiers: [])
                 Button(action: onAdd) {
                     Group {
                         if isAdding { ProgressView() } else { Text("타임라인에 넣기") }
@@ -162,6 +185,7 @@ struct PhotoFlowCard: View {
                 }
                 .buttonStyle(.borderedProminent)
                 .tint(color)
+                .keyboardShortcut(.defaultAction)
             }
             .controlSize(.large)
             .disabled(isAdding)

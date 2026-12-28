@@ -67,6 +67,8 @@ struct TimelineTrackView: View {
                     }
                 }
                 .padding(.horizontal, 16)
+                // 맥: 사진이 흐를 길을 오른쪽에 비워 둔다.
+                .padding(.trailing, flowTimeline == nil ? 0 : PhotoFlowStrip.lane)
                 .padding(.top, 10)
                 .padding(.bottom, 96)
                 // A card stretched across a wide window reads badly; keep a column and
@@ -117,6 +119,13 @@ struct TimelineTrackView: View {
                     .accessibilityLabel(Text("취소"))
                     .accessibilityAddTraits(.isButton)
                     .transition(.opacity)
+                // 키보드: ← 앞 사진, esc 닫기 (→ 넘기기와 return 넣기는 카드의 단추에 달려 있다).
+                Group {
+                    Button("") { step(-1) }.keyboardShortcut(.leftArrow, modifiers: [])
+                    Button("") { withAnimation(popAnimation) { self.popped = nil } }.keyboardShortcut(.cancelAction)
+                }
+                .opacity(0)
+                .accessibilityHidden(true)
                 PhotoFlowCard(
                     asset: asset,
                     color: color,
