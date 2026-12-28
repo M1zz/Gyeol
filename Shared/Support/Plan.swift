@@ -4,10 +4,10 @@
 //  여울의 칸(무료 · Plus · Pro)과 칸마다 여는 것. **무엇이 어느 칸인지는 여기 한 곳에만 적는다.**
 //
 //   · 무료: 타임라인 2개 · 순간 · 사진 · 이야기 무제한 · 그날 사진 찾기 · 해시태그 모아 보기 ·
-//           카드 디자인 기본 · 포스터 · 텍스트로 내보내기 · 이 기기에 저장
+//           카드 디자인 기본 · 포스터 · 텍스트로 내보내기 · 이 기기에 저장 ·
+//           연도만 · 연월까지 아는 날짜로 적기 (2026-12-28 Pro 에서 무료로 내림: 옛 기억을 적는 것은 연표의 기본이다)
 //   · Plus: 타임라인 무제한 · 해시태그 타임라인 저장 · 카드 디자인 네 가지 전부
-//   · Pro:  Plus 전부 + iCloud 동기화(iPhone · iPad · Mac) · Siri · 단축어로 순간 추가 ·
-//           연도만 · 연월까지 아는 날짜로 적기
+//   · Pro:  Plus 전부 + iCloud 동기화(iPhone · iPad · Mac) · Siri · 단축어로 순간 추가
 //
 //  ⚠️ 이미 만든 타임라인 · 카드 · 저장한 태그 타임라인은 칸과 상관없이 보고 고치고 지운다.
 //     한도는 **새로 만드는 것**만 본다.
@@ -35,8 +35,6 @@ enum PlanFeature: String, CaseIterable, Identifiable {
     case cardStyles
     case iCloudSync
     case siri
-    /// 연도만 · 연월까지 아는 날짜로 적기. 이미 적은 순간은 칸과 상관없이 보고 고친다.
-    case datePrecision
 
     var id: String { rawValue }
 
@@ -44,7 +42,7 @@ enum PlanFeature: String, CaseIterable, Identifiable {
     var tier: PlanTier {
         switch self {
         case .moreTimelines, .tagTimelines, .cardStyles: .plus
-        case .iCloudSync, .siri, .datePrecision:          .pro
+        case .iCloudSync, .siri:                         .pro
         }
     }
 

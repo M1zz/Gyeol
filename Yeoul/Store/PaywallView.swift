@@ -48,7 +48,6 @@ extension PlanFeature {
         case .cardStyles:    String(localized: "카드 디자인 네 가지 전부")
         case .iCloudSync:    String(localized: "iCloud 동기화")
         case .siri:          String(localized: "Siri · 단축어로 순간 추가") + PlanFeature.otherDevicesOnly
-        case .datePrecision: String(localized: "연도만 아는 날도 적기")
         }
     }
 
@@ -59,7 +58,6 @@ extension PlanFeature {
         case .cardStyles:    String(localized: "인화지 같은 필름, 날짜가 주인공인 여백까지 골라요.")
         case .iCloudSync:    String(localized: "iPhone과 iPad에서 같은 연표를 보고, 폰을 바꿔도 기록이 그대로예요.")
         case .siri:          String(localized: "앱을 열지 않고 말로 바로 순간을 남겨요.")
-        case .datePrecision: String(localized: "정확한 날이 기억나지 않아도 연도나 달까지만 적어요.")
         }
     }
 
@@ -70,7 +68,6 @@ extension PlanFeature {
         case .cardStyles:    "rectangle.on.rectangle"
         case .iCloudSync:    "icloud.fill"
         case .siri:          "mic.fill"
-        case .datePrecision: "calendar.badge.clock"
         }
     }
 
@@ -110,6 +107,12 @@ struct PaywallView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
+                    // 타임라인 한도에 막혀 왔으면 돈을 내지 않고 계속 쓰는 길도 적는다 (지우면 자리가 난다: canCreateTimeline).
+                    if highlight == .moreTimelines, !purchases.allows(.moreTimelines) {
+                        Text("타임라인을 하나 지우면 무료로도 새로 만들 수 있어요. 한 타임라인 안에서 해시태그로 주제를 나눠 볼 수도 있어요.")
+                            .foregroundStyle(.secondary)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
                     plansStatus
                     ForEach(tierOrder, id: \.self) { tierCard($0) }
                     PlanComparisonTable()
@@ -402,13 +405,13 @@ struct PlanComparisonTable: View {
             Row(label: String(localized: "그날 사진 찾기"), cells: [.yes, .yes, .yes]),
             Row(label: String(localized: "해시태그 모아 보기"), cells: [.yes, .yes, .yes]),
             Row(label: String(localized: "텍스트로 내보내기"), cells: [.yes, .yes, .yes]),
+            Row(label: String(localized: "연도만 아는 날도 적기"), cells: [.yes, .yes, .yes]),
             Row(label: PlanFeature.tagTimelines.title, cells: [.no, .yes, .yes]),
             Row(label: String(localized: "카드 디자인"),
                 cells: [.text(String(localized: "\(freeStyles)개", locale: AppLocale.locale)), .text(String(localized: "\(allStyles)개", locale: AppLocale.locale)),
                         .text(String(localized: "\(allStyles)개", locale: AppLocale.locale))]),
             Row(label: String(localized: "iCloud 동기화 · 여러 기기"), cells: [.no, .no, .yes]),
             Row(label: String(localized: "Siri · 단축어") + PlanFeature.otherDevicesOnly, cells: [.no, .no, .yes]),
-            Row(label: PlanFeature.datePrecision.title, cells: [.no, .no, .yes]),
         ]
     }
 

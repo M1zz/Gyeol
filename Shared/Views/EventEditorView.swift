@@ -18,7 +18,6 @@ struct EventEditorView: View {
 
     @State private var date: Date
     @State private var precision: DatePrecision
-    @State private var showsPrecisionPaywall = false
     @State private var title: String
     @State private var note: String
     @State private var photoData: Data?
@@ -253,7 +252,6 @@ struct EventEditorView: View {
             }) { _ in
                 access.paywall(.cardStyles)
             }
-            .sheet(isPresented: $showsPrecisionPaywall) { access.paywall(.datePrecision) }
             .onChange(of: date) { _, _ in finder.reset() }
             .task(id: photoData) {
                 guard let photoData else { editorPhoto = nil; return }
@@ -322,15 +320,9 @@ struct EventEditorView: View {
         tags.append(tag)
     }
 
-    /// 날짜를 어디까지 아는지. 잠긴 칸을 누르면 고르지 않고 페이월을 띄운다. 이미 그렇게 적은 순간은 그대로 고친다.
+    /// 날짜를 어디까지 아는지. 누구나 고른다 (무료).
     private var precisionPicker: some View {
-        Picker("날짜를 어디까지 아나요?", selection: Binding(get: { precision }, set: { wanted in
-            if wanted == .day || wanted == event?.precision || access.allows(.datePrecision) {
-                precision = wanted
-            } else {
-                showsPrecisionPaywall = true
-            }
-        })) {
+        Picker("날짜를 어디까지 아나요?", selection: $precision) {
             Text("날짜").tag(DatePrecision.day)
             Text("연월까지").tag(DatePrecision.month)
             Text("연도만").tag(DatePrecision.year)
