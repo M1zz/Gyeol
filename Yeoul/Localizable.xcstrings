@@ -40313,6 +40313,161 @@
           }
         }
       }
+    },
+    "타임라인을 하나 지우면 무료로도 새로 만들 수 있어요. 한 타임라인 안에서 해시태그로 주제를 나눠 볼 수도 있어요." : {
+      "comment" : "Paywall, shown when the user hit the free timeline limit: the free ways to keep going (delete one, or split topics with hashtags)",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "احذف خطًا زمنيًا واحدًا وستتمكن من إنشاء خط جديد مجانًا. يمكنك أيضًا فصل المواضيع بالوسوم داخل الخط الزمني نفسه."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smaž jednu časovou osu a novou si vytvoříš zdarma. Témata můžeš také rozdělit štítky v rámci jedné časové osy."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slet en tidslinje, så kan du lave en ny gratis. Du kan også opdele emner med hashtags i én tidslinje."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lösche eine Zeitleiste, dann kannst du kostenlos eine neue anlegen. Du kannst Themen auch per Hashtag innerhalb einer Zeitleiste trennen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Διάγραψε ένα χρονολόγιο και μπορείς να φτιάξεις καινούριο δωρεάν. Μπορείς επίσης να χωρίσεις τα θέματα με ετικέτες μέσα στο ίδιο χρονολόγιο."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete a timeline and you can make a new one for free. You can also split topics with hashtags inside one timeline."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete a timeline and you can make a new one for free. You can also split topics with hashtags inside one timeline."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si eliminas una línea de tiempo, puedes crear otra gratis. También puedes separar temas con etiquetas dentro de una misma línea de tiempo."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poista yksi aikajana, niin voit luoda uuden ilmaiseksi. Voit myös erotella aiheet tunnisteilla yhden aikajanan sisällä."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimez une frise pour en créer une nouvelle gratuitement. Vous pouvez aussi séparer les thèmes avec des tags dans une même frise."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hapus satu linimasa, lalu kamu bisa membuat yang baru gratis. Kamu juga bisa memisahkan topik dengan tag di dalam satu linimasa."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elimina una timeline e potrai crearne una nuova gratis. Puoi anche separare gli argomenti con i tag all’interno della stessa timeline."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タイムラインを1つ削除すれば、無料のままでも新しく作れます。1つのタイムラインの中でハッシュタグを使ってテーマを分けることもできます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "타임라인을 하나 지우면 무료로도 새로 만들 수 있어요. 한 타임라인 안에서 해시태그로 주제를 나눠 볼 수도 있어요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slett en tidslinje, så kan du lage en ny gratis. Du kan også skille temaer med emneknagger i én tidslinje."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwijder een tijdlijn en je kunt gratis een nieuwe maken. Je kunt onderwerpen ook scheiden met hashtags binnen één tijdlijn."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usuń jedną oś czasu, a nową utworzysz za darmo. Możesz też rozdzielać tematy hashtagami w obrębie jednej osi czasu."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apague uma linha do tempo e você pode criar outra de graça. Também dá para separar os temas com hashtags dentro de uma mesma linha do tempo."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалите один таймлайн, и новый можно будет создать бесплатно. А ещё темы можно разделять тегами внутри одного таймлайна."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Radera en tidslinje så kan du skapa en ny gratis. Du kan också dela upp ämnen med hashtaggar i en och samma tidslinje."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบไทม์ไลน์หนึ่งอัน แล้วสร้างอันใหม่ได้ฟรี หรือจะใช้แฮชแท็กแยกหัวข้อในไทม์ไลน์เดียวก็ได้"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bir zaman çizelgesini silersen ücretsiz olarak yenisini oluşturabilirsin. Konuları tek bir zaman çizelgesinde etiketlerle de ayırabilirsin."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xóa một dòng thời gian là bạn có thể tạo dòng mới miễn phí. Bạn cũng có thể dùng thẻ để chia chủ đề ngay trong một dòng thời gian."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删除一条时间线，免费也能再新建一条。也可以在同一条时间线里用标签区分主题。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "刪除一條時間軸，免費也能再新增一條。也可以在同一條時間軸裡用標籤區分主題。"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"
