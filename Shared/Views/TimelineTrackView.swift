@@ -1,6 +1,7 @@
 import SwiftUI
 import TipKit
 import SwiftData
+import Photos
 
 /// The timeline itself: a vertical spine running down the screen where the distance
 /// between two nodes is proportional to the time that actually elapsed between them.
@@ -12,6 +13,15 @@ struct TimelineTrackView: View {
     let color: Color
     @Binding var expanded: PersistentIdentifier?
     var onEdit: (TimelineEvent) -> Void
+    /// 옆으로 흘려 보낼 그 시절 사진(시간 순)과 그 사진을 받을 타임라인. 타임라인이 없으면 흐르지 않는다.
+    var flowAssets: [PHAsset] = []
+    var flowTimeline: Timeline? = nil
+    /// 사진을 타임라인에 넣었다 — 다시 흐르지 않게 한다.
+    var onFlowAdded: (PHAsset) -> Void = { _ in }
+    /// 튀어나온 사진. `flowAssets` 안의 자리 번호다.
+    @State private var popped: Int?
+    @State private var isAddingPhoto = false
+    @Environment(\.modelContext) private var context
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     /// 최근 것부터 볼 것인가. 받은 `events` 는 늘 시간 순이고, 그리는 차례만 뒤집는다.
     @AppStorage(TimelineOrder.newestFirstKey) private var newestFirst = false
@@ -21,6 +31,7 @@ struct TimelineTrackView: View {
     var body: some View {
         let scale = TrackScale(dates: events.map(\.date), even: evenSpacing)
         let events = newestFirst ? Array(self.events.reversed()) : self.events
+        let flowDates = flowTimeline == nil ? [] : flowAssets.map(\.takenAt)
 
         return ScrollViewReader { proxy in
             ScrollView {
@@ -28,9 +39,19 @@ struct TimelineTrackView: View {
                     ForEach(Array(events.enumerated()), id: \.element.id) { index, event in
                         if index > 0 {
                             // 어느 차례로 그리든 간격은 이른 날에서 늦은 날까지다.
-                            TimeGapView(from: min(events[index - 1].date, event.date),
-                                        to: max(events[index - 1].date, event.date),
-                                        precision: .coarser(events[index - 1].precision, event.precision), scale: scale)
+                            let from = min(events[index - 1].date, event.date)
+                            let to = max(events[index - 1].date, event.date)
+                            TimeGapView(from: from, to: to,
+                                        precision: .coarser(events[index - 1].precision, event.precision), scale: scale,
+                                        flow: flowSlice(from: from, to: to, dates: flowDates),
+                                        newestFirst: newestFirst,
+                                        onPick: { asset in
+                                            withAnimation(popAnimation) {
+                                                popped = flowAssets.firstIndex { $0.localIdentifier == asset.localIdentifier }
+                                            }
+                                        })
+                                // 겹쳐 선 사진이 아래 카드의 오른쪽 끝에 걸쳐 보이게. 펼친 카드보다는 아래다.
+                                .zIndex(0.5)
                         }
                         TimelineNodeView(
                             event: event,
@@ -54,6 +75,7 @@ struct TimelineTrackView: View {
                 .frame(maxWidth: .infinity)
             }
             .scrollIndicators(.hidden)
+            .overlay { flowCard(proxy: proxy) }
             #if DEBUG
             .onAppear {
                 // 스토어 스크린샷: 정한 순간이 화면 위쪽에 오게 둔다.
@@ -68,6 +90,79 @@ struct TimelineTrackView: View {
                 }
             }
             #endif
+        }
+    }
+
+    // MARK: 흐르는 사진
+
+    private var popAnimation: Animation? { reduceMotion ? nil : .spring(duration: 0.38, bounce: 0.28) }
+
+    /// 이 구간에 찍은 사진. 첫 순간 날의 그보다 이른 사진과 마지막 순간 날의 더 늦은 사진은 끝 구간이 맡는다.
+    private func flowSlice(from: Date, to: Date, dates: [Date]) -> ArraySlice<PHAsset> {
+        guard !dates.isEmpty, let first = events.first?.date, let last = events.last?.date else { return [] }
+        let lower = from <= first ? 0 : dates.partitioningIndex { $0 >= from }
+        let upper = to >= last ? dates.count : dates.partitioningIndex { $0 >= to }
+        return lower < upper ? flowAssets[lower..<upper] : []
+    }
+
+    /// 누른 사진이 오른쪽에서 왼쪽으로 튀어나온다. 바깥을 누르면 들어가고, 옆으로 밀면 앞뒤 사진으로 간다.
+    @ViewBuilder
+    private func flowCard(proxy: ScrollViewProxy) -> some View {
+        if let popped, flowAssets.indices.contains(popped) {
+            let asset = flowAssets[popped]
+            ZStack {
+                Color.black.opacity(0.3)
+                    .ignoresSafeArea()
+                    .onTapGesture { withAnimation(popAnimation) { self.popped = nil } }
+                    .accessibilityLabel(Text("취소"))
+                    .accessibilityAddTraits(.isButton)
+                    .transition(.opacity)
+                PhotoFlowCard(
+                    asset: asset,
+                    color: color,
+                    isAdding: isAddingPhoto,
+                    onAdd: { Task { await add(asset, proxy: proxy) } },
+                    onSkip: { step(1) }
+                )
+                .id(asset.localIdentifier)
+                .rotationEffect(.degrees(-2))
+                .gesture(DragGesture(minimumDistance: 24).onEnded { drag in
+                    if abs(drag.translation.width) > 50 { step(drag.translation.width < 0 ? 1 : -1) }
+                })
+                .transition(.asymmetric(
+                    insertion: .move(edge: .trailing).combined(with: .scale(scale: 0.3, anchor: .trailing)).combined(with: .opacity),
+                    removal: .scale(scale: 0.8).combined(with: .opacity)
+                ))
+            }
+        }
+    }
+
+    /// 다음(또는 앞) 사진으로. 끝을 지나면 들어간다.
+    private func step(_ offset: Int) {
+        guard let popped else { return }
+        let next = popped + offset
+        withAnimation(popAnimation) {
+            self.popped = flowAssets.indices.contains(next) ? next : nil
+        }
+    }
+
+    private func add(_ asset: PHAsset, proxy: ScrollViewProxy) async {
+        guard let flowTimeline, !isAddingPhoto else { return }
+        isAddingPhoto = true
+        defer { isAddingPhoto = false }
+        guard let data = await DayPhotoFinder.photoData(for: asset) else { return }
+
+        let placed = PhotoPlacement.place([.init(takenAt: asset.takenAt, data: data)], in: flowTimeline)
+        try? context.save()
+        AppActivity.eventSaved(true)
+        withAnimation(popAnimation) {
+            popped = nil
+            onFlowAdded(asset)
+        }
+        // 사진이 선 자리를 보여 준다.
+        if let event = placed.first {
+            try? await Task.sleep(for: .milliseconds(350))
+            withAnimation(popAnimation) { proxy.scrollTo(event.id, anchor: .center) }
         }
     }
 
@@ -134,6 +229,9 @@ private struct TimeGapView: View {
     let to: Date
     let precision: DatePrecision
     let scale: TrackScale
+    var flow: ArraySlice<PHAsset> = []
+    var newestFirst = false
+    var onPick: (PHAsset) -> Void = { _ in }
 
     var body: some View {
         let days = to.timeIntervalSince(from) / 86_400
@@ -160,6 +258,10 @@ private struct TimeGapView: View {
                         .foregroundStyle(.secondary)
                         .padding(.leading, TrackMetrics.spineX + 14)
                 }
+            }
+            .overlay(alignment: .topTrailing) {
+                PhotoFlowStrip(assets: flow, from: from, to: to, height: metrics.height,
+                               newestFirst: newestFirst, onPick: onPick)
             }
     }
 }
@@ -260,5 +362,17 @@ private struct TimelineNodeView: View {
                 .frame(width: 2, height: TrackMetrics.dotCentreY)
                 .offset(x: TrackMetrics.spineX - 1)
         }
+    }
+}
+
+private extension Array {
+    /// 조건이 처음 참이 되는 자리 (앞은 모두 거짓, 뒤는 모두 참으로 줄 서 있을 때).
+    func partitioningIndex(where belongs: (Element) -> Bool) -> Int {
+        var low = 0, high = count
+        while low < high {
+            let mid = (low + high) / 2
+            if belongs(self[mid]) { high = mid } else { low = mid + 1 }
+        }
+        return low
     }
 }

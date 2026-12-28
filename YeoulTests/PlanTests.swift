@@ -36,6 +36,7 @@ final class PlanAccessTests: XCTestCase {
         XCTAssertTrue(plus.allows(.tagTimelines))
         XCTAssertFalse(plus.allows(.iCloudSync))
         XCTAssertFalse(plus.allows(.siri))
+        XCTAssertFalse(plus.allows(.photoSpread))
         for feature in PlanFeature.allCases { XCTAssertTrue(pro.allows(feature), feature.rawValue) }
     }
 

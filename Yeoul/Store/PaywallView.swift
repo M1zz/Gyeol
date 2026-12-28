@@ -48,6 +48,7 @@ extension PlanFeature {
         case .cardStyles:    String(localized: "카드 디자인 네 가지 전부")
         case .iCloudSync:    String(localized: "iCloud 동기화")
         case .siri:          String(localized: "Siri · 단축어로 순간 추가") + PlanFeature.otherDevicesOnly
+        case .photoSpread:   String(localized: "사진으로 채우기")
         }
     }
 
@@ -58,6 +59,7 @@ extension PlanFeature {
         case .cardStyles:    String(localized: "인화지 같은 필름, 날짜가 주인공인 여백까지 골라요.")
         case .iCloudSync:    String(localized: "iPhone과 iPad에서 같은 연표를 보고, 폰을 바꿔도 기록이 그대로예요.")
         case .siri:          String(localized: "앱을 열지 않고 말로 바로 순간을 남겨요.")
+        case .photoSpread:   String(localized: "타임라인 옆에 그 시절 사진이 흐르고, 누르면 찍은 날짜 자리에 넣을 수 있어요.")
         }
     }
 
@@ -68,6 +70,7 @@ extension PlanFeature {
         case .cardStyles:    "rectangle.on.rectangle"
         case .iCloudSync:    "icloud.fill"
         case .siri:          "mic.fill"
+        case .photoSpread:   "photo.stack"
         }
     }
 
@@ -412,6 +415,7 @@ struct PlanComparisonTable: View {
                         .text(String(localized: "\(allStyles)개", locale: AppLocale.locale))]),
             Row(label: String(localized: "iCloud 동기화 · 여러 기기"), cells: [.no, .no, .yes]),
             Row(label: String(localized: "Siri · 단축어") + PlanFeature.otherDevicesOnly, cells: [.no, .no, .yes]),
+            Row(label: PlanFeature.photoSpread.title, cells: [.no, .no, .yes]),
         ]
     }
 

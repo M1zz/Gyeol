@@ -1,0 +1,221 @@
+import Photos
+import SwiftUI
+
+/// 타임라인 옆으로 흐르는 그 시절 사진. 타임라인의 첫 순간부터 마지막 순간까지 찍은 사진을 시간 순으로 쥔다.
+/// 사진 자체는 읽어 두지 않는다 — 화면에 선 칸만 그때 작은 그림을 불러온다.
+@MainActor
+final class PhotoFlow: ObservableObject {
+    @Published private(set) var assets: [PHAsset] = []
+    /// 사진 접근이 꺼져 있어 흘려 보낼 수 없었다.
+    @Published var denied = false
+
+    /// 이미 타임라인에 넣은 사진. 다시 흐르지 않게 이 기기에 적어 둔다.
+    private static let addedKey = "photoFlow.addedAssets"
+    private static let limit = 4000
+
+    func load(in range: ClosedRange<Date>?) async {
+        guard let range else {
+            assets = []
+            return
+        }
+        let status = await withCheckedContinuation { continuation in
+            PHPhotoLibrary.requestAuthorization(for: .readWrite) { continuation.resume(returning: $0) }
+        }
+        guard status == .authorized || status == .limited else {
+            assets = []
+            denied = true
+            return
+        }
+        let added = Set(UserDefaults.standard.stringArray(forKey: Self.addedKey) ?? [])
+        assets = await Task.detached(priority: .userInitiated) {
+            Fetched(range: range, skipping: added, limit: Self.limit)
+        }.value.assets
+    }
+
+    func markAdded(_ asset: PHAsset) {
+        assets.removeAll { $0.localIdentifier == asset.localIdentifier }
+        var added = UserDefaults.standard.stringArray(forKey: Self.addedKey) ?? []
+        added.append(asset.localIdentifier)
+        UserDefaults.standard.set(added, forKey: Self.addedKey)
+    }
+
+    private struct Fetched: @unchecked Sendable {
+        var assets: [PHAsset] = []
+
+        init(range: ClosedRange<Date>, skipping added: Set<String>, limit: Int) {
+            let options = PHFetchOptions()
+            options.predicate = NSPredicate(
+                format: "creationDate >= %@ AND creationDate <= %@",
+                range.lowerBound as NSDate, range.upperBound as NSDate
+            )
+            options.sortDescriptors = [NSSortDescriptor(key: "creationDate", ascending: true)]
+            options.fetchLimit = limit
+            let result = PHAsset.fetchAssets(with: .image, options: options)
+            var assets: [PHAsset] = []
+            assets.reserveCapacity(result.count)
+            result.enumerateObjects { asset, _, _ in
+                if !added.contains(asset.localIdentifier) { assets.append(asset) }
+            }
+            self.assets = assets
+        }
+    }
+}
+
+extension PHAsset {
+    var takenAt: Date { creationDate ?? .distantPast }
+
+    /// 사진마다 늘 같은 작은 수. 겹쳐 선 사진의 기울기와 어긋남이 그릴 때마다 바뀌지 않게.
+    var scatter: Int {
+        localIdentifier.unicodeScalars.reduce(0) { ($0 &* 31 &+ Int($1.value)) & 0xFFFF }
+    }
+}
+
+/// 순간 둘 사이에 찍은 사진을 그 구간의 오른쪽 가장자리에 흐릿하게 겹쳐 세운다.
+/// 높이는 찍은 때를 따른다. 사진이 많으면 고르게 솎아 보이고, 나머지는 튀어나온 카드에서 넘겨 본다.
+struct PhotoFlowStrip: View {
+    let assets: ArraySlice<PHAsset>
+    let from: Date
+    let to: Date
+    let height: CGFloat
+    /// 최근 것부터 그리는 중이면 구간의 위쪽이 늦은 때다.
+    let newestFirst: Bool
+    var onPick: (PHAsset) -> Void
+
+    private static let side: CGFloat = 64
+
+    private struct Ghost: Identifiable {
+        let asset: PHAsset
+        let y: CGFloat
+        var id: String { asset.localIdentifier }
+    }
+
+    private var ghosts: [Ghost] {
+        guard !assets.isEmpty else { return [] }
+        let room = min(12, max(1, Int(height / 34) + 1))
+        let step = max(1, Double(assets.count) / Double(room))
+        let span = to.timeIntervalSince(from)
+        return stride(from: 0.0, to: Double(assets.count), by: step).map { offset in
+            let asset = assets[assets.startIndex + Int(offset)]
+            var part = span > 0 ? asset.takenAt.timeIntervalSince(from) / span : 0.5
+            part = min(max(part, 0), 1)
+            return Ghost(asset: asset, y: CGFloat(newestFirst ? 1 - part : part) * height)
+        }
+    }
+
+    var body: some View {
+        ZStack(alignment: .topTrailing) {
+            ForEach(ghosts) { ghost in
+                let scatter = ghost.asset.scatter
+                Button { onPick(ghost.asset) } label: {
+                    LibraryThumb(asset: ghost.asset, side: Self.side)
+                        .clipShape(RoundedRectangle(cornerRadius: 9, style: .continuous))
+                        .overlay(RoundedRectangle(cornerRadius: 9, style: .continuous).strokeBorder(.white, lineWidth: 2))
+                        .shadow(color: .black.opacity(0.18), radius: 5, y: 2)
+                        .opacity(0.55)
+                        .blur(radius: 0.8)
+                }
+                .buttonStyle(.plain)
+                .rotationEffect(.degrees(Double(scatter % 17) - 8))
+                // 화면 가장자리 밖으로 조금 걸치게 선다.
+                .offset(x: 20 + CGFloat(scatter % 15), y: ghost.y - Self.side / 2)
+                .accessibilityLabel(Text(ghost.asset.takenAt.formatted(
+                    Date.FormatStyle(locale: AppLocale.locale, calendar: AppLocale.calendar).year().month().day().hour().minute()
+                )))
+                .accessibilityAddTraits(.isImage)
+            }
+        }
+    }
+}
+
+/// 누른 사진이 또렷해져 왼쪽으로 튀어나온 카드. 타임라인에 넣을지 여기서 정한다.
+struct PhotoFlowCard: View {
+    let asset: PHAsset
+    let color: Color
+    let isAdding: Bool
+    var onAdd: () -> Void
+    var onSkip: () -> Void
+
+    private static let side: CGFloat = 280
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            LibraryThumb(asset: asset, side: Self.side)
+                .accessibilityLabel(Text("사진"))
+                .accessibilityAddTraits(.isImage)
+            Text(asset.takenAt.formatted(
+                Date.FormatStyle(locale: AppLocale.locale, calendar: AppLocale.calendar).year().month().day().hour().minute()
+            ))
+            .font(.headline)
+            .padding(.horizontal, 14)
+            .padding(.top, 12)
+
+            HStack(spacing: 8) {
+                Button(action: onSkip) {
+                    Text("넘기기").frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.bordered)
+                Button(action: onAdd) {
+                    Group {
+                        if isAdding { ProgressView() } else { Text("타임라인에 넣기") }
+                    }
+                    .frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.borderedProminent)
+                .tint(color)
+            }
+            .controlSize(.large)
+            .disabled(isAdding)
+            .padding(12)
+        }
+        .frame(width: Self.side)
+        .background(Palette.cardSurface)
+        .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
+        .shadow(color: .black.opacity(0.3), radius: 24, y: 12)
+    }
+}
+
+/// 사진 보관함의 사진 한 장을 정사각형 칸에 채운 것. 보일 때 불러오고, 지나가면 그만둔다.
+struct LibraryThumb: View {
+    let asset: PHAsset
+    let side: CGFloat
+
+    @State private var image: PlatformImage?
+    @State private var request: PHImageRequestID?
+
+    var body: some View {
+        Color.secondary.opacity(0.15)
+            .frame(width: side, height: side)
+            .overlay {
+                if let image {
+                    Image(platform: image)
+                        .resizable()
+                        .scaledToFill()
+                }
+            }
+            .clipped()
+            .contentShape(Rectangle())
+            .onAppear(perform: load)
+            .onDisappear {
+                if let request { PHImageManager.default().cancelImageRequest(request) }
+                request = nil
+            }
+    }
+
+    private func load() {
+        guard image == nil, request == nil else { return }
+        let options = PHImageRequestOptions()
+        // 먼저 흐린 그림을 주고 곧 또렷한 그림으로 바꿔 준다.
+        options.deliveryMode = .opportunistic
+        options.resizeMode = .fast
+        options.isNetworkAccessAllowed = true
+        request = PHImageManager.default().requestImage(
+            for: asset,
+            targetSize: CGSize(width: side * 3, height: side * 3),
+            contentMode: .aspectFill,
+            options: options
+        ) { result, _ in
+            // 비동기 요청의 결과는 메인에서 온다.
+            if let result { image = result }
+        }
+    }
+}

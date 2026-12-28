@@ -7,7 +7,8 @@
 //           카드 디자인 기본 · 포스터 · 텍스트로 내보내기 · 이 기기에 저장 ·
 //           연도만 · 연월까지 아는 날짜로 적기 (2026-12-28 Pro 에서 무료로 내림: 옛 기억을 적는 것은 연표의 기본이다)
 //   · Plus: 타임라인 무제한 · 해시태그 타임라인 저장 · 카드 디자인 네 가지 전부
-//   · Pro:  Plus 전부 + iCloud 동기화(iPhone · iPad · Mac) · Siri · 단축어로 순간 추가
+//   · Pro:  Plus 전부 + iCloud 동기화(iPhone · iPad · Mac) · Siri · 단축어로 순간 추가 ·
+//           사진으로 채우기 (타임라인 옆에 그 시절 사진을 흘려 보내고 골라 넣기. 한 장씩 붙이기 · 그날 사진 찾기는 그대로 무료)
 //
 //  ⚠️ 이미 만든 타임라인 · 카드 · 저장한 태그 타임라인은 칸과 상관없이 보고 고치고 지운다.
 //     한도는 **새로 만드는 것**만 본다.
@@ -35,6 +36,7 @@ enum PlanFeature: String, CaseIterable, Identifiable {
     case cardStyles
     case iCloudSync
     case siri
+    case photoSpread
 
     var id: String { rawValue }
 
@@ -42,7 +44,7 @@ enum PlanFeature: String, CaseIterable, Identifiable {
     var tier: PlanTier {
         switch self {
         case .moreTimelines, .tagTimelines, .cardStyles: .plus
-        case .iCloudSync, .siri:                         .pro
+        case .iCloudSync, .siri, .photoSpread:           .pro
         }
     }
 
