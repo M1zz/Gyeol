@@ -48,7 +48,7 @@ struct YeoulMacApp: App {
         WindowGroup {
             MacRootView()
                 .appLocale()
-                .storeFallbackNotice()
+                .leeoStoreFallbackNotice()
                 // 지금 칸 · 페이월 · 영수증 다시 읽기 · 구독 졸업 (→ Yeoul/Store/PlanRoot.swift)
                 .planRoot()
                 // 유료가 되면 축하, 모든 사용자에게 한 번은 감사 인사 (LeeoKit)

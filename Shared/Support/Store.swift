@@ -1,3 +1,4 @@
+import LeeoKit
 import Foundation
 import SwiftData
 
@@ -41,7 +42,7 @@ enum Store {
                 configurations: ModelConfiguration(schema: schema, cloudKitDatabase: .none)
             )
         } catch {
-            return StoreFallback.memoryContainer(schema: schema, after: error)
+            return LeeoStoreFallback.memoryContainer(schema: schema, after: error)
         }
     }
 }
