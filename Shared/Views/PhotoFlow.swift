@@ -27,8 +27,9 @@ final class PhotoFlow: ObservableObject {
             return
         }
         let added = Set(UserDefaults.standard.stringArray(forKey: Self.addedKey) ?? [])
+        let limit = Self.limit
         assets = await Task.detached(priority: .userInitiated) {
-            Fetched(range: range, skipping: added, limit: Self.limit)
+            Fetched(range: range, skipping: added, limit: limit)
         }.value.assets
     }
 
