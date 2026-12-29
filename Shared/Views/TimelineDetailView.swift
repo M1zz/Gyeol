@@ -10,6 +10,12 @@ struct TimelineDetailView: View {
     @State private var editingEvent: TimelineEvent?
     @State private var showingNewEvent = false
     @State private var showingSettings = false
+    /// 타임라인 옆으로 그 시절 사진을 흘려 보낼 것인가. 앱 전체에 하나이고, 처음엔 꺼져 있다.
+    @AppStorage("timeline.photoFlow") private var photoFlowOn = false
+    @StateObject private var flow = PhotoFlow()
+    /// 잠긴 '사진으로 채우기' 를 눌렀다 — 요금제를 띄우고, 열리면 이어서 사진을 흘려 보낸다.
+    @State private var lockedFeature: PlanFeature?
+    @Environment(\.planAccess) private var access
     @AppStorage(TimelineOrder.newestFirstKey) private var newestFirst = false
     @AppStorage(TimelineSpacing.evenKey) private var evenSpacing = false
 
@@ -24,9 +30,13 @@ struct TimelineDetailView: View {
             if events.isEmpty {
                 emptyState
             } else {
-                TimelineTrackView(events: events, color: timeline.color, expanded: $expanded) { event in
-                    editingEvent = event
-                }
+                TimelineTrackView(
+                    events: events, color: timeline.color, expanded: $expanded,
+                    onEdit: { editingEvent = $0 },
+                    flowAssets: flow.assets,
+                    flowTimeline: flowRange == nil ? nil : timeline,
+                    onFlowAdded: flow.markAdded
+                )
             }
         }
         .safeAreaInset(edge: .top) {
@@ -65,6 +75,13 @@ struct TimelineDetailView: View {
                     }
                 }
             }
+            ToolbarItem {
+                if !timeline.isTagTimeline {
+                    Toggle(isOn: Binding(get: { flowIsOn }, set: { _ in togglePhotoFlow() })) {
+                        Label("사진으로 채우기", systemImage: "photo.stack")
+                    }
+                }
+            }
             #endif
             ToolbarItem(placement: .primaryAction) {
                 Menu {
@@ -72,6 +89,9 @@ struct TimelineDetailView: View {
                     #if os(visionOS)
                     if !timeline.isTagTimeline {
                         Button { showingNewEvent = true } label: { Label("순간 추가", systemImage: "plus") }
+                        Toggle(isOn: Binding(get: { flowIsOn }, set: { _ in togglePhotoFlow() })) {
+                            Label("사진으로 채우기", systemImage: "photo.stack")
+                        }
                     }
                     #endif
                     Button { showingSettings = true } label: { Label("이름·색 바꾸기", systemImage: "paintpalette") }
@@ -100,12 +120,24 @@ struct TimelineDetailView: View {
         .safeAreaInset(edge: .bottom) {
             #if os(iOS)
             if !timeline.isTagTimeline {
-                Button { showingNewEvent = true } label: {
-                    Label("순간 추가", systemImage: "plus")
-                        .font(.body.weight(.semibold))
-                        .padding(.horizontal, 22).padding(.vertical, 13)
-                        .background(Color.primary, in: Capsule())
-                        .foregroundStyle(Palette.pageBackground)
+                HStack(spacing: 10) {
+                    Button { showingNewEvent = true } label: {
+                        Label("순간 추가", systemImage: "plus")
+                            .font(.body.weight(.semibold))
+                            .padding(.horizontal, 22).padding(.vertical, 13)
+                            .background(Color.primary, in: Capsule())
+                            .foregroundStyle(Palette.pageBackground)
+                    }
+                    // 그 시절 사진을 타임라인 옆으로 흘려 보내기 — 켜 두면 타임라인 색으로 물든다.
+                    Button(action: togglePhotoFlow) {
+                        Image(systemName: "photo.stack")
+                            .font(.body.weight(.semibold))
+                            .padding(13)
+                            .background(flowIsOn ? timeline.color : Color.primary, in: Circle())
+                            .foregroundStyle(flowIsOn ? Color.white : Palette.pageBackground)
+                    }
+                    .accessibilityLabel(Text("사진으로 채우기"))
+                    .accessibilityAddTraits(flowIsOn ? .isSelected : [])
                 }
                 .padding(.bottom, 8)
             }
@@ -123,6 +155,40 @@ struct TimelineDetailView: View {
         }
         .sheet(isPresented: $showingSettings) {
             TimelineEditorView(timeline: timeline)
+        }
+        .sheet(item: $lockedFeature, onDismiss: {
+            // 방금 Pro 를 열었으면 하려던 대로 사진을 흘려 보낸다.
+            if access.allows(.photoSpread) { photoFlowOn = true }
+        }) { access.paywall($0) }
+        .task(id: flowRange) { await flow.load(in: flowRange) }
+        .alert("사진 접근이 꺼져 있어 사진을 펼쳐 볼 수 없어요.", isPresented: $flow.denied) {
+            Button("설정에서 허용", action: openPhotoPrivacySettings)
+            Button("취소", role: .cancel) {}
+        }
+        .onChange(of: flow.denied) { _, denied in
+            if denied { photoFlowOn = false }
+        }
+    }
+
+    // MARK: 흐르는 사진
+
+    private var flowIsOn: Bool { photoFlowOn && access.allows(.photoSpread) }
+
+    /// 사진을 흘려 보낼 기간: 첫 순간의 날부터 마지막 순간의 날까지. 순간이 둘은 있어야 그 사이가 생긴다.
+    private var flowRange: ClosedRange<Date>? {
+        guard flowIsOn, !timeline.isTagTimeline, events.count > 1,
+              let first = events.first?.date, let last = events.last?.date,
+              let end = AppLocale.calendar.dateInterval(of: .day, for: last)?.end else { return nil }
+        return AppLocale.calendar.startOfDay(for: first)...end
+    }
+
+    private func togglePhotoFlow() {
+        if photoFlowOn {
+            photoFlowOn = false
+        } else if access.allows(.photoSpread) {
+            photoFlowOn = true
+        } else {
+            lockedFeature = .photoSpread
         }
     }
 

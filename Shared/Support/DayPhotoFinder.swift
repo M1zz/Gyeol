@@ -63,13 +63,17 @@ final class DayPhotoFinder: ObservableObject {
 
     /// Full-resolution data for the asset the user tapped, compressed like any other photo.
     func photoData(for photo: DayPhoto) async -> Data? {
+        await Self.photoData(for: photo.asset)
+    }
+
+    static func photoData(for asset: PHAsset) async -> Data? {
         let options = PHImageRequestOptions()
         options.deliveryMode = .highQualityFormat
         options.isNetworkAccessAllowed = true
 
         let raw: Data? = await withCheckedContinuation { continuation in
             let guardOnce = ResumeGuard()
-            PHImageManager.default().requestImageDataAndOrientation(for: photo.asset, options: options) { data, _, _, _ in
+            PHImageManager.default().requestImageDataAndOrientation(for: asset, options: options) { data, _, _, _ in
                 guard guardOnce.claim() else { return }
                 continuation.resume(returning: data)
             }
