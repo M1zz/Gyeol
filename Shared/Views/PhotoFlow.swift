@@ -72,7 +72,7 @@ extension PHAsset {
 }
 
 /// 순간 둘 사이에 찍은 사진을 그 구간의 오른쪽 가장자리에 흐릿하게 겹쳐 세운다.
-/// 살짝만 겹치게 몇 장만 찍은 차례대로 세우고, 더 있으면 아래 "+N" 으로 다음 묶음을 본다.
+/// 살짝만 겹치게 몇 장만 찍은 차례대로 세우고, 더 있으면 아래 "다른 사진도 보기" 로 다음 묶음을 본다.
 struct PhotoFlowStrip: View {
     let assets: ArraySlice<PHAsset>
     let height: CGFloat
@@ -103,7 +103,7 @@ struct PhotoFlowStrip: View {
         return CGFloat(min(count, most)) * spacing + (count > most ? moreHeight : 0)
     }
 
-    /// 지금 보이는 묶음. "+N" 을 누를 때마다 다음 묶음으로 넘어가고, 다 돌면 처음으로 온다.
+    /// 지금 보이는 묶음. "다른 사진도 보기" 를 누를 때마다 다음 묶음으로 넘어가고, 다 돌면 처음으로 온다.
     @State private var page = 0
 
     private struct Ghost: Identifiable {
@@ -147,17 +147,17 @@ struct PhotoFlowStrip: View {
                 Button {
                     withAnimation(.snappy(duration: 0.3)) { page += 1 }
                 } label: {
-                    Text(verbatim: "+\(assets.count - shownCount)")
+                    Label("다른 사진도 보기", systemImage: "arrow.triangle.2.circlepath")
                         .font(.body.weight(.semibold))
-                        .monospacedDigit()
-                        .padding(.horizontal, 12)
-                        .padding(.vertical, 6)
+                        .padding(.horizontal, 14)
+                        .padding(.vertical, 8)
                         .background(.regularMaterial, in: Capsule())
+                        .overlay(Capsule().strokeBorder(Palette.separator))
                 }
                 .buttonStyle(.plain)
-                .accessibilityLabel(Text("더 보기"))
+                // 이 구간에 사진이 얼마나 더 있는지는 읽어 주기만 한다 — 숫자만 보여서는 무엇인지 알 수 없었다.
                 .accessibilityValue(Text(verbatim: "\(assets.count - shownCount)"))
-                .offset(x: Self.reach - 8, y: height - Self.moreHeight + 6)
+                .offset(x: Self.lane, y: height - Self.moreHeight + 4)
             }
         }
     }
