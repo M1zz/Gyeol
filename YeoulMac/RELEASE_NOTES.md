@@ -3,6 +3,158 @@
 Mac App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.53.1
+
+### 앱스토어 (한국어)
+
+Pro에서 타임라인 옆에 그 시절 사진이 흘러요
+연도나 달까지만 아는 날도 무료로 적어요
+타임라인이 다 찼을 때 계속 쓰는 길을 알려 드려요
+
+### App Store (en)
+
+Pro: photos drift beside your timeline
+Year-only or month-only dates are free
+Free ways to go on at the timeline limit
+
+### App Store (en-GB)
+
+Pro: photos drift beside your timeline
+Year-only or month-only dates are free
+Free ways to go on at the timeline limit
+
+### App Store (zh-Hans)
+
+Pro：那段日子的照片在时间线旁流过
+只记得年份或月份的日子，现在免费记录
+时间线满了时，会告诉你如何继续免费使用
+
+### App Store (zh-Hant)
+
+Pro：那段日子的照片在時間軸旁流過
+只記得年份或月份的日子，現在免費記錄
+時間軸滿了時，會告訴你如何繼續免費使用
+
+### App Store (ja)
+
+Pro：あの頃の写真がタイムライン横に
+年や月までしかわからない日も無料で記録
+タイムラインが上限のとき、続け方をご案内
+
+### App Store (Russian)
+
+Pro: фото тех дней рядом с таймлайном
+Только год или месяц: теперь бесплатно
+Подсказка, как продолжить на лимите
+
+### App Store (Spanish)
+
+Pro: fotos de esos días junto a la línea
+Fechas con solo año o mes, ahora gratis
+Cómo seguir gratis al llegar al límite
+
+### App Store (German)
+
+Pro: Fotos von damals neben der Zeitleiste
+Nur Jahr oder Monat: jetzt kostenlos
+Tipps zum Weitermachen am Limit
+
+### App Store (French)
+
+Pro : les photos défilent près de la frise
+Année ou mois seuls : désormais gratuit
+Des pistes gratuites à la limite
+
+### App Store (Italian)
+
+Pro: le foto accanto alla timeline
+Date con solo anno o mese, ora gratis
+Come continuare gratis al limite
+
+### App Store (pt-BR)
+
+Pro: fotos da época ao lado da linha
+Datas só com ano ou mês agora são grátis
+Dicas para continuar grátis no limite
+
+### App Store (Thai)
+
+Pro: รูปช่วงนั้นไหลอยู่ข้างไทม์ไลน์
+จำได้แค่ปีหรือเดือน ก็บันทึกได้ฟรีแล้ว
+แนะนำวิธีใช้ต่อฟรีเมื่อไทม์ไลน์เต็ม
+
+### App Store (Vietnamese)
+
+Pro: ảnh ngày ấy trôi bên dòng thời gian
+Ngày chỉ nhớ năm hoặc tháng nay miễn phí
+Cách dùng tiếp miễn phí khi hết giới hạn
+
+### App Store (Czech)
+
+Pro: fotky z té doby plynou vedle osy
+Jen rok nebo měsíc: nově zdarma
+Tipy, jak pokračovat zdarma na limitu os
+
+### App Store (Danish)
+
+Pro: billeder fra dengang ved tidslinjen
+Kun år eller måned er nu gratis
+Se gratis veje videre ved grænsen
+
+### App Store (Greek)
+
+Pro: φωτογραφίες δίπλα στο χρονολόγιο
+Μόνο έτος ή μήνας: τώρα δωρεάν
+Δωρεάν τρόποι να συνεχίσεις στο όριο
+
+### App Store (Finnish)
+
+Pro: sen ajan kuvat aikajanan vierellä
+Pelkkä vuosi tai kuukausi nyt ilmaiseksi
+Vinkit jatkamiseen aikajanarajalla
+
+### App Store (Indonesian)
+
+Pro: foto masa itu di sisi linimasa
+Tanggal hanya tahun atau bulan: gratis
+Cara lanjut gratis saat batas linimasa
+
+### App Store (Norwegian Bokmål)
+
+Pro: bilder fra den tiden ved tidslinjen
+Bare år eller måned er nå gratis
+Se gratis veier videre ved grensen
+
+### App Store (Dutch)
+
+Pro: foto’s van toen naast de tijdlijn
+Alleen jaar of maand is nu gratis
+Gratis verder bij de tijdlijnlimiet
+
+### App Store (Polish)
+
+Pro: zdjęcia z tamtych dni obok osi
+Sam rok lub miesiąc: teraz za darmo
+Jak działać dalej za darmo na limicie
+
+### App Store (Swedish)
+
+Pro: bilder från då vid tidslinjen
+Bara år eller månad är nu gratis
+Se gratis vägar vidare vid gränsen
+
+### App Store (Turkish)
+
+Pro: o günlerin fotoğrafları yanda akar
+Yalnızca yıl veya ay artık ücretsiz
+Sınırda ücretsiz devam etme yolları
+
+### App Store (Arabic)
+
+Pro: صور تلك الأيام بجانب خطك الزمني
+تواريخ بالسنة أو الشهر فقط صارت مجانية
+طرق مجانية للمتابعة عند بلوغ الحد
+
 ## 2026.52.2
 
 ### 앱스토어 (한국어)
