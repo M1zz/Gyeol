@@ -30,6 +30,7 @@ SHOTS = {
         ("03-expand.png",  "text-bottom", "누르면 그 자리에서 펼쳐져요", "사진과 이야기를 한눈에"),
         ("04-tag.png",     "flat-rotate", "해시태그로<br>다시 엮기", "흩어진 기록이 새 타임라인이 돼요"),
         ("05-editor.png",  "dark",        "카드 디자인도<br>순간마다 골라요", "날짜, 내용, 태그까지 한 화면에서"),
+        ("06-photos.png", "left-text", "그 시절 사진이<br>타임라인 옆에 흘러요", "누르면 찍은 날짜 자리에 쏙"),
     ],
     "en": [
         ("01-trip.png", "hero-bleed", "Time stretches<br>the way it flowed", "Three days and five days sit 3:5 apart; long gaps fold into dots"),
@@ -37,6 +38,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "Tap to open it right there", "Photos and stories at a glance"),
         ("04-tag.png", "flat-rotate", "Weave events<br>together with hashtags", "Scattered records become a new timeline"),
         ("05-editor.png", "dark", "Pick a card design<br>for each event", "Date, notes and tags on one screen"),
+        ("06-photos.png", "left-text", "Photos from then<br>drift beside your timeline", "Tap one and it lands on its date"),
     ],
     "en-GB": [
         ("01-trip.png", "hero-bleed", "Time stretches<br>the way it flowed", "Three days and five days sit 3:5 apart; long gaps fold into dots"),
@@ -44,6 +46,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "Tap to open it right there", "Photos and stories at a glance"),
         ("04-tag.png", "flat-rotate", "Weave events<br>together with hashtags", "Scattered records become a new timeline"),
         ("05-editor.png", "dark", "Pick a card design<br>for each event", "Date, notes and tags on one screen"),
+        ("06-photos.png", "left-text", "Photos from then<br>drift beside your timeline", "Tap one and it lands on its date"),
     ],
     "zh-Hans": [
         ("01-trip.png", "hero-bleed", "按流逝的时间<br>拉开的时间线", "三天和五天以 3:5 拉开，长空白折成虚线"),
@@ -51,6 +54,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "轻点即可就地展开", "照片和故事一目了然"),
         ("04-tag.png", "flat-rotate", "用话题标签<br>重新串联", "分散的记录变成一条新时间线"),
         ("05-editor.png", "dark", "卡片样式<br>每个事件自己选", "日期、内容、标签都在一个页面"),
+        ("06-photos.png", "left-text", "那段日子的照片<br>在时间线旁流过", "轻点一下，放到拍摄那天"),
     ],
     "zh-Hant": [
         ("01-trip.png", "hero-bleed", "依流逝的時間<br>拉開的時間軸", "三天和五天以 3:5 拉開，長空白摺成虛線"),
@@ -58,6 +62,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "輕點即可就地展開", "照片和故事一目瞭然"),
         ("04-tag.png", "flat-rotate", "用主題標籤<br>重新串聯", "分散的紀錄變成一條新時間軸"),
         ("05-editor.png", "dark", "卡片樣式<br>每個事件自己選", "日期、內容、標籤都在同一個畫面"),
+        ("06-photos.png", "left-text", "那段日子的照片<br>在時間軸旁流過", "點一下，放到拍攝那天"),
     ],
     "ja": [
         ("01-trip.png", "hero-bleed", "流れた時間どおりに<br>間隔があくタイムライン", "3日と5日は3:5、長い空白は点線に"),
@@ -65,6 +70,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "タップすると<br>その場で開きます", "写真とできごとをひと目で"),
         ("04-tag.png", "flat-rotate", "ハッシュタグで<br>もう一度つなぐ", "散らばった記録が新しいタイムラインに"),
         ("05-editor.png", "dark", "カードデザインも<br>イベントごとに選べます", "日付も内容もタグも1画面で"),
+        ("06-photos.png", "left-text", "あの頃の写真が<br>タイムラインの横に", "タップで撮った日の場所へ"),
     ],
     "ru": [
         ("01-trip.png", "hero-bleed", "Таймлайн, где<br>расстояния равны времени", "Три и пять дней — это 3:5, долгие паузы — пунктир"),
@@ -72,6 +78,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "Нажмите — и всё раскроется на месте", "Фото и истории с первого взгляда"),
         ("04-tag.png", "flat-rotate", "Собирайте события<br>по хештегам", "Разрозненные записи становятся новым таймлайном"),
         ("05-editor.png", "dark", "Оформление<br>для каждого события", "Дата, заметка и теги на одном экране"),
+        ("06-photos.png", "left-text", "Фото тех дней<br>рядом с таймлайном", "Коснитесь — и снимок встанет на свою дату"),
     ],
     "es": [
         ("01-trip.png", "hero-bleed", "Una línea de tiempo<br>que se estira con el tiempo", "Tres y cinco días a 3:5; los vacíos largos, en puntos"),
@@ -79,6 +86,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "Toca y se abre<br>en el mismo sitio", "Fotos e historias de un vistazo"),
         ("04-tag.png", "flat-rotate", "Une eventos<br>con hashtags", "Los registros sueltos forman una línea nueva"),
         ("05-editor.png", "dark", "Un diseño de tarjeta<br>para cada evento", "Fecha, notas y etiquetas en una pantalla"),
+        ("06-photos.png", "left-text", "Las fotos de entonces<br>junto a tu línea de tiempo", "Toca una y va a su fecha"),
     ],
     "de": [
         ("01-trip.png", "hero-bleed", "Eine Zeitleiste, die<br>mit der Zeit wächst", "Drei und fünf Tage im Verhältnis 3:5, lange Lücken als Punkte"),
@@ -86,6 +94,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "Antippen und es<br>öffnet sich direkt", "Fotos und Geschichten auf einen Blick"),
         ("04-tag.png", "flat-rotate", "Ereignisse per<br>Hashtag verknüpfen", "Verstreute Einträge werden zu einer neuen Zeitleiste"),
         ("05-editor.png", "dark", "Ein Kartendesign<br>für jedes Ereignis", "Datum, Notizen und Hashtags auf einem Bildschirm"),
+        ("06-photos.png", "left-text", "Fotos von damals<br>neben deiner Zeitleiste", "Antippen, und es landet am Aufnahmetag"),
     ],
     "fr": [
         ("01-trip.png", "hero-bleed", "Une frise qui<br>s’étire avec le temps", "Trois et cinq jours à 3:5, les longs vides en pointillés"),
@@ -93,6 +102,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "Touchez, et tout<br>s’ouvre sur place", "Photos et histoires d’un coup d’œil"),
         ("04-tag.png", "flat-rotate", "Reliez vos événements<br>avec des hashtags", "Des données éparses forment une nouvelle frise"),
         ("05-editor.png", "dark", "Un style de carte<br>pour chaque événement", "Date, notes et tags sur un seul écran"),
+        ("06-photos.png", "left-text", "Les photos d’alors<br>le long de votre chronologie", "Touchez-en une : elle rejoint sa date"),
     ],
     "it": [
         ("01-trip.png", "hero-bleed", "Una timeline che si<br>allunga con il tempo", "Tre e cinque giorni a 3:5, i vuoti lunghi a puntini"),
@@ -100,6 +110,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "Tocca e si apre<br>sul posto", "Foto e storie a colpo d’occhio"),
         ("04-tag.png", "flat-rotate", "Collega gli eventi<br>con gli hashtag", "I dati sparsi diventano una nuova timeline"),
         ("05-editor.png", "dark", "Uno stile di scheda<br>per ogni evento", "Data, note e tag in una sola schermata"),
+        ("06-photos.png", "left-text", "Le foto di allora<br>accanto alla timeline", "Toccane una e va alla sua data"),
     ],
     "pt-BR": [
         ("01-trip.png", "hero-bleed", "Uma linha do tempo que<br>se estica com o tempo", "Três e cinco dias em 3:5, intervalos longos em pontos"),
@@ -107,6 +118,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "Toque e abre<br>ali mesmo", "Fotos e histórias num relance"),
         ("04-tag.png", "flat-rotate", "Conecte eventos<br>com hashtags", "Registros soltos viram uma nova linha do tempo"),
         ("05-editor.png", "dark", "Um design de cartão<br>para cada evento", "Data, notas e tags numa só tela"),
+        ("06-photos.png", "left-text", "As fotos daquela época<br>ao lado da linha do tempo", "Toque em uma e ela vai para a data certa"),
     ],
     "th": [
         ("01-trip.png", "hero-bleed", "ไทม์ไลน์ที่ห่าง<br>ตามเวลาจริง", "สามวันกับห้าวันห่างกัน 3:5 ช่วงว่างยาวเป็นเส้นประ"),
@@ -114,6 +126,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "แตะแล้วเปิด<br>ออกตรงนั้นเลย", "รูปและเรื่องราวในที่เดียว"),
         ("04-tag.png", "flat-rotate", "โยงเหตุการณ์<br>ด้วยแฮชแท็ก", "ข้อมูลที่กระจัดกระจายกลายเป็นไทม์ไลน์ใหม่"),
         ("05-editor.png", "dark", "เลือกดีไซน์การ์ด<br>ให้แต่ละเหตุการณ์", "วันที่ เนื้อหา แท็ก ในหน้าจอเดียว"),
+        ("06-photos.png", "left-text", "รูปของช่วงเวลานั้น<br>ไหลอยู่ข้างไทม์ไลน์", "แตะแล้ววางลงในวันที่ถ่าย"),
     ],
     "vi": [
         ("01-trip.png", "hero-bleed", "Dòng thời gian giãn<br>theo thời gian thực", "Ba và năm ngày cách nhau 3:5, khoảng trống dài thành đường chấm"),
@@ -121,6 +134,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "Chạm là mở<br>ngay tại chỗ", "Ảnh và câu chuyện trong một cái nhìn"),
         ("04-tag.png", "flat-rotate", "Gắn kết sự kiện<br>bằng hashtag", "Dữ liệu rải rác thành dòng thời gian mới"),
         ("05-editor.png", "dark", "Mỗi sự kiện<br>một kiểu thẻ", "Ngày, nội dung và thẻ trên một màn hình"),
+        ("06-photos.png", "left-text", "Ảnh của những ngày ấy<br>trôi bên dòng thời gian", "Chạm là ảnh về đúng ngày chụp"),
     ],
     "cs": [
         ("01-trip.png", "hero-bleed", "Časová osa, která se<br>natahuje podle času", "Tři a pět dní v poměru 3:5, dlouhé mezery jako tečky"),
@@ -128,6 +142,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "Klepněte a otevře<br>se to na místě", "Fotky a příběhy na první pohled"),
         ("04-tag.png", "flat-rotate", "Propojujte události<br>hashtagy", "Roztroušené záznamy se stanou novou osou"),
         ("05-editor.png", "dark", "Vzhled karty<br>pro každou událost", "Datum, poznámky a štítky na jedné obrazovce"),
+        ("06-photos.png", "left-text", "Fotky z té doby<br>plynou vedle časové osy", "Klepněte a fotka se zařadí ke svému datu"),
     ],
     "da": [
         ("01-trip.png", "hero-bleed", "En tidslinje, der<br>strækker sig med tiden", "Tre og fem dage 3:5, lange huller som prikker"),
@@ -135,6 +150,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "Tryk, så åbner<br>det sig på stedet", "Billeder og historier med det samme"),
         ("04-tag.png", "flat-rotate", "Knyt begivenheder<br>sammen med hashtags", "Spredte data bliver til en ny tidslinje"),
         ("05-editor.png", "dark", "Et kortdesign<br>til hver begivenhed", "Dato, noter og tags på én skærm"),
+        ("06-photos.png", "left-text", "Billeder fra dengang<br>ved siden af tidslinjen", "Tryk, så lander billedet på sin dato"),
     ],
     "el": [
         ("01-trip.png", "hero-bleed", "Ένα χρονολόγιο που<br>απλώνεται όσο ο χρόνος", "Τρεις και πέντε μέρες 3:5, τα μεγάλα κενά με τελείες"),
@@ -142,6 +158,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "Πάτα και ανοίγει<br>επιτόπου", "Φωτογραφίες και ιστορίες με μια ματιά"),
         ("04-tag.png", "flat-rotate", "Συνδέστε τα γεγονότα<br>με hashtag", "Τα διάσπαρτα δεδομένα γίνονται νέο χρονολόγιο"),
         ("05-editor.png", "dark", "Μια σχεδίαση κάρτας<br>για κάθε γεγονός", "Ημερομηνία, σημειώσεις και ετικέτες σε μία οθόνη"),
+        ("06-photos.png", "left-text", "Οι φωτογραφίες εκείνων των ημερών<br>δίπλα στο χρονολόγιο", "Αγγίξτε μία και μπαίνει στην ημερομηνία της"),
     ],
     "fi": [
         ("01-trip.png", "hero-bleed", "Aikajana, joka venyy<br>ajan mukana", "Kolme ja viisi päivää 3:5, pitkät tauot pisteinä"),
@@ -149,6 +166,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "Napauta, niin se<br>avautuu paikallaan", "Kuvat ja tarinat yhdellä silmäyksellä"),
         ("04-tag.png", "flat-rotate", "Yhdistä tapahtumat<br>hashtageilla", "Hajallaan olevat tiedot muodostavat uuden aikajanan"),
         ("05-editor.png", "dark", "Kortin ulkoasu<br>jokaiselle tapahtumalle", "Päivä, muistiinpanot ja tunnisteet yhdellä näytöllä"),
+        ("06-photos.png", "left-text", "Noiden aikojen kuvat<br>aikajanan vierellä", "Napauta, niin kuva asettuu päivälleen"),
     ],
     "id": [
         ("01-trip.png", "hero-bleed", "Linimasa yang merenggang<br>sesuai waktu", "Tiga dan lima hari berjarak 3:5, jeda panjang jadi titik"),
@@ -156,6 +174,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "Ketuk dan langsung<br>terbuka di tempat", "Foto dan cerita sekilas pandang"),
         ("04-tag.png", "flat-rotate", "Kaitkan peristiwa<br>dengan hashtag", "Catatan yang tercecer jadi linimasa baru"),
         ("05-editor.png", "dark", "Satu desain kartu<br>untuk tiap peristiwa", "Tanggal, catatan, dan tag dalam satu layar"),
+        ("06-photos.png", "left-text", "Foto dari masa itu<br>mengalir di samping lini masa", "Ketuk, dan foto masuk ke tanggalnya"),
     ],
     "nb": [
         ("01-trip.png", "hero-bleed", "En tidslinje som<br>strekker seg med tiden", "Tre og fem dager 3:5, lange hull som prikker"),
@@ -163,6 +182,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "Trykk, så åpner<br>det seg på stedet", "Bilder og historier med ett blikk"),
         ("04-tag.png", "flat-rotate", "Knytt hendelser<br>sammen med hashtags", "Spredte data blir til en ny tidslinje"),
         ("05-editor.png", "dark", "Ett kortdesign<br>for hver hendelse", "Dato, notater og merker på én skjerm"),
+        ("06-photos.png", "left-text", "Bilder fra den tiden<br>ved siden av tidslinjen", "Trykk, så havner bildet på datoen sin"),
     ],
     "nl": [
         ("01-trip.png", "hero-bleed", "Een tijdlijn die<br>meerekt met de tijd", "Drie en vijf dagen 3:5, lange gaten als stippen"),
@@ -170,6 +190,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "Tik en het opent<br>ter plekke", "Foto’s en verhalen in één oogopslag"),
         ("04-tag.png", "flat-rotate", "Verbind gebeurtenissen<br>met hashtags", "Losse gegevens worden een nieuwe tijdlijn"),
         ("05-editor.png", "dark", "Een kaartontwerp<br>per gebeurtenis", "Datum, notities en tags op één scherm"),
+        ("06-photos.png", "left-text", "Foto’s van toen<br>naast je tijdlijn", "Tik en de foto komt op zijn datum"),
     ],
     "pl": [
         ("01-trip.png", "hero-bleed", "Oś czasu rozciągająca<br>się wraz z czasem", "Trzy i pięć dni 3:5, długie przerwy jako kropki"),
@@ -177,6 +198,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "Dotknij, a otworzy<br>się w tym samym miejscu", "Zdjęcia i historie na jednym ekranie"),
         ("04-tag.png", "flat-rotate", "Łącz wydarzenia<br>hashtagami", "Rozproszone dane tworzą nową oś czasu"),
         ("05-editor.png", "dark", "Osobny wygląd karty<br>dla każdego wydarzenia", "Data, notatki i tagi na jednym ekranie"),
+        ("06-photos.png", "left-text", "Zdjęcia z tamtych dni<br>obok osi czasu", "Stuknij, a zdjęcie trafi pod swoją datę"),
     ],
     "sv": [
         ("01-trip.png", "hero-bleed", "En tidslinje som<br>sträcker sig med tiden", "Tre och fem dagar 3:5, långa luckor som prickar"),
@@ -184,6 +206,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "Tryck så öppnas<br>det på plats", "Bilder och berättelser med ett ögonkast"),
         ("04-tag.png", "flat-rotate", "Knyt ihop händelser<br>med hashtags", "Utspridda data blir en ny tidslinje"),
         ("05-editor.png", "dark", "En kortdesign<br>för varje händelse", "Datum, anteckningar och taggar på en skärm"),
+        ("06-photos.png", "left-text", "Bilder från den tiden<br>bredvid tidslinjen", "Tryck så hamnar bilden på sitt datum"),
     ],
     "tr": [
         ("01-trip.png", "hero-bleed", "Zamanla birlikte<br>uzayan zaman çizelgesi", "Üç ve beş gün 3:5, uzun boşluklar nokta nokta"),
@@ -191,6 +214,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "Dokun, olduğu yerde<br>açılsın", "Fotoğraf ve hikâyeler tek bakışta"),
         ("04-tag.png", "flat-rotate", "Olayları hashtag’lerle<br>birbirine bağla", "Dağınık kayıtlar yeni bir zaman çizelgesine dönüşür"),
         ("05-editor.png", "dark", "Her olay için<br>ayrı kart tasarımı", "Tarih, not ve etiketler tek ekranda"),
+        ("06-photos.png", "left-text", "O günlerin fotoğrafları<br>zaman çizelgenizin yanında", "Dokunun, çekildiği tarihe yerleşsin"),
     ],
     "ar": [
         ("01-trip.png", "hero-bleed", "خط زمني يتمدد<br>مع الوقت الحقيقي", "ثلاثة أيام وخمسة أيام بنسبة 3 إلى 5، والفجوات الطويلة بخط منقّط"),
@@ -198,6 +222,7 @@ SHOTS = {
         ("03-expand.png", "text-bottom", "اضغط لتنفتح اللحظة<br>في مكانها", "الصور والقصص بنظرة واحدة"),
         ("04-tag.png", "flat-rotate", "اربط لحظاتك<br>بالوسوم", "تتحول السجلات المتفرقة إلى خط زمني جديد"),
         ("05-editor.png", "dark", "تصميم بطاقة<br>لكل لحظة", "التاريخ والملاحظات والوسوم في شاشة واحدة"),
+        ("06-photos.png", "left-text", "صور تلك الأيام<br>بجانب خطك الزمني", "اضغط على صورة لتوضع في تاريخها"),
     ],
 }
 # 아이패드 13" (2064x2752). 원본은 raw/<언어>/ipad-*.png

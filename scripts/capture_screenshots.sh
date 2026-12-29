@@ -8,6 +8,10 @@
 #   - 시뮬레이터는 미리 켜 둔다(아이폰 6.9" 1320x2868, 아이패드 13" 2064x2752).
 #   - 앱은 Debug 빌드여야 한다(예시 기록을 넣는 ScreenshotDemo 는 DEBUG 에만 있다).
 #   - 사진은 시뮬레이터 기본 사진(IMG_0001~0006)을 PHOTOS 폴더에서 읽는다.
+#   - 06-photos(타임라인 옆에 흐르는 사진)는 시뮬레이터 사진첩에 여행 타임라인 기간의 사진이 있어야 한다:
+#     FLOW_PHOTOS=<찍은 날짜를 적어 둔 사진 폴더> 를 주면 사진첩에 넣는다(한 번만 — 다시 주면 겹쳐 들어간다).
+#     만드는 법: python3 scripts/make_flow_photos.py <PHOTOS 폴더> <만들 폴더>
+#   - ONLY=<파일 이름 일부> 를 주면 그 그림만 다시 찍는다(예: ONLY=06-photos).
 #
 # 화면 속 기록은 scripts/screenshot_demo/<언어>.json — 그 언어로 쓴 예시 기록이다.
 set -e
@@ -36,8 +40,11 @@ t() { perl -e 'alarm shift; exec @ARGV' "$@"; }
 
 shot() { # 기기 언어 출력파일 [앱 인자...]
   dev="$1"; lang="$2"; out="$3"; shift 3
+  case "$out" in *"${ONLY:-}"*) ;; *) return 0 ;; esac
   loc="$(locale_of "$lang")"
   t 30 xcrun simctl terminate "$dev" "$BUNDLE" >/dev/null 2>&1 || true
+  # 사진 권한은 다시 설치하거나 기기를 다시 켜면 풀릴 때가 있다 — 띄우기 직전마다 준다.
+  t 30 xcrun simctl privacy "$dev" grant photos "$BUNDLE" >/dev/null 2>&1 || true
   t 60 xcrun simctl launch "$dev" "$BUNDLE" -localOnly \
       -AppleLanguages "($lang)" -AppleLocale "$loc" \
       -hasSeenOnboarding YES \
@@ -53,6 +60,7 @@ shot() { # 기기 언어 출력파일 [앱 인자...]
 
 prep() { # 기기
   t 60 xcrun simctl install "$1" "$APP"
+  if [ -n "${FLOW_PHOTOS:-}" ]; then t 120 xcrun simctl addmedia "$1" "$FLOW_PHOTOS"/*.jpg; fi
   t 30 xcrun simctl status_bar "$1" override --time 9:41 --dataNetwork wifi --wifiMode active --wifiBars 3 \
       --cellularMode active --cellularBars 4 --batteryState charged --batteryLevel 100 >/dev/null 2>&1 || true
 }
@@ -87,6 +95,7 @@ for lang in $LANGS; do
   shot "$PHONE" "$lang" "$RAW/03-expand.png"  -demoScreen trip -demoTimeline 2 -demoExpand 5
   shot "$PHONE" "$lang" "$RAW/04-tag.png"     -demoScreen tag -demoTag "$TAG"
   shot "$PHONE" "$lang" "$RAW/05-editor.png"  -demoScreen trip -demoTimeline 2 -demoExpand 5 -demoEdit 5
+  shot "$PHONE" "$lang" "$RAW/06-photos.png"  -demoScreen trip -demoTimeline 2 -timeline.photoFlow YES -demoFlowPop 1
   shot "$PHONE" "$lang" "$CRE/01-timeline.png" -demoScreen trip -demoTimeline 0
   shot "$PHONE" "$lang" "$CRE/02-list.png"     -demoScreen list
   fi

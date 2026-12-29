@@ -77,6 +77,12 @@ struct TimelineTrackView: View {
             .scrollIndicators(.hidden)
             .overlay { flowCard(proxy: proxy) }
             #if DEBUG
+            // 스토어 스크린샷: 흐르는 사진 하나를 튀어나온 채로 둔다.
+            .onChange(of: flowAssets.count, initial: true) {
+                guard ScreenshotDemo.isActive, let i = ScreenshotDemo.index("-demoFlowPop"),
+                      flowAssets.indices.contains(i) else { return }
+                popped = i
+            }
             .onAppear {
                 // 스토어 스크린샷: 정한 순간이 화면 위쪽에 오게 둔다.
                 let target = ScreenshotDemo.index("-demoScroll") ?? ScreenshotDemo.index("-demoExpand")

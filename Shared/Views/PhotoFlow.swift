@@ -207,12 +207,8 @@ struct PhotoFlowCard: View {
             .padding(.horizontal, 14)
             .padding(.top, 12)
 
-            HStack(spacing: 8) {
-                Button(action: onSkip) {
-                    Text("넘기기").frame(maxWidth: .infinity)
-                }
-                .buttonStyle(.bordered)
-                .keyboardShortcut(.rightArrow, modifiers: [])
+            // 나란히 두면 긴 언어에서 글이 단어 중간에 끊긴다 — 위아래로 쌓아 폭을 다 쓴다.
+            VStack(spacing: 8) {
                 Button(action: onAdd) {
                     Group {
                         if isAdding { ProgressView() } else { Text("타임라인에 넣기") }
@@ -222,6 +218,11 @@ struct PhotoFlowCard: View {
                 .buttonStyle(.borderedProminent)
                 .tint(color)
                 .keyboardShortcut(.defaultAction)
+                Button(action: onSkip) {
+                    Text("넘기기").frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.bordered)
+                .keyboardShortcut(.rightArrow, modifiers: [])
             }
             .controlSize(.large)
             .disabled(isAdding)
