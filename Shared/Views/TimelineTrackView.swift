@@ -36,6 +36,7 @@ struct TimelineTrackView: View {
         return ScrollViewReader { proxy in
             ScrollView {
                 VStack(spacing: 0) {
+                    if loneFlowLeads { loneFlow }
                     ForEach(Array(events.enumerated()), id: \.element.id) { index, event in
                         if index > 0 {
                             // 어느 차례로 그리든 간격은 이른 날에서 늦은 날까지다.
@@ -45,11 +46,7 @@ struct TimelineTrackView: View {
                                         precision: .coarser(events[index - 1].precision, event.precision), scale: scale,
                                         flow: flowSlice(from: from, to: to, dates: flowDates),
                                         newestFirst: newestFirst,
-                                        onPick: { asset in
-                                            withAnimation(popAnimation) {
-                                                popped = flowAssets.firstIndex { $0.localIdentifier == asset.localIdentifier }
-                                            }
-                                        })
+                                        onPick: pick)
                                 // 겹쳐 선 사진이 아래 카드의 오른쪽 끝에 걸쳐 보이게. 펼친 카드보다는 아래다.
                                 .zIndex(0.5)
                         }
@@ -65,6 +62,7 @@ struct TimelineTrackView: View {
                         .id(event.id)
                         .zIndex(expanded == event.id ? 1 : 0)
                     }
+                    if !loneFlowLeads { loneFlow }
                 }
                 .padding(.horizontal, 16)
                 // 맥: 사진이 흐를 길을 오른쪽에 비워 둔다.
@@ -98,6 +96,33 @@ struct TimelineTrackView: View {
     // MARK: 흐르는 사진
 
     private var popAnimation: Animation? { reduceMotion ? nil : .spring(duration: 0.38, bounce: 0.28) }
+
+    private func pick(_ asset: PHAsset) {
+        withAnimation(popAnimation) {
+            popped = flowAssets.firstIndex { $0.localIdentifier == asset.localIdentifier }
+        }
+    }
+
+    /// 순간이 하나 이하라 사이가 없을 때: 그 순간과 지금 사이의 사진이 순간 곁에 한 줄로 선다.
+    @ViewBuilder
+    private var loneFlow: some View {
+        if flowTimeline != nil, events.count < 2 {
+            let height = PhotoFlowStrip.roomNeeded(for: flowAssets.count)
+            Color.clear
+                .frame(maxWidth: .infinity)
+                .frame(height: height)
+                .overlay(alignment: .topTrailing) {
+                    PhotoFlowStrip(assets: flowAssets[...], height: height, newestFirst: newestFirst, onPick: pick)
+                }
+                .zIndex(0.5)
+        }
+    }
+
+    /// 그 줄이 순간보다 먼저 그려지는가 — 사진이 순간보다 늦은 때의 것이면 최근 것부터 볼 때 위에 온다.
+    private var loneFlowLeads: Bool {
+        guard let moment = events.first?.date else { return true }
+        return (moment <= .now) == newestFirst
+    }
 
     /// 이 구간에 찍은 사진. 첫 순간 날의 그보다 이른 사진과 마지막 순간 날의 더 늦은 사진은 끝 구간이 맡는다.
     private func flowSlice(from: Date, to: Date, dates: [Date]) -> ArraySlice<PHAsset> {

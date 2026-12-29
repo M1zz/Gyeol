@@ -13,6 +13,8 @@ struct TimelineDetailView: View {
     /// 타임라인 옆으로 그 시절 사진을 흘려 보낼 것인가. 앱 전체에 하나이고, 처음엔 꺼져 있다.
     @AppStorage("timeline.photoFlow") private var photoFlowOn = false
     @StateObject private var flow = PhotoFlow()
+    /// 순간이 하나 이하일 때 기간의 한쪽 끝이 되는 '지금'. 그릴 때마다 달라지면 사진을 계속 다시 불러온다.
+    @State private var flowOpenedAt = Date.now
     /// 잠긴 '사진으로 채우기' 를 눌렀다 — 요금제를 띄우고, 열리면 이어서 사진을 흘려 보낸다.
     @State private var lockedFeature: PlanFeature?
     @Environment(\.planAccess) private var access
@@ -27,7 +29,7 @@ struct TimelineDetailView: View {
 
     var body: some View {
         Group {
-            if events.isEmpty {
+            if events.isEmpty, flowRange == nil {
                 emptyState
             } else {
                 TimelineTrackView(
@@ -37,6 +39,8 @@ struct TimelineDetailView: View {
                     flowTimeline: flowRange == nil ? nil : timeline,
                     onFlowAdded: flow.markAdded
                 )
+                // 순간이 아직 없어도 사진은 옆에 흐른다 — 안내는 그 뒤에 그대로 둔다.
+                .background { if events.isEmpty { emptyState } }
             }
         }
         .safeAreaInset(edge: .top) {
@@ -174,12 +178,10 @@ struct TimelineDetailView: View {
 
     private var flowIsOn: Bool { photoFlowOn && access.allows(.photoSpread) }
 
-    /// 사진을 흘려 보낼 기간: 첫 순간의 날부터 마지막 순간의 날까지. 순간이 둘은 있어야 그 사이가 생긴다.
+    /// 사진을 흘려 보낼 기간. 켜져 있지 않거나 태그로 모은 타임라인이면 없다.
     private var flowRange: ClosedRange<Date>? {
-        guard flowIsOn, !timeline.isTagTimeline, events.count > 1,
-              let first = events.first?.date, let last = events.last?.date,
-              let end = AppLocale.calendar.dateInterval(of: .day, for: last)?.end else { return nil }
-        return AppLocale.calendar.startOfDay(for: first)...end
+        guard flowIsOn, !timeline.isTagTimeline else { return nil }
+        return PhotoPlacement.flowRange(moments: events.map(\.date), now: flowOpenedAt)
     }
 
     private func togglePhotoFlow() {

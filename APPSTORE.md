@@ -55,6 +55,7 @@ iCloud로 내 기기들끼리 같은 기록을 봅니다.
 무료로 타임라인 두 개를 그리고, 순간 · 사진 · 이야기는 제한 없이 남깁니다. 그날 사진 찾기, 해시태그로 모아 보기, 기본 · 포스터 카드, 텍스트로 내보내기도 무료예요.
 Plus는 타임라인 무제한, 해시태그 타임라인 저장, 카드 디자인 네 가지 전부를 엽니다.
 Pro는 Plus의 모든 것에 iCloud 동기화와 Siri · 단축어로 순간 추가를 더합니다.
+Pro에서는 타임라인 옆에 그 시절 사진이 흐르고, 누르면 찍은 날짜 자리에 바로 넣을 수 있어요.
 Plus와 Pro는 주 · 월 · 연 구독이나 평생 구매 중에서 고를 수 있어요.
 
 구독 안내
@@ -117,6 +118,7 @@ Free, Plus and Pro
 Free lets you draw two timelines with unlimited events, photos and stories. Finding photos from that day, browsing by hashtag, the Classic and Poster cards and text export are free too.
 Plus unlocks unlimited timelines, saved hashtag timelines and all four card designs.
 Pro adds iCloud sync and adding events with Siri and Shortcuts on top of everything in Plus.
+With Pro, photos from those days also drift beside your timeline. Tap one to place it on the date it was taken.
 Plus and Pro are available as weekly, monthly or yearly subscriptions, or as a one-time lifetime purchase.
 
 Subscriptions
@@ -179,6 +181,7 @@ Free, Plus and Pro
 Free lets you draw two timelines with unlimited events, photos and stories. Finding photos from that day, browsing by hashtag, the Classic and Poster cards and text export are free too.
 Plus unlocks unlimited timelines, saved hashtag timelines and all four card designs.
 Pro adds iCloud sync and adding events with Siri and Shortcuts on top of everything in Plus.
+With Pro, photos from those days also drift beside your timeline. Tap one to place it on the date it was taken.
 Plus and Pro are available as weekly, monthly or yearly subscriptions, or as a one-off lifetime purchase.
 
 Subscriptions
@@ -241,6 +244,7 @@ Yeoul 是一条纵向时间线，事件之间的间隔会按实际流逝的时�
 免费版可画两条时间线，事件、照片和故事不限数量。找出当天的照片、按话题标签汇总查看、经典与海报卡片、导出为文本也都免费。
 Plus 解锁无限时间线、保存话题标签时间线以及全部四种卡片样式。
 Pro 在 Plus 的全部功能之上，增加 iCloud 同步以及用 Siri 与快捷指令添加事件。
+使用 Pro，那段日子的照片还会在时间线旁流过，轻点一张即可放到拍摄当天的位置。
 Plus 和 Pro 可选按周、按月或按年订阅，也可一次性买断永久使用。
 
 订阅说明
@@ -303,6 +307,7 @@ Yeoul 是一條直式時間軸，事件之間的間隔會依實際流逝的時�
 免費版可畫兩條時間軸，事件、照片和故事不限數量。找出當天的照片、依主題標籤匯總查看、經典與海報卡片、匯出為文字也都免費。
 Plus 解鎖無限時間軸、儲存主題標籤時間軸以及全部四種卡片樣式。
 Pro 在 Plus 的全部功能之上，加入 iCloud 同步以及用 Siri 與捷徑新增事件。
+使用 Pro，那段日子的照片還會在時間軸旁流過，點一下即可放到拍攝當天的位置。
 Plus 和 Pro 可選按週、按月或按年訂閱，也可一次買斷永久使用。
 
 訂閱說明
@@ -365,6 +370,7 @@ iCloudで、お持ちのデバイス同士で同じ記録を見られます。
 無料でタイムラインを2本作れて、イベント・写真・ストーリーは無制限です。その日の写真探し、ハッシュタグでまとめて見る、基本とポスターのカード、テキストでの書き出しも無料です。
 Plusではタイムライン無制限、ハッシュタグのタイムライン保存、4つのカードデザインすべてが使えます。
 ProはPlusのすべてに加えて、iCloud同期とSiri・ショートカットでのイベント追加が使えます。
+Proでは、あの頃の写真がタイムラインの横に流れ、タップすると撮った日の場所に入れられます。
 PlusとProは週額・月額・年額のサブスクリプションか、買い切りから選べます。
 
 サブスクリプションについて
@@ -427,6 +433,7 @@ Yeoul — вертикальный таймлайн, где расстояние
 Бесплатно доступны два таймлайна с неограниченным числом событий, фото и историй. Поиск фото того дня, просмотр по хештегу, карточки «Классика» и «Постер» и экспорт в текст тоже бесплатны.
 Plus открывает неограниченное число таймлайнов, сохранение таймлайнов по хештегу и все четыре стиля карточек.
 Pro добавляет ко всему из Plus синхронизацию iCloud и добавление событий через Siri и Быстрые команды.
+В Pro рядом с таймлайном проплывают фото тех дней: коснитесь снимка, и он встанет на дату съёмки.
 Plus и Pro можно оформить как недельную, месячную или годовую подписку либо купить навсегда.
 
 Подписки
@@ -489,6 +496,7 @@ Gratis, Plus y Pro
 Gratis puedes crear dos líneas de tiempo con eventos, fotos e historias ilimitados. Buscar fotos de ese día, ver por hashtag, las tarjetas Clásico y Póster y exportar como texto también son gratis.
 Plus desbloquea líneas de tiempo ilimitadas, guardar líneas de tiempo de hashtag y los cuatro diseños de tarjeta.
 Pro añade a todo lo de Plus la sincronización con iCloud y añadir eventos con Siri y Atajos.
+Con Pro, las fotos de aquellos días pasan junto a tu línea de tiempo: toca una y se coloca en la fecha en que se tomó.
 Plus y Pro están disponibles como suscripción semanal, mensual o anual, o como compra única de por vida.
 
 Suscripciones
@@ -551,6 +559,7 @@ Kostenlos, Plus und Pro
 Kostenlos zeichnest du zwei Zeitleisten mit unbegrenzt vielen Ereignissen, Fotos und Geschichten. Fotos vom selben Tag finden, nach Hashtag ansehen, die Karten Klassisch und Poster sowie der Textexport sind ebenfalls kostenlos.
 Plus schaltet unbegrenzte Zeitleisten, gesicherte Hashtag-Zeitleisten und alle vier Kartendesigns frei.
 Pro ergänzt alles aus Plus um iCloud-Synchronisierung und Ereignisse per Siri und Kurzbefehlen.
+Mit Pro ziehen außerdem die Fotos von damals neben deiner Zeitleiste vorbei: Tippe eines an, und es landet am Aufnahmedatum.
 Plus und Pro gibt es als Wochen-, Monats- oder Jahresabo oder als einmaligen Kauf auf Dauer.
 
 Abos
@@ -613,6 +622,7 @@ Gratuit, Plus et Pro
 En version gratuite, créez deux frises avec événements, photos et récits illimités. Retrouver les photos du jour même, parcourir par hashtag, les cartes Classique et Affiche et l’export en texte sont aussi gratuits.
 Plus débloque les frises illimitées, l’enregistrement des frises par hashtag et les quatre styles de carte.
 Pro ajoute à tout Plus la synchronisation iCloud et l’ajout d’événements avec Siri et Raccourcis.
+Avec Pro, les photos de l’époque défilent aussi à côté de votre chronologie : touchez-en une pour la placer à la date de la prise de vue.
 Plus et Pro existent en abonnement hebdomadaire, mensuel ou annuel, ou en achat unique à vie.
 
 Abonnements
@@ -675,6 +685,7 @@ Gratis, Plus e Pro
 Gratis crei due timeline con eventi, foto e storie illimitati. Trovare le foto di quel giorno, sfogliare per hashtag, le schede Classico e Poster e l’esportazione come testo sono gratis.
 Plus sblocca timeline illimitate, il salvataggio delle timeline per hashtag e tutti e quattro gli stili della scheda.
 Pro aggiunge a tutto Plus la sincronizzazione iCloud e l’aggiunta di eventi con Siri e Comandi Rapidi.
+Con Pro, le foto di quei giorni scorrono accanto alla timeline: toccane una per metterla alla data in cui è stata scattata.
 Plus e Pro sono disponibili come abbonamento settimanale, mensile o annuale, oppure con un acquisto unico a vita.
 
 Abbonamenti
@@ -737,6 +748,7 @@ Grátis, Plus e Pro
 De graça, você cria duas linhas do tempo com eventos, fotos e histórias ilimitados. Encontrar fotos daquele dia, ver por hashtag, os cartões Clássico e Pôster e exportar como texto também são grátis.
 O Plus libera linhas do tempo ilimitadas, salvar linhas do tempo de hashtag e os quatro designs de cartão.
 O Pro soma a tudo do Plus a sincronização com o iCloud e adicionar eventos com a Siri e Atalhos.
+Com o Pro, as fotos daquela época também passam ao lado da sua linha do tempo: toque em uma para colocá-la na data em que foi tirada.
 Plus e Pro estão disponíveis em assinatura semanal, mensal ou anual, ou em compra única vitalícia.
 
 Assinaturas
@@ -799,6 +811,7 @@ Yeoul คือไทม์ไลน์แนวตั้งที่ระย�
 ใช้ฟรีได้สองไทม์ไลน์ โดยเพิ่มเหตุการณ์ รูปภาพ และเรื่องราวได้ไม่จำกัด การหารูปของวันนั้น การดูรวมตามแฮชแท็ก การ์ดแบบคลาสสิกและโปสเตอร์ และการส่งออกเป็นข้อความก็ใช้ได้ฟรี
 Plus ปลดล็อกไทม์ไลน์ไม่จำกัด การบันทึกไทม์ไลน์แฮชแท็ก และดีไซน์การ์ดครบทั้งสี่แบบ
 Pro เพิ่มการซิงค์ iCloud และการเพิ่มเหตุการณ์ด้วย Siri และคำสั่งลัด นอกเหนือจากทุกอย่างใน Plus
+ใน Pro รูปภาพของช่วงเวลานั้นจะไหลอยู่ข้างไทม์ไลน์ แตะรูปเพื่อวางลงในวันที่ถ่ายได้ทันที
 เลือก Plus และ Pro ได้ทั้งแบบสมัครรายสัปดาห์ รายเดือน รายปี หรือซื้อครั้งเดียวใช้ได้ตลอดชีพ
 
 การสมัครสมาชิก
@@ -861,6 +874,7 @@ Miễn phí, Plus và Pro
 Bản miễn phí cho bạn vẽ hai dòng thời gian với sự kiện, ảnh và câu chuyện không giới hạn. Tìm ảnh của ngày đó, xem theo hashtag, thẻ Cổ điển và Áp phích cùng xuất dạng văn bản cũng miễn phí.
 Plus mở khóa dòng thời gian không giới hạn, lưu dòng thời gian hashtag và đủ bốn kiểu thẻ.
 Pro thêm đồng bộ iCloud và thêm sự kiện bằng Siri và Phím tắt, bên cạnh mọi thứ của Plus.
+Với Pro, ảnh của những ngày ấy còn trôi bên cạnh dòng thời gian: chạm vào một ảnh để đặt nó vào đúng ngày chụp.
 Plus và Pro có gói đăng ký theo tuần, tháng hoặc năm, hoặc mua một lần dùng trọn đời.
 
 Gói đăng ký
@@ -923,6 +937,7 @@ Zdarma, Plus a Pro
 Zdarma si nakreslíte dvě časové osy s neomezeným počtem událostí, fotek a příběhů. Hledání fotek z toho dne, procházení podle hashtagu, karty Klasika a Plakát i export jako text jsou také zdarma.
 Plus odemyká neomezené časové osy, ukládání časových os podle hashtagu a všechny čtyři vzhledy karet.
 Pro přidává ke všemu z Plus synchronizaci přes iCloud a přidávání událostí přes Siri a Zkratky.
+S Pro navíc vedle časové osy plynou fotky z té doby: klepněte na některou a zařadí se k datu pořízení.
 Plus i Pro lze mít jako týdenní, měsíční nebo roční předplatné, nebo jednorázově navždy.
 
 Předplatné
@@ -985,6 +1000,7 @@ Gratis, Plus og Pro
 Gratis kan du tegne to tidslinjer med ubegrænsede begivenheder, billeder og historier. At finde billeder fra dagen, se efter hashtag, kortene Klassisk og Plakat og eksport som tekst er også gratis.
 Plus låser op for ubegrænsede tidslinjer, gemte hashtag-tidslinjer og alle fire kortdesigns.
 Pro lægger iCloud-synkronisering og begivenheder via Siri og Genveje oven i alt fra Plus.
+Med Pro glider billeder fra dengang også forbi ved siden af tidslinjen: Tryk på et, så lander det på den dato, det blev taget.
 Plus og Pro fås som ugentligt, månedligt eller årligt abonnement eller som et engangskøb for altid.
 
 Abonnementer
@@ -1047,6 +1063,7 @@ Yeoul: Το χρονολόγιό σου
 Δωρεάν φτιάχνεις δύο χρονολόγια με απεριόριστα γεγονότα, φωτογραφίες και ιστορίες. Η εύρεση φωτογραφιών εκείνης της μέρας, η προβολή ανά hashtag, οι κάρτες Κλασική και Αφίσα και η εξαγωγή ως κείμενο είναι επίσης δωρεάν.
 Το Plus ξεκλειδώνει απεριόριστα χρονολόγια, αποθήκευση χρονολογίων hashtag και και τις τέσσερις σχεδιάσεις κάρτας.
 Το Pro προσθέτει σε όλα όσα έχει το Plus τον συγχρονισμό iCloud και την προσθήκη γεγονότων με Siri και Συντομεύσεις.
+Με το Pro, οι φωτογραφίες εκείνων των ημερών κυλούν δίπλα στο χρονολόγιό σας: αγγίξτε μία για να μπει στην ημερομηνία λήψης της.
 Τα Plus και Pro διατίθενται με εβδομαδιαία, μηνιαία ή ετήσια συνδρομή ή με μία αγορά εφ’ όρου ζωής.
 
 Συνδρομές
@@ -1109,6 +1126,7 @@ Ilmainen, Plus ja Pro
 Ilmaiseksi voit piirtää kaksi aikajanaa, joissa on rajattomasti tapahtumia, kuvia ja tarinoita. Saman päivän kuvien haku, selaus aihetunnisteittain, kortit Perinteinen ja Juliste sekä tekstivienti ovat myös ilmaisia.
 Plus avaa rajattomat aikajanat, aihetunnisteaikajanojen tallennuksen ja kaikki neljä kortin ulkoasua.
 Pro lisää kaikkeen Plussaan iCloud-synkronoinnin ja tapahtumien lisäämisen Sirillä ja Pikakomennoilla.
+Pro tuo myös noiden aikojen kuvat virtaamaan aikajanan viereen: napauta kuvaa, niin se asettuu ottopäivänsä kohdalle.
 Plus ja Pro ovat saatavilla viikko-, kuukausi- tai vuositilauksena tai pysyvänä kertaostona.
 
 Tilaukset
@@ -1171,6 +1189,7 @@ Gratis, Plus, dan Pro
 Versi gratis memberimu dua linimasa dengan peristiwa, foto, dan cerita tanpa batas. Mencari foto hari itu, melihat per tagar, kartu Klasik dan Poster, serta ekspor sebagai teks juga gratis.
 Plus membuka linimasa tanpa batas, penyimpanan linimasa tagar, dan keempat desain kartu.
 Pro menambahkan sinkronisasi iCloud dan tambah peristiwa lewat Siri dan Pintasan di atas semua fitur Plus.
+Dengan Pro, foto dari masa itu juga mengalir di samping lini masa: ketuk satu foto untuk menaruhnya di tanggal pengambilannya.
 Plus dan Pro tersedia sebagai langganan mingguan, bulanan, atau tahunan, atau pembelian sekali untuk seumur hidup.
 
 Langganan
@@ -1233,6 +1252,7 @@ Gratis, Plus og Pro
 Gratis kan du tegne to tidslinjer med ubegrenset antall hendelser, bilder og historier. Å finne bilder fra dagen, bla etter emneknagg, kortene Klassisk og Plakat og eksport som tekst er også gratis.
 Plus låser opp ubegrensede tidslinjer, lagrede emneknagg-tidslinjer og alle fire kortdesignene.
 Pro legger iCloud-synkronisering og hendelser via Siri og Snarveier oppå alt i Plus.
+Med Pro glir også bilder fra den tiden forbi ved siden av tidslinjen: Trykk på ett, så havner det på datoen det ble tatt.
 Plus og Pro fås som ukentlig, månedlig eller årlig abonnement, eller som et engangskjøp for alltid.
 
 Abonnementer
@@ -1295,6 +1315,7 @@ Gratis, Plus en Pro
 Gratis teken je twee tijdlijnen met onbeperkt gebeurtenissen, foto’s en verhalen. Foto’s van die dag vinden, bladeren per hashtag, de kaarten Klassiek en Poster en exporteren als tekst zijn ook gratis.
 Plus geeft onbeperkt tijdlijnen, bewaarde hashtag-tijdlijnen en alle vier kaartontwerpen.
 Pro voegt aan alles van Plus iCloud-synchronisatie en gebeurtenissen toevoegen met Siri en Opdrachten toe.
+Met Pro drijven ook de foto’s van toen langs je tijdlijn: tik er een aan en hij komt op de datum waarop hij is gemaakt.
 Plus en Pro zijn er als wekelijks, maandelijks of jaarlijks abonnement, of als eenmalige aankoop voor altijd.
 
 Abonnementen
@@ -1357,6 +1378,7 @@ Za darmo, Plus i Pro
 Za darmo narysujesz dwie osie czasu z nieograniczoną liczbą wydarzeń, zdjęć i historii. Szukanie zdjęć z tego dnia, przeglądanie według hashtagów, karty Klasyczny i Plakat oraz eksport jako tekst też są bezpłatne.
 Plus odblokowuje nieograniczone osie czasu, zapisywanie osi czasu hashtagów i wszystkie cztery wyglądy kart.
 Pro dodaje do wszystkiego z Plus synchronizację iCloud i dodawanie wydarzeń przez Siri i Skróty.
+W Pro obok osi czasu płyną też zdjęcia z tamtych dni: stuknij jedno, a trafi pod datę, kiedy je zrobiono.
 Plus i Pro są dostępne jako subskrypcja tygodniowa, miesięczna lub roczna albo jednorazowy zakup na zawsze.
 
 Subskrypcje
@@ -1419,6 +1441,7 @@ Gratis, Plus och Pro
 Gratis ritar du två tidslinjer med obegränsat antal händelser, bilder och berättelser. Att hitta bilder från dagen, bläddra efter hashtagg, korten Klassisk och Affisch och export som text är också gratis.
 Plus låser upp obegränsat med tidslinjer, sparade hashtagg-tidslinjer och alla fyra kortdesigner.
 Pro lägger till iCloud-synkning och händelser via Siri och Genvägar ovanpå allt i Plus.
+Med Pro flyter också bilder från den tiden förbi bredvid tidslinjen: tryck på en så hamnar den på datumet då den togs.
 Plus och Pro finns som vecko-, månads- eller årsabonnemang, eller som ett engångsköp för alltid.
 
 Prenumerationer
@@ -1481,6 +1504,7 @@ iCloud sayesinde tüm cihazlarında aynı veriler seninle olur.
 Ücretsiz sürümde sınırsız olay, fotoğraf ve hikâyeyle iki zaman çizelgesi çizersin. O günün fotoğraflarını bulmak, hashtag’e göre göz atmak, Klasik ve Poster kartlar ve metin olarak dışa aktarma da ücretsiz.
 Plus sınırsız zaman çizelgesi, hashtag zaman çizelgelerini kaydetme ve dört kart tasarımının hepsini açar.
 Pro, Plus’taki her şeye iCloud eşzamanlama ile Siri ve Kestirmeler üzerinden olay eklemeyi katar.
+Pro ile o günlerin fotoğrafları zaman çizelgenizin yanında akar: birine dokunun, çekildiği tarihe yerleşsin.
 Plus ve Pro haftalık, aylık ya da yıllık abonelik olarak veya ömür boyu tek seferlik satın alımla sunulur.
 
 Abonelikler
@@ -1543,6 +1567,7 @@ Yeoul: خط زمني لذكرياتك
 تتيح لك النسخة المجانية خطين زمنيين مع عدد غير محدود من اللحظات والصور والقصص. والبحث عن صور ذلك اليوم، والتصفح حسب الوسم، وبطاقتا كلاسيكي وملصق، والتصدير كنص، كلها مجانية أيضًا.
 يفتح Plus خطوطًا زمنية بلا حدود، وحفظ خطوط الوسوم الزمنية، وتصاميم البطاقات الأربعة كلها.
 ويضيف Pro إلى كل ما في Plus المزامنة عبر iCloud وإضافة اللحظات عبر Siri والاختصارات.
+ومع Pro تنساب صور تلك الأيام بجانب خطك الزمني: اضغط على صورة لتوضع في تاريخ التقاطها.
 يتوفر Plus وPro باشتراك أسبوعي أو شهري أو سنوي، أو بشراء واحد مدى الحياة.
 
 الاشتراكات

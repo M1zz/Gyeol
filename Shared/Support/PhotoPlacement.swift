@@ -32,4 +32,18 @@ enum PhotoPlacement {
         }
         return placed
     }
+
+    /// 타임라인 옆에 흘려 보낼 사진의 기간.
+    ///
+    /// 순간이 둘 이상이면 첫 순간의 날부터 마지막 순간의 날까지. 하나뿐이면 그 순간과 지금 사이,
+    /// 아직 없으면 지난 한 해 — 사진으로 타임라인을 시작할 수 있게.
+    static func flowRange(moments: [Date], now: Date = .now,
+                          calendar: Calendar = AppLocale.calendar) -> ClosedRange<Date> {
+        func dayEnd(_ date: Date) -> Date { calendar.dateInterval(of: .day, for: date)?.end ?? date }
+        guard let first = moments.min(), let last = moments.max() else {
+            return (calendar.date(byAdding: .year, value: -1, to: now) ?? now)...now
+        }
+        if moments.count > 1 { return calendar.startOfDay(for: first)...dayEnd(last) }
+        return min(calendar.startOfDay(for: first), now)...max(dayEnd(first), now)
+    }
 }

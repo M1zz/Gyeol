@@ -71,4 +71,31 @@ final class PhotoPlacementTests: XCTestCase {
         XCTAssertNil(yearOnly.photoData)
         XCTAssertEqual(timeline.sortedEvents.count, 4)
     }
+
+    // MARK: 흘려 보낼 기간
+
+    func testFlowRangeSpansFirstToLastMoment() {
+        let range = PhotoPlacement.flowRange(moments: [day(2024, 3, 2), day(2020, 5, 1), day(2022, 1, 1)],
+                                             now: day(2026, 1, 1), calendar: calendar)
+        XCTAssertEqual(range.lowerBound, day(2020, 5, 1, hour: 0))
+        XCTAssertEqual(range.upperBound, day(2024, 3, 3, hour: 0))
+    }
+
+    func testFlowRangeWithOneMomentReachesToNow() {
+        let now = day(2026, 1, 1)
+        let past = PhotoPlacement.flowRange(moments: [day(2024, 3, 2)], now: now, calendar: calendar)
+        XCTAssertEqual(past.lowerBound, day(2024, 3, 2, hour: 0))
+        XCTAssertEqual(past.upperBound, now)
+
+        let future = PhotoPlacement.flowRange(moments: [day(2026, 6, 1)], now: now, calendar: calendar)
+        XCTAssertEqual(future.lowerBound, now)
+        XCTAssertEqual(future.upperBound, day(2026, 6, 2, hour: 0))
+    }
+
+    func testFlowRangeWithoutMomentsIsThePastYear() {
+        let now = day(2026, 1, 1)
+        let range = PhotoPlacement.flowRange(moments: [], now: now, calendar: calendar)
+        XCTAssertEqual(range.lowerBound, day(2025, 1, 1))
+        XCTAssertEqual(range.upperBound, now)
+    }
 }
