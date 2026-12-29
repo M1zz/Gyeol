@@ -254,7 +254,7 @@
 				};
 			};
 			buildConfigurationList = A1000000000000000000AA11 /* Build configuration list for PBXProject "Yeoul" */;
-			developmentRegion = ko;
+			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				ko,

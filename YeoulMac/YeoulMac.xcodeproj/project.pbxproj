@@ -124,7 +124,7 @@
 				};
 			};
 			buildConfigurationList = B1000000000000000000BB11 /* Build configuration list for PBXProject "YeoulMac" */;
-			developmentRegion = ko;
+			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				ko,
