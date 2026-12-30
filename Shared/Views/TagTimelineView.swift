@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 import SwiftData
 import TipKit
 
@@ -83,6 +84,7 @@ struct TagTimelineView: View {
                 Text("순간 \(events.count)개 · 저장하면 목록에 남고, 태그가 붙는 대로 계속 채워져요")
                     .font(.caption)
                     .foregroundStyle(.secondary)
+                    .leeoRolling(events.count)
                     .multilineTextAlignment(.center)
                     .padding(.horizontal, 24)
                     .padding(.bottom, 8)

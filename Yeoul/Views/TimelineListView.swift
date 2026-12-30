@@ -288,6 +288,7 @@ private struct TimelineRow: View {
             VStack(alignment: .leading, spacing: 3) {
                 Text(timeline.name).font(.body.weight(.medium))
                 Text(subtitle).font(.footnote).foregroundStyle(.secondary)
+                    .leeoRolling(events.count)
             }
         }
         .padding(.vertical, 4)

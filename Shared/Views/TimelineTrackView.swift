@@ -2,6 +2,7 @@ import SwiftUI
 import TipKit
 import SwiftData
 import Photos
+import LeeoKit
 
 /// The timeline itself: a vertical spine running down the screen where the distance
 /// between two nodes is proportional to the time that actually elapsed between them.
@@ -144,8 +145,7 @@ struct TimelineTrackView: View {
         if let popped, flowAssets.indices.contains(popped) {
             let asset = flowAssets[popped]
             ZStack {
-                Color.black.opacity(0.3)
-                    .ignoresSafeArea()
+                LeeoScrim()
                     .onTapGesture { withAnimation(popAnimation) { self.popped = nil } }
                     .accessibilityLabel(Text("취소"))
                     .accessibilityAddTraits(.isButton)

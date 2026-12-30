@@ -1,5 +1,6 @@
 import SwiftUI
 import SwiftData
+import LeeoKit
 
 /// The Mac shell: timelines in a sidebar, the selected one filling the rest of the
 /// window. Same records as the phone, just with room to see them.
@@ -94,6 +95,7 @@ struct MacRootView: View {
                 Text("순간 \(events(of: timeline).count)개")
                     .font(.caption)
                     .foregroundStyle(.secondary)
+                    .leeoRolling(events(of: timeline).count)
             }
         }
         .padding(.vertical, 2)

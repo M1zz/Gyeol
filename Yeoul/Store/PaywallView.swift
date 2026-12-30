@@ -263,14 +263,10 @@ struct PaywallView: View {
             guard let product else { return }
             Task { await buy(product, opening: tier) }
         } label: {
-            Group {
-                if purchases.isWorking {
-                    ProgressView().tint(.white)
-                } else {
-                    Text(title).font(.headline)
-                }
-            }
-            .frame(maxWidth: .infinity, minHeight: 32)
+            Text(title).font(.headline)
+                .opacity(purchases.isWorking ? 0 : 1)
+                .overlay { LeeoPhaseIcon(purchases.isWorking ? .loading : .idle).tint(.white) }
+                .frame(maxWidth: .infinity, minHeight: 32)
         }
         .buttonStyle(.borderedProminent)
         .controlSize(.large)
