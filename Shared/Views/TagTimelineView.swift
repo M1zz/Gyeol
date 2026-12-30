@@ -90,6 +90,8 @@ struct TagTimelineView: View {
                     .padding(.bottom, 8)
             }
         }
+        // 피사계 심도: 시트가 뜬 동안 모아 본 타임라인이 뒤로 물러난다.
+        .leeoDepth(editingEvent != nil || showingSave || showingPlans)
         .sheet(item: $editingEvent) { event in
             EventEditorView(timeline: event.timeline, event: event) { _ in }
         }

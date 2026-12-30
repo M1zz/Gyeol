@@ -145,6 +145,8 @@ struct TimelineListView: View {
                     }
                 }
             }
+            // 피사계 심도: 시트가 뜬 동안 목록이 뒤로 물러난다. 두 칸일 때는 한쪽만 물러나 보이므로 걸지 않는다.
+            .leeoDepth(!split && (showingNew || showingSettings || showingOnboarding || lockedFeature != nil || draftTimeline != nil))
             .navigationTitle("")
             .navigationBarTitleDisplayMode(.inline)
             .navigationDestination(for: Timeline.self) { timeline in
