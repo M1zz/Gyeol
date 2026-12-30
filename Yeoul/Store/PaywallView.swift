@@ -113,7 +113,8 @@ struct PaywallView: View {
                     // 타임라인 한도에 막혀 왔으면 돈을 내지 않고 계속 쓰는 길도 적는다 (지우면 자리가 난다: canCreateTimeline).
                     if highlight == .moreTimelines, !purchases.allows(.moreTimelines) {
                         Text("타임라인을 하나 지우면 무료로도 새로 만들 수 있어요. 한 타임라인 안에서 해시태그로 주제를 나눠 볼 수도 있어요.")
-                            .foregroundStyle(.secondary)
+                            // 무료로 계속 쓰는 길은 흐리게 두지 않는다. 바로 아래 불러오는 중 줄과도 갈린다.
+                            .foregroundStyle(.primary)
                             .fixedSize(horizontal: false, vertical: true)
                     }
                     plansStatus
