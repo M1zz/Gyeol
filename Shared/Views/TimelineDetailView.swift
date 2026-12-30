@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 import SwiftData
 import TipKit
 
@@ -147,6 +148,8 @@ struct TimelineDetailView: View {
             }
             #endif
         }
+        // 피사계 심도: 순간을 쓰거나 고치는 시트가 뜬 동안 타임라인이 뒤로 물러난다.
+        .leeoDepth(editingEvent != nil || showingNewEvent || showingSettings || lockedFeature != nil)
         .sheet(item: $editingEvent) { event in
             EventEditorView(timeline: event.timeline ?? timeline, event: event) { saved in
                 expanded = saved?.id
