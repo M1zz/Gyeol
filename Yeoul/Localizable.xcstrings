@@ -25273,6 +25273,12 @@
             "value" : "%1$lld年前のこの時期、「%2$@」を残しました。"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld년 전 이맘때, ‘%@’을(를) 남겼어요."
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
