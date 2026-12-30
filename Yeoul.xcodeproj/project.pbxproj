@@ -10,6 +10,7 @@
 		3A4C516B6E1550C4F0DA2CDC /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 3CD6E959B5388B93D218183E /* PrivacyInfo.xcprivacy */; };
 		417F3936E19EA43793C246B1 /* YeoulWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E5D74CE81998711FBD905013 /* YeoulWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		A1000000000000000000AA30 /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = A1000000000000000000AA32 /* LeeoKit */; };
+		A1000000000000000000AA49 /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = A1000000000000000000AA4A /* LeeoKit */; };
 		BE43FC455139FB5445094361 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 67BA43B964D35180C888F7A3 /* Localizable.xcstrings */; };
 		E29D2AA23CB636699C937416 /* YeoulWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB1CB4D644FDC63037E48B5B /* YeoulWidget.swift */; };
 /* End PBXBuildFile section */
@@ -108,6 +109,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A1000000000000000000AA49 /* LeeoKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -211,6 +213,9 @@
 				A1000000000000000000AA41 /* YeoulTests */,
 			);
 			name = YeoulTests;
+			packageProductDependencies = (
+				A1000000000000000000AA4A /* LeeoKit */,
+			);
 			productName = YeoulTests;
 			productReference = A1000000000000000000AA40 /* YeoulTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -638,6 +643,11 @@
 
 /* Begin XCSwiftPackageProductDependency section */
 		A1000000000000000000AA32 /* LeeoKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1000000000000000000AA31 /* XCRemoteSwiftPackageReference "LeeoKit" */;
+			productName = LeeoKit;
+		};
+		A1000000000000000000AA4A /* LeeoKit */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = A1000000000000000000AA31 /* XCRemoteSwiftPackageReference "LeeoKit" */;
 			productName = LeeoKit;
