@@ -20,7 +20,7 @@ struct TagChip: View {
     var body: some View {
         HStack(spacing: 4) {
             Text(verbatim: Tag.label(tag))
-                .font(.caption.weight(.medium))
+                .font(.body.weight(.medium))
             if let trailingSystemImage {
                 Image(systemName: trailingSystemImage)
                     .scaledFont(9, weight: .bold, relativeTo: .caption2)

@@ -5189,7 +5189,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Фото того дня — сразу в событие"
+            "value" : "Фото того дня сразу в событие"
           }
         },
         "sv" : {
@@ -5497,7 +5497,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Главное — текст, фото ниже"
+            "value" : "Главное здесь текст, фото ниже"
           }
         },
         "sv" : {
@@ -6423,7 +6423,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Главное — дата и текст"
+            "value" : "Главное здесь дата и текст"
           }
         },
         "sv" : {
@@ -10063,7 +10063,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Добавьте событиям теги и нажмите на тег — все события с этим тегом из всех таймлайнов соберутся в новый таймлайн. В версии Pro записи синхронизируются между iPhone, iPad и Mac через iCloud."
+            "value" : "Добавьте событиям теги и нажмите на тег, и все события с этим тегом из всех таймлайнов соберутся в новый таймлайн. В версии Pro записи синхронизируются между iPhone, iPad и Mac через iCloud."
           }
         },
         "sv" : {
@@ -18546,7 +18546,7 @@
         }
       }
     },
-    "첫 타임라인을 만들어보세요.\n아이의 첫 해, 앱 출시 기록, 여행 — 무엇이든 좋아요." : {
+    "첫 타임라인을 만들어보세요.\n아이의 첫 해, 앱 출시 기록, 여행, 무엇이든 좋아요." : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -18557,37 +18557,37 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vytvořte svou první časovou osu.\nPrvní rok miminka, spuštění aplikace, cesta — cokoli."
+            "value" : "Vytvořte svou první časovou osu.\nPrvní rok miminka, spuštění aplikace, cesta, cokoli."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Opret din første tidslinje.\nBarnets første år, en app-lancering, en rejse – alt er velkomment."
+            "value" : "Opret din første tidslinje.\nBarnets første år, en app-lancering, en rejse: alt er velkomment."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lege deine erste Zeitleiste an.\nDas erste Jahr deines Kindes, ein App-Launch, eine Reise – alles ist möglich."
+            "value" : "Lege deine erste Zeitleiste an.\nDas erste Jahr deines Kindes, ein App-Launch, eine Reise: Alles ist möglich."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Δημιούργησε το πρώτο σου χρονολόγιο.\nΤο πρώτο έτος του μωρού, η κυκλοφορία μιας εφαρμογής, ένα ταξίδι — ό,τι θέλεις."
+            "value" : "Δημιούργησε το πρώτο σου χρονολόγιο.\nΤο πρώτο έτος του μωρού, η κυκλοφορία μιας εφαρμογής, ένα ταξίδι: ό,τι θέλεις."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Start your first timeline.\nA baby’s first year, an app launch, a trip — anything goes."
+            "value" : "Start your first timeline.\nA baby’s first year, an app launch, a trip: anything goes."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Start your first timeline.\nA baby’s first year, an app launch, a trip — anything goes."
+            "value" : "Start your first timeline.\nA baby’s first year, an app launch, a trip: anything goes."
           }
         },
         "es" : {
@@ -18599,7 +18599,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Luo ensimmäinen aikajanasi.\nVauvan ensimmäinen vuosi, sovelluksen julkaisu, matka – mikä vain käy."
+            "value" : "Luo ensimmäinen aikajanasi.\nVauvan ensimmäinen vuosi, sovelluksen julkaisu, matka: mikä vain käy."
           }
         },
         "fr" : {
@@ -18611,7 +18611,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Buat linimasa pertamamu.\nTahun pertama si kecil, peluncuran aplikasi, perjalanan — apa saja boleh."
+            "value" : "Buat linimasa pertamamu.\nTahun pertama si kecil, peluncuran aplikasi, perjalanan: apa saja boleh."
           }
         },
         "it" : {
@@ -18629,25 +18629,25 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "첫 타임라인을 만들어보세요.\n아이의 첫 해, 앱 출시 기록, 여행 — 무엇이든 좋아요."
+            "value" : "첫 타임라인을 만들어보세요.\n아이의 첫 해, 앱 출시 기록, 여행, 무엇이든 좋아요."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lag din første tidslinje.\nBarnets første år, en applansering, en reise – alt går an."
+            "value" : "Lag din første tidslinje.\nBarnets første år, en applansering, en reise: alt går an."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Maak je eerste tijdlijn.\nHet eerste jaar van je kindje, een app-lancering, een reis – het mag alles zijn."
+            "value" : "Maak je eerste tijdlijn.\nHet eerste jaar van je kindje, een app-lancering, een reis: het mag alles zijn."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Utwórz swoją pierwszą oś czasu.\nPierwszy rok dziecka, premiera aplikacji, podróż – wszystko się nadaje."
+            "value" : "Utwórz swoją pierwszą oś czasu.\nPierwszy rok dziecka, premiera aplikacji, podróż: wszystko się nadaje."
           }
         },
         "pt-BR" : {
@@ -18659,43 +18659,43 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Создайте первый таймлайн.\nПервый год малыша, запуск приложения, путешествие — что угодно."
+            "value" : "Создайте первый таймлайн.\nПервый год малыша, запуск приложения, путешествие: что угодно."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skapa din första tidslinje.\nBabyns första år, en applansering, en resa – vad som helst går bra."
+            "value" : "Skapa din första tidslinje.\nBabyns första år, en applansering, en resa: vad som helst går bra."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ลองสร้างไทม์ไลน์แรกของคุณ\nขวบปีแรกของลูก การเปิดตัวแอป ทริปท่องเที่ยว — อะไรก็ได้"
+            "value" : "ลองสร้างไทม์ไลน์แรกของคุณ\nขวบปีแรกของลูก การเปิดตัวแอป ทริปท่องเที่ยว อะไรก็ได้"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "İlk zaman çizelgeni oluştur.\nBebeğin ilk yılı, bir uygulama lansmanı, bir yolculuk — her şey olur."
+            "value" : "İlk zaman çizelgeni oluştur.\nBebeğin ilk yılı, bir uygulama lansmanı, bir yolculuk: her şey olur."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hãy tạo dòng thời gian đầu tiên của bạn.\nNăm đầu đời của con, ngày ra mắt ứng dụng, một chuyến đi — gì cũng được."
+            "value" : "Hãy tạo dòng thời gian đầu tiên của bạn.\nNăm đầu đời của con, ngày ra mắt ứng dụng, một chuyến đi: gì cũng được."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "创建你的第一条时间线吧。\n宝宝的第一年、App 上线记录、一次旅行——什么都可以。"
+            "value" : "创建你的第一条时间线吧。\n宝宝的第一年、App 上线记录、一次旅行，什么都可以。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "建立你的第一條時間軸吧。\n寶寶的第一年、App 上架紀錄、一趟旅行——什麼都可以。"
+            "value" : "建立你的第一條時間軸吧。\n寶寶的第一年、App 上架紀錄、一趟旅行，什麼都可以。"
           }
         }
       }
@@ -26754,7 +26754,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Behold begivenheder samlet under et tag som #rejser på listen – den fyldes op, når du tagger."
+            "value" : "Behold begivenheder samlet under et tag som #rejser på listen. Den fyldes op, når du tagger."
           }
         },
         "el" : {
@@ -26778,7 +26778,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Behold hendelser samlet under et merke som #reiser i listen – den fylles på etter hvert som merker legges til."
+            "value" : "Behold hendelser samlet under et merke som #reiser i listen. Den fylles på etter hvert som merker legges til."
           }
         },
         "nl" : {
@@ -26790,13 +26790,13 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zachowaj na liście wydarzenia zebrane tagiem, np. #podróże – lista sama się uzupełnia."
+            "value" : "Zachowaj na liście wydarzenia zebrane tagiem, np. #podróże. Lista sama się uzupełnia."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Behåll händelser som samlats under en tagg som #resor i listan – den fylls på när du taggar."
+            "value" : "Behåll händelser som samlats under en tagg som #resor i listan. Den fylls på när du taggar."
           }
         },
         "tr" : {
@@ -27736,7 +27736,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Добавлять события через Siri и Быстрые команды можно в Yeoul Pro. Подробнее — в приложении."
+            "value" : "Добавлять события через Siri и Быстрые команды можно в Yeoul Pro. Подробнее в приложении."
           }
         },
         "es" : {
@@ -28340,7 +28340,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dieselben Zeitleisten auf iPhone und iPad – und beim Handywechsel bleibt alles erhalten."
+            "value" : "Dieselben Zeitleisten auf iPhone und iPad, und beim Handywechsel bleibt alles erhalten."
           }
         },
         "fr" : {
@@ -28890,13 +28890,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends, and are charged to your Apple Account. If you start a yearly subscription for the first time, the first year is discounted and it then renews at the regular price. You can manage or cancel in your App Store account settings. Lifetime is not a subscription — you pay once."
+            "value" : "Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends, and are charged to your Apple Account. If you start a yearly subscription for the first time, the first year is discounted and it then renews at the regular price. You can manage or cancel in your App Store account settings. Lifetime is not a subscription: you pay once."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Subscriptions renew automatically at the same price unless cancelled at least 24 hours before the period ends, and are charged to your Apple Account. If you start a yearly subscription for the first time, the first year is discounted and it then renews at the standard price. You can manage or cancel in your App Store account settings. Lifetime isn’t a subscription — you pay once."
+            "value" : "Subscriptions renew automatically at the same price unless cancelled at least 24 hours before the period ends, and are charged to your Apple Account. If you start a yearly subscription for the first time, the first year is discounted and it then renews at the standard price. You can manage or cancel in your App Store account settings. Lifetime isn’t a subscription: you pay once."
           }
         },
         "zh-Hans" : {
@@ -28920,7 +28920,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Подписка продлевается автоматически по той же цене, если не отменить её не позднее чем за 24 часа до конца периода; оплата списывается с вашего Аккаунта Apple. Если вы впервые оформляете годовую подписку, первый год стоит дешевле, а затем подписка продлевается по обычной цене. Управлять подпиской и отменить её можно в настройках учётной записи App Store. «Навсегда» — не подписка: вы платите один раз."
+            "value" : "Подписка продлевается автоматически по той же цене, если не отменить её не позднее чем за 24 часа до конца периода; оплата списывается с вашего Аккаунта Apple. Если вы впервые оформляете годовую подписку, первый год стоит дешевле, а затем подписка продлевается по обычной цене. Управлять подпиской и отменить её можно в настройках учётной записи App Store. «Навсегда» не является подпиской: вы платите один раз."
           }
         },
         "es" : {
@@ -28932,7 +28932,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abos verlängern sich automatisch zum gleichen Preis, wenn du sie nicht spätestens 24 Stunden vor Ablauf kündigst, und werden über deinen Apple Account abgerechnet. Wenn du zum ersten Mal ein Jahresabo abschließt, ist das erste Jahr vergünstigt, danach verlängert es sich zum regulären Preis. Verwalten oder kündigen kannst du in den Einstellungen deines App Store-Accounts. Der lebenslange Zugang ist kein Abo – du zahlst nur einmal."
+            "value" : "Abos verlängern sich automatisch zum gleichen Preis, wenn du sie nicht spätestens 24 Stunden vor Ablauf kündigst, und werden über deinen Apple Account abgerechnet. Wenn du zum ersten Mal ein Jahresabo abschließt, ist das erste Jahr vergünstigt, danach verlängert es sich zum regulären Preis. Verwalten oder kündigen kannst du in den Einstellungen deines App Store-Accounts. Der lebenslange Zugang ist kein Abo, du zahlst nur einmal."
           }
         },
         "fr" : {
@@ -28968,13 +28968,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Předplatné se automaticky obnovuje za stejnou cenu, pokud ho nezrušíte nejpozději 24 hodin před koncem období, a platí se z vašeho účtu Apple. Když si roční předplatné pořídíte poprvé, první rok je zlevněný a pak se obnovuje za běžnou cenu. Spravovat nebo zrušit ho můžete v nastavení účtu App Store. Trvalá licence není předplatné – platíte jen jednou."
+            "value" : "Předplatné se automaticky obnovuje za stejnou cenu, pokud ho nezrušíte nejpozději 24 hodin před koncem období, a platí se z vašeho účtu Apple. Když si roční předplatné pořídíte poprvé, první rok je zlevněný a pak se obnovuje za běžnou cenu. Spravovat nebo zrušit ho můžete v nastavení účtu App Store. Trvalá licence není předplatné, platíte jen jednou."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abonnementer fornyes automatisk til samme pris, medmindre de opsiges mindst 24 timer før perioden slutter, og opkræves via din Apple-konto. Hvis du starter et årsabonnement for første gang, får du rabat det første år, og derefter fornyes det til normalpris. Du kan administrere eller opsige i indstillingerne for din App Store-konto. Adgang for altid er ikke et abonnement – du betaler kun én gang."
+            "value" : "Abonnementer fornyes automatisk til samme pris, medmindre de opsiges mindst 24 timer før perioden slutter, og opkræves via din Apple-konto. Hvis du starter et årsabonnement for første gang, får du rabat det første år, og derefter fornyes det til normalpris. Du kan administrere eller opsige i indstillingerne for din App Store-konto. Adgang for altid er ikke et abonnement, du betaler kun én gang."
           }
         },
         "el" : {
@@ -28986,19 +28986,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tilaus uusiutuu automaattisesti samaan hintaan, ellei sitä peruta viimeistään 24 tuntia ennen jakson loppua, ja se veloitetaan Apple-tililtäsi. Kun aloitat vuositilauksen ensimmäistä kertaa, ensimmäinen vuosi on alennettu ja sen jälkeen tilaus uusiutuu normaalihintaan. Voit hallita tilausta tai perua sen App Store -tilisi asetuksissa. Pysyvä käyttöoikeus ei ole tilaus – maksat siitä vain kerran."
+            "value" : "Tilaus uusiutuu automaattisesti samaan hintaan, ellei sitä peruta viimeistään 24 tuntia ennen jakson loppua, ja se veloitetaan Apple-tililtäsi. Kun aloitat vuositilauksen ensimmäistä kertaa, ensimmäinen vuosi on alennettu ja sen jälkeen tilaus uusiutuu normaalihintaan. Voit hallita tilausta tai perua sen App Store -tilisi asetuksissa. Pysyvä käyttöoikeus ei ole tilaus, vaan maksat siitä vain kerran."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Langganan diperpanjang otomatis dengan harga yang sama kecuali dibatalkan paling lambat 24 jam sebelum periode berakhir, dan ditagihkan ke Akun Apple kamu. Jika baru pertama kali memulai langganan tahunan, tahun pertama mendapat potongan harga, lalu diperpanjang dengan harga normal. Kamu bisa mengelola atau membatalkannya di pengaturan akun App Store. Akses seumur hidup bukan langganan—kamu cukup membayar sekali."
+            "value" : "Langganan diperpanjang otomatis dengan harga yang sama kecuali dibatalkan paling lambat 24 jam sebelum periode berakhir, dan ditagihkan ke Akun Apple kamu. Jika baru pertama kali memulai langganan tahunan, tahun pertama mendapat potongan harga, lalu diperpanjang dengan harga normal. Kamu bisa mengelola atau membatalkannya di pengaturan akun App Store. Akses seumur hidup bukan langganan, kamu cukup membayar sekali."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abonnementer fornyes automatisk til samme pris med mindre de sies opp senest 24 timer før perioden er over, og belastes Apple-kontoen din. Starter du et årsabonnement for første gang, får du rabatt det første året, og deretter fornyes det til vanlig pris. Du kan administrere eller si opp i innstillingene for App Store-kontoen. Tilgang for alltid er ikke et abonnement – du betaler bare én gang."
+            "value" : "Abonnementer fornyes automatisk til samme pris med mindre de sies opp senest 24 timer før perioden er over, og belastes Apple-kontoen din. Starter du et årsabonnement for første gang, får du rabatt det første året, og deretter fornyes det til vanlig pris. Du kan administrere eller si opp i innstillingene for App Store-kontoen. Tilgang for alltid er ikke et abonnement, du betaler bare én gang."
           }
         },
         "nl" : {
@@ -29010,13 +29010,13 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Subskrypcja odnawia się automatycznie w tej samej cenie, chyba że anulujesz ją co najmniej 24 godziny przed końcem okresu; opłata pobierana jest z Twojego konta Apple. Jeśli zaczynasz subskrypcję roczną po raz pierwszy, pierwszy rok jest tańszy, a potem odnawia się w zwykłej cenie. Możesz nią zarządzać lub ją anulować w ustawieniach konta App Store. Dostęp na zawsze to nie subskrypcja – płacisz tylko raz."
+            "value" : "Subskrypcja odnawia się automatycznie w tej samej cenie, chyba że anulujesz ją co najmniej 24 godziny przed końcem okresu; opłata pobierana jest z Twojego konta Apple. Jeśli zaczynasz subskrypcję roczną po raz pierwszy, pierwszy rok jest tańszy, a potem odnawia się w zwykłej cenie. Możesz nią zarządzać lub ją anulować w ustawieniach konta App Store. Dostęp na zawsze to nie subskrypcja, płacisz tylko raz."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Prenumerationer förnyas automatiskt till samma pris om de inte sägs upp senast 24 timmar innan perioden tar slut, och debiteras ditt Apple-konto. Om du startar en årsprenumeration för första gången är första året rabatterat, sedan förnyas den till ordinarie pris. Du kan hantera eller säga upp prenumerationen i inställningarna för ditt App Store-konto. Livstidslicensen är ingen prenumeration – du betalar bara en gång."
+            "value" : "Prenumerationer förnyas automatiskt till samma pris om de inte sägs upp senast 24 timmar innan perioden tar slut, och debiteras ditt Apple-konto. Om du startar en årsprenumeration för första gången är första året rabatterat, sedan förnyas den till ordinarie pris. Du kan hantera eller säga upp prenumerationen i inställningarna för ditt App Store-konto. Livstidslicensen är ingen prenumeration, du betalar bara en gång."
           }
         },
         "tr" : {
@@ -30666,13 +30666,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Draw a separate timeline for each chapter — your child, your relationship, your career."
+            "value" : "Draw a separate timeline for each chapter: your child, your relationship, your career."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Draw a separate timeline for each chapter — your child, your relationship, your career."
+            "value" : "Draw a separate timeline for each chapter: your child, your relationship, your career."
           }
         },
         "zh-Hans" : {
@@ -30708,7 +30708,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Eine eigene Zeitleiste für jedes Thema – Kind, Beziehung, Beruf."
+            "value" : "Eine eigene Zeitleiste für jedes Thema: Kind, Beziehung, Beruf."
           }
         },
         "fr" : {
@@ -30744,13 +30744,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Samostatná časová osa pro každé téma – dítě, vztah, kariéra."
+            "value" : "Samostatná časová osa pro každé téma: dítě, vztah, kariéra."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En tidslinje for hvert kapitel – dit barn, dit forhold, din karriere."
+            "value" : "En tidslinje for hvert kapitel: dit barn, dit forhold, din karriere."
           }
         },
         "el" : {
@@ -30762,7 +30762,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oma aikajana jokaiselle aiheelle – lapsi, parisuhde, ura."
+            "value" : "Oma aikajana jokaiselle aiheelle: lapsi, parisuhde, ura."
           }
         },
         "id" : {
@@ -30774,7 +30774,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En egen tidslinje for hvert kapittel – barnet, forholdet, karrieren."
+            "value" : "En egen tidslinje for hvert kapittel: barnet, forholdet, karrieren."
           }
         },
         "nl" : {
@@ -30786,13 +30786,13 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Osobna oś czasu dla każdego tematu – dziecko, związek, kariera."
+            "value" : "Osobna oś czasu dla każdego tematu: dziecko, związek, kariera."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En egen tidslinje för varje kapitel – barnet, relationen, karriären."
+            "value" : "En egen tidslinje för varje kapitel: barnet, relationen, karriären."
           }
         },
         "tr" : {
@@ -33071,7 +33071,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Доступны все стили, включая «Плёнку» в духе бумажного снимка и «Простор», где главное — дата."
+            "value" : "Доступны все стили, включая «Плёнку» в духе бумажного снимка и «Простор», где главное место занимает дата."
           }
         },
         "es" : {
@@ -33083,7 +33083,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wähle aus allen Designs – von „Film“ im Stil eines Fotoabzugs bis „Weißraum“, bei dem das Datum im Mittelpunkt steht."
+            "value" : "Wähle aus allen Designs, von „Film“ im Stil eines Fotoabzugs bis „Weißraum“, bei dem das Datum im Mittelpunkt steht."
           }
         },
         "fr" : {
@@ -34824,13 +34824,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Thanks for using Yeoul from the start — Pro is yours for life."
+            "value" : "Thanks for using Yeoul from the start. Pro is yours for life."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Thanks for using Yeoul from the start — Pro is yours for life."
+            "value" : "Thanks for using Yeoul from the start. Pro is yours for life."
           }
         },
         "zh-Hans" : {
@@ -34866,7 +34866,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Danke, dass du Yeoul von Anfang an nutzt – Pro gehört dir dauerhaft."
+            "value" : "Danke, dass du Yeoul von Anfang an nutzt. Pro gehört dir dauerhaft."
           }
         },
         "fr" : {
@@ -34902,13 +34902,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Děkujeme, že jste Yeoul používali ještě před zavedením placených tarifů – Pro máte navždy."
+            "value" : "Děkujeme, že jste Yeoul používali ještě před zavedením placených tarifů. Pro máte navždy."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tak, fordi du har brugt Yeoul fra starten – Pro er dit for altid."
+            "value" : "Tak, fordi du har brugt Yeoul fra starten. Pro er dit for altid."
           }
         },
         "el" : {
@@ -34920,25 +34920,25 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kiitos, että olet käyttänyt Yeoulia jo ennen maksullisia versioita – Pro on sinun pysyvästi."
+            "value" : "Kiitos, että olet käyttänyt Yeoulia jo ennen maksullisia versioita. Pro on sinun pysyvästi."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Terima kasih sudah memakai Yeoul sejak awal—Pro jadi milikmu seumur hidup."
+            "value" : "Terima kasih sudah memakai Yeoul sejak awal. Pro jadi milikmu seumur hidup."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Takk for at du har brukt Yeoul siden før vi innførte betalte versjoner – Pro er ditt for alltid."
+            "value" : "Takk for at du har brukt Yeoul siden før vi innførte betalte versjoner. Pro er ditt for alltid."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bedankt dat je Yeoul vanaf het begin gebruikt – Pro is voor altijd van jou."
+            "value" : "Bedankt dat je Yeoul vanaf het begin gebruikt. Pro is voor altijd van jou."
           }
         },
         "pl" : {
@@ -34950,7 +34950,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tack för att du har använt Yeoul från början – Pro är ditt för alltid."
+            "value" : "Tack för att du har använt Yeoul från början. Pro är ditt för alltid."
           }
         },
         "tr" : {
@@ -37544,7 +37544,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Последнее событие в «%1$@» — «%2$@», сегодня."
+            "value" : "Последнее событие в «%1$@»: «%2$@», сегодня."
           }
         },
         "sv" : {
@@ -37698,7 +37698,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Последнее событие в «%1$@» — «%2$@», %3$@ назад."
+            "value" : "Последнее событие в «%1$@»: «%2$@», %3$@ назад."
           }
         },
         "sv" : {
@@ -39977,7 +39977,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Последнее событие в «%1$@» — «%2$@» (%3$@)."
+            "value" : "Последнее событие в «%1$@»: «%2$@» (%3$@)."
           }
         },
         "sv" : {

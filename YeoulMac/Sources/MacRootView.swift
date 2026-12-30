@@ -93,7 +93,7 @@ struct MacRootView: View {
             VStack(alignment: .leading, spacing: 1) {
                 Text(timeline.name)
                 Text("순간 \(events(of: timeline).count)개")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .leeoRolling(events(of: timeline).count)
             }

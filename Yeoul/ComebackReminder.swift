@@ -102,7 +102,7 @@ struct ComebackReminderRows: View {
             Button("알림이 꺼져 있어요. 설정에서 켜 주세요.") {
                 if let settingsURL { openURL(settingsURL) }
             }
-            .font(.footnote)
+            .font(.body)
         }
     }
 

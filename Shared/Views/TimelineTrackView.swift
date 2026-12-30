@@ -294,9 +294,9 @@ private struct TimeGapView: View {
                     .offset(x: TrackMetrics.spineX - 1)
             }
             .overlay(alignment: .leading) {
-                if height >= 18, let passed = DurationLabel.between(from, to, precision: precision) {
+                if height >= 24, let passed = DurationLabel.between(from, to, precision: precision) {
                     Text(passed)
-                        .font(.caption2)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                         .padding(.leading, TrackMetrics.spineX + 14)
                 }

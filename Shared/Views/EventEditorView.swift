@@ -162,12 +162,12 @@ struct EventEditorView: View {
                     .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 0))
 
                     Text(style.blurb)
-                        .font(.footnote)
+                        .font(.body)
                         .foregroundStyle(.secondary)
 
                     VStack(alignment: .leading, spacing: 8) {
                         Text("미리보기")
-                            .font(.caption)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                         EventCard(
                             content: previewContent,
@@ -358,20 +358,20 @@ struct EventEditorView: View {
         case .denied:
             VStack(alignment: .leading, spacing: 8) {
                 Text("사진 접근이 꺼져 있어 이 날 찍은 사진을 찾을 수 없어요.\n아래에서 직접 고를 수는 있어요.")
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                 Button("설정에서 허용", action: openPhotoPrivacySettings)
-                .font(.footnote)
+                .font(.body)
             }
 
         case .loaded(let photos):
             if photos.isEmpty {
                 Text("\(date.nodeDateLabel)에 찍은 사진이 없어요.")
-                    .font(.footnote)
+                    .font(.body)
             } else {
                 VStack(alignment: .leading, spacing: 8) {
                     Text("\(date.nodeDateLabel)에 찍은 사진 \(photos.count)장")
-                        .font(.footnote)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                         .padding(.leading, 4)
                     ScrollView(.horizontal, showsIndicators: false) {

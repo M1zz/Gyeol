@@ -59,7 +59,7 @@ final class DurationLabelTests: XCTestCase {
         XCTAssertEqual(event.date.label(.year, .long), "1994")
         XCTAssertEqual(event.date.stampLabel(.year), "1994")
         XCTAssertEqual(event.date.stampLabel(.month), "1994.01")
-        XCTAssertTrue(TimelineExport.text(name: "집", events: [event]).contains("\n1994 — 이사"))
+        XCTAssertTrue(TimelineExport.text(name: "집", events: [event]).contains("\n1994: 이사"))
         XCTAssertNil(WidgetMoment.latest(in: [event]))
     }
 

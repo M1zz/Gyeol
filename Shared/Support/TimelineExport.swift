@@ -4,14 +4,14 @@ import Foundation
 ///
 ///     우리 아이 첫 해
 ///
-///     2024. 3. 1. — 태어난 날
+///     2024. 3. 1.: 태어난 날
 ///     오후 3시 12분, 3.2kg
 ///     #첫날
 ///
 enum TimelineExport {
     static func text(name: String, events: [TimelineEvent]) -> String {
         let body = events.chronological.map { event -> String in
-            var lines = ["\(event.date.label(event.precision, .long)) — \(event.title)"]
+            var lines = ["\(event.date.label(event.precision, .long)): \(event.title)"]
             let note = event.note.trimmingCharacters(in: .whitespacesAndNewlines)
             if !note.isEmpty { lines.append(note) }
             if !event.tags.isEmpty { lines.append(event.tags.map { "#\($0)" }.joined(separator: " ")) }

@@ -107,7 +107,7 @@ struct TimelineListView: View {
                     ContentUnavailableView {
                         Label("타임라인이 없어요", systemImage: AppLocale.timelineSymbol)
                     } description: {
-                        Text("첫 타임라인을 만들어보세요.\n아이의 첫 해, 앱 출시 기록, 여행 — 무엇이든 좋아요.")
+                        Text("첫 타임라인을 만들어보세요.\n아이의 첫 해, 앱 출시 기록, 여행, 무엇이든 좋아요.")
                     } actions: {
                         Button("새 타임라인", action: newTimeline)
                             .buttonStyle(.borderedProminent)
@@ -287,7 +287,7 @@ private struct TimelineRow: View {
             marker
             VStack(alignment: .leading, spacing: 3) {
                 Text(timeline.name).font(.body.weight(.medium))
-                Text(subtitle).font(.footnote).foregroundStyle(.secondary)
+                Text(subtitle).font(.body).foregroundStyle(.secondary)
                     .leeoRolling(events.count)
             }
         }
