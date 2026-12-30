@@ -1,5 +1,6 @@
 import Photos
 import SwiftUI
+import LeeoKit
 
 /// 타임라인 옆으로 흐르는 그 시절 사진. 타임라인의 첫 순간부터 마지막 순간까지 찍은 사진을 시간 순으로 쥔다.
 /// 사진 자체는 읽어 두지 않는다 — 화면에 선 칸만 그때 작은 그림을 불러온다.
@@ -210,10 +211,10 @@ struct PhotoFlowCard: View {
             // 나란히 두면 긴 언어에서 글이 단어 중간에 끊긴다 — 위아래로 쌓아 폭을 다 쓴다.
             VStack(spacing: 8) {
                 Button(action: onAdd) {
-                    Group {
-                        if isAdding { ProgressView() } else { Text("타임라인에 넣기") }
-                    }
-                    .frame(maxWidth: .infinity)
+                    Text("타임라인에 넣기")
+                        .opacity(isAdding ? 0 : 1)
+                        .overlay { LeeoPhaseIcon(isAdding ? .loading : .idle) }
+                        .frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.borderedProminent)
                 .tint(color)
@@ -251,8 +252,10 @@ struct LibraryThumb: View {
                     Image(platform: image)
                         .resizable()
                         .scaledToFill()
+                        .transition(.leeoBlur)
                 }
             }
+            .animation(.easeOut(duration: 0.35), value: image != nil)
             .clipped()
             .contentShape(Rectangle())
             .onAppear(perform: load)
