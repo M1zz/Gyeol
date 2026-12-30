@@ -65,7 +65,7 @@ struct TagTimelineView: View {
                 if let saved {
                     Label("저장됨", systemImage: "checkmark.circle.fill")
                         .labelStyle(.titleAndIcon)
-                        .font(.footnote.weight(.medium))
+                        .font(.body.weight(.medium))
                         .foregroundStyle(saved.color)
                 } else {
                     // 모아 보기는 무료, 목록에 두고 계속 채우는 저장은 Plus.
@@ -82,7 +82,7 @@ struct TagTimelineView: View {
         .safeAreaInset(edge: .bottom) {
             if saved == nil, !events.isEmpty {
                 Text("순간 \(events.count)개 · 저장하면 목록에 남고, 태그가 붙는 대로 계속 채워져요")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .leeoRolling(events.count)
                     .multilineTextAlignment(.center)

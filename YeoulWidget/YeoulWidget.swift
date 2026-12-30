@@ -50,7 +50,7 @@ struct MomentWidgetView: View {
             VStack(alignment: .leading, spacing: isAccessory ? 0 : 4) {
                 if !isAccessory {
                     Text(moment.timeline.isEmpty ? String(localized: "마지막 순간") : moment.timeline)
-                        .font(.caption.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .foregroundStyle(Color.adaptive(hex: moment.colorHex))
                         .lineLimit(1)
                     Spacer(minLength: 0)
@@ -62,15 +62,16 @@ struct MomentWidgetView: View {
                     .minimumScaleFactor(0.5)
                     .widgetAccentable()
                 Text(moment.title)
-                    .font(isAccessory ? .caption : .subheadline)
+                    .font(.body)
                     .foregroundStyle(isAccessory ? .primary : .secondary)
-                    .lineLimit(2)
+                    // 잠금 화면 칸은 두 줄 높이라, 숫자 아래 제목은 한 줄만.
+                    .lineLimit(isAccessory ? 1 : 2)
                     .privacySensitive()
             }
             .accessibilityElement(children: .combine)
         } else {
             Text("아직 순간이 없어요")
-                .font(isAccessory ? .caption : .subheadline)
+                .font(.body)
                 .foregroundStyle(.secondary)
         }
     }

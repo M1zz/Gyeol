@@ -97,7 +97,7 @@ private struct CardEditButton: View {
         Button(action: action) {
             Label("수정", systemImage: "pencil")
         }
-        .font(.footnote.weight(.medium))
+        .font(.body.weight(.medium))
         .buttonStyle(.bordered)
         .tint(tint)
     }
@@ -137,12 +137,12 @@ private struct ClassicCard: View {
             VStack(alignment: .leading, spacing: 5) {
                 if content.showsYear, content.precision != .year {
                     Text(content.date.yearLabel)
-                        .scaledFont(12, weight: .semibold, design: .serif, relativeTo: .caption)
+                        .scaledFont(17, weight: .semibold, design: .serif, relativeTo: .body)
                         .foregroundStyle(color)
                 }
                 HStack(alignment: .firstTextBaseline, spacing: 8) {
                     Text(content.date.nodeLabel(content.precision))
-                        .scaledFont(14, design: .serif, relativeTo: .subheadline)
+                        .scaledFont(17, design: .serif, relativeTo: .body)
                         .monospacedDigit()
                         .foregroundStyle(.secondary)
                     Spacer(minLength: 0)
@@ -159,7 +159,7 @@ private struct ClassicCard: View {
                     .fixedSize(horizontal: false, vertical: true)
                 if !isExpanded, !content.note.isEmpty {
                     Text(content.note)
-                        .font(.footnote)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                         .lineLimit(1)
                 }
@@ -176,7 +176,7 @@ private struct ClassicCard: View {
                     }
                     if !content.note.isEmpty {
                         Text(content.note)
-                            .font(.subheadline)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                             .lineSpacing(4)
                             .frame(maxWidth: .infinity, alignment: .leading)
@@ -204,7 +204,7 @@ private struct PosterCard: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 9) {
             Text(dateLine)
-                .scaledFont(11, weight: .semibold, design: .rounded, relativeTo: .caption2)
+                .scaledFont(17, weight: .semibold, design: .rounded, relativeTo: .body)
                 .tracking(1.6)
                 .foregroundStyle(.white.opacity(0.85))
             Text(content.displayTitle)
@@ -213,7 +213,7 @@ private struct PosterCard: View {
                 .fixedSize(horizontal: false, vertical: true)
             if isExpanded, !content.note.isEmpty {
                 Text(content.note)
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundStyle(.white.opacity(0.9))
                     .lineSpacing(4)
                     .transition(.opacity)
@@ -297,15 +297,15 @@ private struct FilmCard: View {
 
             VStack(alignment: .leading, spacing: 7) {
                 Text(content.date.stampLabel(content.precision))
-                    .scaledFont(11, design: .monospaced, relativeTo: .caption2)
+                    .scaledFont(17, design: .monospaced, relativeTo: .body)
                     .foregroundStyle(color)
                 Text(content.displayTitle)
-                    .scaledFont(16, weight: .semibold, design: typewriter(content.displayTitle), relativeTo: .headline)
+                    .scaledFont(17, weight: .semibold, design: typewriter(content.displayTitle), relativeTo: .headline)
                     .foregroundStyle(content.hasTitle ? .primary : .tertiary)
                     .fixedSize(horizontal: false, vertical: true)
                 if !content.note.isEmpty {
                     Text(content.note)
-                        .scaledFont(12.5, design: typewriter(content.note), relativeTo: .footnote)
+                        .scaledFont(17, design: typewriter(content.note), relativeTo: .body)
                         .foregroundStyle(.secondary)
                         .lineSpacing(3)
                         .lineLimit(isExpanded ? nil : 1)
@@ -348,11 +348,11 @@ private struct EditorialCard: View {
                     VStack(alignment: .leading, spacing: 1) {
                         if content.precision == .day {
                             Text(content.date.monthLabel)
-                                .scaledFont(13, design: .serif, relativeTo: .footnote)
+                                .scaledFont(17, design: .serif, relativeTo: .body)
                         }
                         if content.precision != .year {
                             Text(content.date.yearLabel)
-                                .scaledFont(11, design: .serif, relativeTo: .caption2)
+                                .scaledFont(17, design: .serif, relativeTo: .body)
                                 .foregroundStyle(.secondary)
                         }
                     }
@@ -370,7 +370,7 @@ private struct EditorialCard: View {
 
                 if !content.note.isEmpty {
                     Text(content.note)
-                        .scaledFont(14, design: .serif, relativeTo: .subheadline)
+                        .scaledFont(17, design: .serif, relativeTo: .body)
                         .foregroundStyle(.secondary)
                         .lineSpacing(6)
                         .lineLimit(isExpanded ? nil : 1)
@@ -429,7 +429,7 @@ struct CardStyleSwatch: View {
                     }
                 }
             Text(style.label)
-                .font(.caption2.weight(isSelected ? .semibold : .regular))
+                .font(.body.weight(isSelected ? .semibold : .regular))
                 .foregroundStyle(isSelected ? color : .secondary)
         }
         .accessibilityElement(children: .combine)
